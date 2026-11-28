@@ -1,0 +1,23 @@
+name: COT backtest
+on:
+  workflow_dispatch:
+    inputs:
+      years:
+        description: Years of history
+        default: "8"
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas yfinance
+      - name: Run backtest
+        run: python cot_backtest_2.py ${{ inputs.years }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cot-backtest-details
+          path: cot_backtest_details.csv
