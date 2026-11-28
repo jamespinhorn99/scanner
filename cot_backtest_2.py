@@ -101,7 +101,7 @@ def summarise(d):
 
 def main():
     import yfinance as yf
-    import scanner_18 as sc
+    import scanner as sc
     years = int(sys.argv[1]) if len(sys.argv) > 1 else 8
     print("Downloading %d years of COT data..." % years)
     cot_df = sc.load_cot(years)
