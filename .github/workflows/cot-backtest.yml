@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install numpy pandas yfinance cot_reports
+      - run: pip install numpy pandas yfinance cot_reports scipy
       - name: Run backtest
         run: python cot_backtest_2.py ${{ inputs.years }}
       - uses: actions/upload-artifact@v4
