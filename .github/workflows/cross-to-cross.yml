@@ -1,0 +1,19 @@
+name: Cross to cross
+on:
+  workflow_dispatch:
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas yfinance cot_reports scipy requests
+      - name: Run backtest
+        run: python cross_to_cross.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cross-to-cross-details
+          path: cross_to_cross_details.csv
