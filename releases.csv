@@ -41,10 +41,6 @@ date,currency,indicator,actual,forecast,direction
 2026-11-19,AUD,Unemployment Rate,4.9,4.7,-1
 2026-11-19,USD,Unemployment Claims,203,198,-1
 2026-11-20,GBP,Retail Sales m/m,0.7,0.0,1
-2026-11-23,EUR,French Flash Manufacturing PMI,47.9,49.8,1
-2026-11-23,EUR,French Flash Services PMI,46.6,47.4,1
-2026-11-23,EUR,German Flash Manufacturing PMI,55.0,54.1,1
-2026-11-23,EUR,German Flash Services PMI,54.0,52.4,1
 2026-11-23,GBP,Flash Manufacturing PMI,52.7,53.0,1
 2026-11-23,GBP,Flash Services PMI,52.0,53.0,1
 2026-11-23,USD,Flash Manufacturing PMI,54.5,54.5,1
@@ -76,17 +72,7 @@ date,currency,indicator,actual,forecast,direction
 2026-11-20,CAD,Retail Sales m/m,0.8,0.7,1
 2026-11-22,NZD,Core Retail Sales q/q,1.4,0.8,1
 2026-11-22,NZD,Retail Sales q/q,2.2,0.5,1
-2026-11-02,EUR,German Retail Sales m/m,-2.0,0.4,1
-2026-11-02,EUR,Spanish Manufacturing PMI,52.2,50.4,1
-2026-11-02,EUR,Italian Manufacturing PMI,49.4,49.9,1
-2026-11-02,EUR,French Final Manufacturing PMI,49.5,49.3,1
-2026-11-02,EUR,German Final Manufacturing PMI,54.2,54.2,1
 2026-11-02,EUR,Final Manufacturing PMI,52.7,52.4,1
-2026-11-04,EUR,Spanish Unemployment Change,43.1,18.7,-1
-2026-11-04,EUR,Spanish Services PMI,57.2,57.6,1
-2026-11-04,EUR,Italian Services PMI,52.0,51.4,1
-2026-11-04,EUR,French Final Services PMI,46.2,48.4,1
-2026-11-04,EUR,German Final Services PMI,52.5,51.7,1
 2026-11-04,EUR,Final Services PMI,51.4,51.7,1
 2026-11-13,EUR,Flash Employment Change q/q,0.0,0.2,1
 2026-11-13,EUR,Flash GDP q/q,0.4,0.4,1
@@ -111,10 +97,8 @@ date,currency,indicator,actual,forecast,direction
 2026-11-25,JPY,Tokyo Core CPI y/y,3,2.9,1
 2026-11-26,EUR,German GfK Consumer Climate,-30.2,-29.4,1
 2026-11-26,EUR,M3 Money Supply y/y,3.6,3.5,1
-2026-11-26,EUR,Private Loans y/y,3.1,3.2,1
 2026-11-29,JPY,Prelim Industrial Production m/m,-1.6,2.0,1
 2026-11-29,JPY,Retail Sales y/y,3.6,2.7,1
-2026-11-30,EUR,German Import Prices m/m,1.8,1.3,1
-2026-11-30,EUR,German Retail Sales m/m,0.5,1.5,1
 2026-11-30,CHF,GDP q/q,-0.1,0.2,1
 2026-11-30,CHF,KOF Economic Barometer,106.1,107.9,1
+30,CAD,GDP m/m,-0.3,-0.1,1
