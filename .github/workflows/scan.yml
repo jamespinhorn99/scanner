@@ -18,6 +18,6 @@ jobs:
       - run: |
           git config user.name "scanner-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add scanner_results.json
+          git add scanner_results.json scan_log.csv
           git commit -m "Update scan" || exit 0
           git push
