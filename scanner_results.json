@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T20:49Z",
+ "generated": "2026-11-30T23:03Z",
  "thresholds": [
   40,
   60
@@ -8,24 +8,24 @@
  "cot_neutral": 3.0,
  "strength": {
   "d1": {
-   "EUR": -0.066,
-   "GBP": -0.093,
-   "AUD": -0.202,
-   "NZD": -0.297,
+   "EUR": -0.129,
+   "GBP": -0.091,
+   "AUD": -0.187,
+   "NZD": -0.312,
    "USD": 0.425,
-   "CAD": 0.186,
-   "CHF": -0.324,
-   "JPY": 0.371
+   "CAD": 0.177,
+   "CHF": -0.314,
+   "JPY": 0.43
   },
   "d5": {
-   "EUR": -0.07,
-   "GBP": 0.177,
-   "AUD": -0.303,
-   "NZD": -0.341,
-   "USD": 0.086,
-   "CAD": 0.791,
-   "CHF": 0.122,
-   "JPY": -0.462
+   "EUR": -0.221,
+   "GBP": 0.093,
+   "AUD": -0.129,
+   "NZD": -0.366,
+   "USD": 0.095,
+   "CAD": 0.76,
+   "CHF": 0.097,
+   "JPY": -0.328
   }
  },
  "dxy": {
@@ -1205,7 +1205,7 @@
    "rate_diff": 0.0,
    "real_diff": 0.43,
    "econ_diff": -21,
-   "strength_gap": -4
+   "strength_gap": -2
   },
   {
    "symbol": "AUDUSD",
@@ -1721,7 +1721,7 @@
    "rate_diff": 0.85,
    "real_diff": 1.01,
    "econ_diff": -41,
-   "strength_gap": -5
+   "strength_gap": -4
   },
   {
    "symbol": "NZDUSD",
@@ -2237,7 +2237,7 @@
    "rate_diff": -1.25,
    "real_diff": -0.88,
    "econ_diff": -53,
-   "strength_gap": -6
+   "strength_gap": -5
   },
   {
    "symbol": "USDJPY",
@@ -2753,7 +2753,7 @@
    "rate_diff": 2.75,
    "real_diff": 0.77,
    "econ_diff": 17,
-   "strength_gap": 1
+   "strength_gap": -1
   },
   {
    "symbol": "USDCAD",
@@ -3269,7 +3269,7 @@
    "rate_diff": 1.5,
    "real_diff": 0.5,
    "econ_diff": 42,
-   "strength_gap": 2
+   "strength_gap": 1
   },
   {
    "symbol": "USDCHF",
@@ -3785,7 +3785,7 @@
    "rate_diff": 4.04,
    "real_diff": 1.42,
    "econ_diff": 29,
-   "strength_gap": 7
+   "strength_gap": 6
   },
   {
    "symbol": "XAUUSD",
@@ -4297,8 +4297,8 @@
    "cot_change_3m": -85985,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": -1.83,
-   "macro_score": -52,
-   "note": "US real 10y 2.73%, +0.09 in 20d"
+   "macro_score": -57,
+   "note": "US real 10y 2.79%, +0.12 in 20d"
   },
   {
    "symbol": "XAGUSD",
@@ -4810,8 +4810,8 @@
    "cot_change_3m": -9422,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": -1.14,
-   "macro_score": -52,
-   "note": "US real 10y 2.73%, +0.09 in 20d"
+   "macro_score": -57,
+   "note": "US real 10y 2.79%, +0.12 in 20d"
   },
   {
    "symbol": "HG",
@@ -5834,8 +5834,8 @@
    "cot_change_3m": 15748,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": 0.21,
-   "macro_score": -7,
-   "note": "US real 10y 2.73%, +0.09 in 20d. US growth data +0.35, inflation data +0.17"
+   "macro_score": -13,
+   "note": "US real 10y 2.79%, +0.12 in 20d. US growth data +0.35, inflation data +0.17"
   },
   {
    "symbol": "NQ",
@@ -6347,8 +6347,8 @@
    "cot_change_3m": 4390,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": 0.15,
-   "macro_score": -7,
-   "note": "US real 10y 2.73%, +0.09 in 20d. US growth data +0.35, inflation data +0.17"
+   "macro_score": -13,
+   "note": "US real 10y 2.79%, +0.12 in 20d. US growth data +0.35, inflation data +0.17"
   },
   {
    "symbol": "YM",
@@ -6860,8 +6860,8 @@
    "cot_change_3m": -8001,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": -0.63,
-   "macro_score": -7,
-   "note": "US real 10y 2.73%, +0.09 in 20d. US growth data +0.35, inflation data +0.17"
+   "macro_score": -13,
+   "note": "US real 10y 2.79%, +0.12 in 20d. US growth data +0.35, inflation data +0.17"
   },
   {
    "symbol": "RTY",
@@ -7373,8 +7373,8 @@
    "cot_change_3m": 54623,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": 1.45,
-   "macro_score": -5,
-   "note": "US real 10y 2.73%, +0.09 in 20d. US growth data +0.35, inflation data +0.17"
+   "macro_score": -12,
+   "note": "US real 10y 2.79%, +0.12 in 20d. US growth data +0.35, inflation data +0.17"
   },
   {
    "symbol": "ZN",
@@ -7886,8 +7886,8 @@
    "cot_change_3m": -257607,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": -0.64,
-   "macro_score": -32,
-   "note": "US real 10y 2.73%, +0.09 in 20d"
+   "macro_score": -38,
+   "note": "US real 10y 2.79%, +0.12 in 20d"
   },
   {
    "symbol": "BTC",
