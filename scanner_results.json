@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:19Z",
+ "generated": "2026-12-01T22:39Z",
  "thresholds": [
   40,
   60
@@ -11,21 +11,21 @@
    "EUR": -0.027,
    "GBP": 0.031,
    "AUD": 0.567,
-   "NZD": 0.124,
+   "NZD": 0.029,
    "USD": 0.235,
    "CAD": 0.225,
    "CHF": -0.519,
-   "JPY": -0.636
+   "JPY": -0.542
   },
   "d5": {
    "EUR": -0.307,
    "GBP": -0.069,
    "AUD": 0.597,
-   "NZD": -0.432,
+   "NZD": -0.425,
    "USD": 0.756,
    "CAD": 0.663,
    "CHF": -0.807,
-   "JPY": -0.401
+   "JPY": -0.409
   }
  },
  "dxy": {
@@ -682,7 +682,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 13
+     "since": 14
     }
    },
    "cot_net": -122904,
@@ -1213,7 +1213,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 14
+     "since": 15
     }
    },
    "cot_net": -36613,
@@ -1235,7 +1235,7 @@
    "rate_diff": 0.0,
    "real_diff": 0.43,
    "econ_diff": -9,
-   "strength_gap": -3
+   "strength_gap": -2
   },
   {
    "symbol": "AUDUSD",
@@ -1744,7 +1744,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 1
+     "since": 2
     }
    },
    "cot_net": -184828,
@@ -2275,7 +2275,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 13
+     "since": 14
     }
    },
    "cot_net": -63214,
@@ -2297,7 +2297,7 @@
    "rate_diff": -1.25,
    "real_diff": -0.88,
    "econ_diff": -45,
-   "strength_gap": -2
+   "strength_gap": -3
   },
   {
    "symbol": "USDJPY",
@@ -2806,7 +2806,7 @@
     },
     "30m": {
      "state": "bull",
-     "since": 163
+     "since": 164
     }
    },
    "cot_net": -139718,
@@ -3337,7 +3337,7 @@
     },
     "30m": {
      "state": "bull",
-     "since": 5
+     "since": 6
     }
    },
    "cot_net": 34971,
@@ -3868,7 +3868,7 @@
     },
     "30m": {
      "state": "bull",
-     "since": 162
+     "since": 163
     }
    },
    "cot_net": 4035,
@@ -8621,7 +8621,7 @@
     },
     "30m": {
      "state": "bull",
-     "since": 37
+     "since": 38
     }
    },
    "cot_net": 2519,
