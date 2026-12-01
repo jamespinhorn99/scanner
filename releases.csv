@@ -83,3 +83,7 @@ date,currency,indicator,actual,forecast,direction
 2026-12-01,GBP,Final Manufacturing PMI,53.0,52.7,1
 2026-12-01,EUR,Core CPI Flash y/y,2.4,2.6,1
 2026-12-01,EUR,CPI Flash y/y,3.7,3.8,1
+2026-12-01,USD,ISM Manufacturing PMI,55.4,55.0,1
+2026-12-01,USD,JOLTS Job Openings,7.74,7.44,1
+2026-12-01,USD,Final Manufacturing PMI,53.8,54.5,1
+2026-12-01,CAD,Manufacturing PMI,50.1,49.6,1
