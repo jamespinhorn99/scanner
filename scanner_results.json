@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T00:28Z",
+ "generated": "2026-12-02T01:08Z",
  "thresholds": [
   40,
   60
@@ -678,11 +678,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 55
+     "since": 56
     },
     "30m": {
      "state": "bear",
-     "since": 17
+     "since": 19
     }
    },
    "cot_net": -122904,
@@ -1209,11 +1209,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 47
+     "since": 48
     },
     "30m": {
      "state": "bear",
-     "since": 18
+     "since": 20
     }
    },
    "cot_net": -36613,
@@ -1732,7 +1732,7 @@
     0.68106,
     0.68087
    ],
-   "trend_score": -90,
+   "trend_score": -86,
    "tf": {
     "4h": {
      "state": "bear",
@@ -1740,11 +1740,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 1
+     "since": 2
     },
     "30m": {
      "state": "bear",
-     "since": 5
+     "since": 7
     }
    },
    "cot_net": -184828,
@@ -2271,11 +2271,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 54
+     "since": 55
     },
     "30m": {
      "state": "bear",
-     "since": 17
+     "since": 19
     }
    },
    "cot_net": -63214,
@@ -2802,11 +2802,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 83
+     "since": 84
     },
     "30m": {
      "state": "bull",
-     "since": 167
+     "since": 169
     }
    },
    "cot_net": -139718,
@@ -3333,11 +3333,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 6
+     "since": 7
     },
     "30m": {
      "state": "bull",
-     "since": 9
+     "since": 11
     }
    },
    "cot_net": 34971,
@@ -3864,11 +3864,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 61
+     "since": 62
     },
     "30m": {
      "state": "bull",
-     "since": 166
+     "since": 168
     }
    },
    "cot_net": 4035,
@@ -4387,19 +4387,19 @@
     3890.27583,
     3887.58055
    ],
-   "trend_score": -32,
+   "trend_score": -86,
    "tf": {
     "4h": {
      "state": "bear",
      "since": 78
     },
     "1h": {
-     "state": "bull",
-     "since": 50
+     "state": "bear",
+     "since": 0
     },
     "30m": {
      "state": "bear",
-     "since": 12
+     "since": 14
     }
    },
    "cot_net": 157349,
@@ -4923,11 +4923,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 50
+     "since": 51
     },
     "30m": {
      "state": "bear",
-     "since": 7
+     "since": 9
     }
    },
    "cot_net": 15839,
@@ -5443,7 +5443,7 @@
     6.06007,
     6.05525
    ],
-   "trend_score": 0,
+   "trend_score": -36,
    "tf": {
     "4h": {
      "state": "bear",
@@ -5451,11 +5451,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 49
+     "since": 50
     },
     "30m": {
-     "state": "bull",
-     "since": 38
+     "state": "bear",
+     "since": 0
     }
    },
    "cot_net": 9607,
@@ -5977,11 +5977,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 52
+     "since": 53
     },
     "30m": {
      "state": "bull",
-     "since": 112
+     "since": 114
     }
    },
    "cot_net": -52246,
@@ -6505,11 +6505,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 48
+     "since": 49
     },
     "30m": {
      "state": "bull",
-     "since": 109
+     "since": 111
     }
    },
    "cot_net": 14429,
@@ -7033,11 +7033,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 61
+     "since": 62
     },
     "30m": {
      "state": "bull",
-     "since": 119
+     "since": 121
     }
    },
    "cot_net": 7556,
@@ -7561,11 +7561,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 59
+     "since": 60
     },
     "30m": {
      "state": "bull",
-     "since": 118
+     "since": 120
     }
    },
    "cot_net": 3045,
@@ -8089,11 +8089,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 46
+     "since": 47
     },
     "30m": {
      "state": "bear",
-     "since": 108
+     "since": 110
     }
    },
    "cot_net": -1096582,
@@ -8609,7 +8609,7 @@
     66740.96173,
     66670.23722
    ],
-   "trend_score": 0,
+   "trend_score": -36,
    "tf": {
     "4h": {
      "state": "bear",
@@ -8617,11 +8617,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 18
+     "since": 19
     },
     "30m": {
-     "state": "bull",
-     "since": 41
+     "state": "bear",
+     "since": 0
     }
    },
    "cot_net": 2519,
