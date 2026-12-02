@@ -25,7 +25,7 @@ summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 17
 summary::-webkit-details-marker{display:none}
 .sym{font-weight:800;font-size:18px}
 .mk{color:var(--mute);font-size:13px;margin-left:8px}
-.chg{font-size:13px;font-weight:700;margin-left:8px}.chg.up{color:var(--long)}.chg.dn{color:var(--short)}
+.chg{display:block;font-size:13px;font-weight:700;margin-top:2px;white-space:nowrap}.chg.up{color:var(--long)}.chg.dn{color:var(--short)}
 .sig{display:block;font-weight:800;font-size:15px;margin-top:2px}
 .sig.long{color:var(--long)}.sig.short{color:var(--short)}.sig.mixed{color:var(--mute);font-weight:600}
 svg.ch{width:170px;height:56px;display:block}
@@ -191,8 +191,7 @@ function render(){
   if(!rows.length)L.appendChild(el("p","empty","No instruments match these filters."));
   rows.forEach(function(r){
     var it=el("details","item"),sm=el("summary"),nm=el("div"),h=el("div");h.appendChild(el("span","sym",r.symbol));h.appendChild(el("span","mk",r.market));
-    if(r.chg24!=null)h.appendChild(el("span","chg "+(r.chg24>=0?"up":"dn"),(r.chg24>0?"+":"")+r.chg24.toFixed(2)+"% 24h"));
-    nm.appendChild(h);nm.appendChild(el("span","sig "+r.s.k,r.s.t));sm.appendChild(nm);
+    if(r.chg24!=null)nm.appendChild(el("span","chg "+(r.chg24>=0?"up":"dn"),(r.chg24>0?"+":"")+r.chg24.toFixed(2)+"% 24h"));
     if(r.chart&&r.chart.length>2)sm.appendChild(chart(r));else sm.appendChild(el("span"));
     var cp=el("div","chips"),m=mdir(r);
     cp.appendChild(chip(tdir(r)==1?"Trend up":"Trend down",tdir(r)));
