@@ -126,6 +126,10 @@ def ema_stats(ticker, extra=True):
             "ema20": [round(float(x), 5) for x in fast.tail(120)],
             "ema50": [round(float(x), 5) for x in slow.tail(120)],
             "ema200": [round(float(x), 5) for x in close.ewm(span=200, adjust=False).mean().tail(120)]}  # last 120 four-hour closes for the dashboard
+    c1 = h["Close"].squeeze().dropna()   # percent change over the last 24 hours, from the latest hourly price
+    prior = c1[c1.index <= c1.index[-1] - pd.Timedelta(hours=24)]
+    if len(prior):
+        res["chg24"] = round(float((c1.iloc[-1] / prior.iloc[-1] - 1) * 100), 2)
     if extra:   # 3-timeframe trend score, -100..100 (positive = bullish). Missing timeframes are left out and the weights re-balanced
         tfs = {"4h": (bool(up.iloc[-1]), bars_since), **extra_tf_states(ticker, h)}
         w = sum(TF_WEIGHTS[k] for k in tfs)
