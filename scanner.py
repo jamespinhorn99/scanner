@@ -34,7 +34,7 @@ LONG_PCT, SHORT_PCT = 60, 40   # COT percentile thresholds for a bullish / beari
 # Trend score = the 20/50 EMA state on three timeframes, blended. Each timeframe gives +1 (20 above 50) or -1 (20 below 50).
 TF_WEIGHTS = {"4h": 0.5, "1h": 0.3, "30m": 0.2}   # share of the trend score from each timeframe (should add up to 1)
 FRESH_BARS = {"4h": 3, "1h": 4, "30m": 6}         # a cross this many closed candles old, or newer, counts as fresh
-FRESH_BONUS = 0.2   # a fresh cross scores 1.0, an older one scores 1 minus this (0.8). Set 0 to switch the bonus off
+FRESH_BONUS = 0   # a fresh cross scores 1.0, an older one scores 1 minus this (0.8). Set 0 to switch the bonus off
 
 
 def load_cot(years=4):
