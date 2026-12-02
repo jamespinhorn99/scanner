@@ -1,6 +1,4 @@
 date,currency,indicator,actual,forecast,direction
-2026-12-01,AUD,GDP q/q,0.3,0.5,1
-2026-12-02,CHF,CPI m/m,-0.3,-0.2,1
 2026-12-04,CAD,Employment Change,,19.2,1
 2026-12-04,CAD,Unemployment Rate,,6.7,-1
 2026-12-04,USD,Average Hourly Earnings m/m,,0.3,1
