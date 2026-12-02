@@ -191,6 +191,7 @@ function render(){
   if(!rows.length)L.appendChild(el("p","empty","No instruments match these filters."));
   rows.forEach(function(r){
     var it=el("details","item"),sm=el("summary"),nm=el("div"),h=el("div");h.appendChild(el("span","sym",r.symbol));h.appendChild(el("span","mk",r.market));
+    nm.appendChild(h);nm.appendChild(el("span","sig "+r.s.k,r.s.t));sm.appendChild(nm);
     if(r.chg24!=null)nm.appendChild(el("span","chg "+(r.chg24>=0?"up":"dn"),(r.chg24>0?"+":"")+r.chg24.toFixed(2)+"% 24h"));
     if(r.chart&&r.chart.length>2)sm.appendChild(chart(r));else sm.appendChild(el("span"));
     var cp=el("div","chips"),m=mdir(r);
