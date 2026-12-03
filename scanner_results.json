@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T19:48Z",
+ "generated": "2026-12-03T19:56Z",
  "thresholds": [
   40,
   60
@@ -37,10 +37,10 @@
  "economy": {
   "USD": {
    "surprise": {
-    "score": 0.26
+    "score": 0.27
    },
    "n": 1,
-   "score": 26,
+   "score": 27,
    "source": "releases"
   },
   "EUR": {
@@ -701,10 +701,10 @@
    "cot_change_3m": -86552,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": -0.86,
-   "macro_score": -71,
+   "macro_score": -72,
    "rate_diff": -1.35,
    "real_diff": -0.97,
-   "econ_diff": -45,
+   "econ_diff": -46,
    "strength_gap": -1
   },
   {
@@ -1202,7 +1202,7 @@
     1.32035,
     1.32012
    ],
-   "chg24": -0.3,
+   "chg24": -0.29,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -1233,10 +1233,10 @@
    "cot_change_3m": 7911,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": -0.01,
-   "macro_score": 0,
+   "macro_score": -1,
    "rate_diff": 0.0,
    "real_diff": 0.43,
-   "econ_diff": -8,
+   "econ_diff": -9,
    "strength_gap": -5
   },
   {
@@ -1734,7 +1734,7 @@
     0.67936,
     0.6792
    ],
-   "chg24": -0.21,
+   "chg24": -0.19,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -1768,7 +1768,7 @@
    "macro_score": -3,
    "rate_diff": 0.85,
    "real_diff": 1.01,
-   "econ_diff": -38,
+   "econ_diff": -39,
    "strength_gap": -3
   },
   {
@@ -2297,10 +2297,10 @@
    "cot_change_3m": -48975,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": -0.73,
-   "macro_score": -68,
+   "macro_score": -69,
    "rate_diff": -1.25,
    "real_diff": -0.88,
-   "econ_diff": -45,
+   "econ_diff": -46,
    "strength_gap": -6
   },
   {
@@ -2832,7 +2832,7 @@
    "macro_score": 58,
    "rate_diff": 2.75,
    "real_diff": 0.77,
-   "econ_diff": 20,
+   "econ_diff": 21,
    "strength_gap": -1
   },
   {
@@ -3361,10 +3361,10 @@
    "cot_change_3m": -86551,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": -1.18,
-   "macro_score": 56,
+   "macro_score": 57,
    "rate_diff": 1.5,
    "real_diff": 0.5,
-   "econ_diff": 33,
+   "econ_diff": 34,
    "strength_gap": 2
   },
   {
@@ -3862,7 +3862,7 @@
     0.83357,
     0.83374
    ],
-   "chg24": 0.26,
+   "chg24": 0.25,
    "trend_score": 100,
    "tf": {
     "4h": {
@@ -3896,7 +3896,7 @@
    "macro_score": 66,
    "rate_diff": 4.04,
    "real_diff": 1.42,
-   "econ_diff": 18,
+   "econ_diff": 19,
    "strength_gap": 4
   },
   {
@@ -4394,7 +4394,7 @@
     3869.48029,
     3868.54516
    ],
-   "chg24": 2.52,
+   "chg24": 2.68,
    "trend_score": 100,
    "tf": {
     "4h": {
@@ -4923,7 +4923,7 @@
     49.09937,
     49.0732
    ],
-   "chg24": 3.88,
+   "chg24": 4.11,
    "trend_score": 100,
    "tf": {
     "4h": {
@@ -5452,7 +5452,7 @@
     6.02046,
     6.01704
    ],
-   "chg24": 0.6,
+   "chg24": 0.7,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -5979,7 +5979,7 @@
     7475.95621,
     7475.12083
    ],
-   "chg24": -0.33,
+   "chg24": -0.35,
    "trend_score": 60,
    "tf": {
     "4h": {
@@ -6011,7 +6011,7 @@
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": 0.21,
    "macro_score": -48,
-   "note": "US real 10y 2.88%, +0.28 in 20d. US growth data +0.28, inflation data +0.17"
+   "note": "US real 10y 2.88%, +0.28 in 20d. US growth data +0.30, inflation data +0.17"
   },
   {
    "symbol": "NQ",
@@ -6508,7 +6508,7 @@
     27897.21515,
     27894.38465
    ],
-   "chg24": 0.32,
+   "chg24": 0.28,
    "trend_score": 100,
    "tf": {
     "4h": {
@@ -6540,7 +6540,7 @@
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": 0.15,
    "macro_score": -48,
-   "note": "US real 10y 2.88%, +0.28 in 20d. US growth data +0.28, inflation data +0.17"
+   "note": "US real 10y 2.88%, +0.28 in 20d. US growth data +0.30, inflation data +0.17"
   },
   {
    "symbol": "YM",
@@ -7037,7 +7037,7 @@
     51352.16284,
     51348.85774
    ],
-   "chg24": -0.42,
+   "chg24": -0.39,
    "trend_score": 60,
    "tf": {
     "4h": {
@@ -7069,7 +7069,7 @@
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": -0.63,
    "macro_score": -48,
-   "note": "US real 10y 2.88%, +0.28 in 20d. US growth data +0.28, inflation data +0.17"
+   "note": "US real 10y 2.88%, +0.28 in 20d. US growth data +0.30, inflation data +0.17"
   },
   {
    "symbol": "RTY",
@@ -7597,8 +7597,8 @@
    "cot_change_3m": 54623,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": 1.45,
-   "macro_score": -47,
-   "note": "US real 10y 2.88%, +0.28 in 20d. US growth data +0.28, inflation data +0.17"
+   "macro_score": -46,
+   "note": "US real 10y 2.88%, +0.28 in 20d. US growth data +0.30, inflation data +0.17"
   },
   {
    "symbol": "ZN",
@@ -8095,7 +8095,7 @@
     106.12428,
     106.11807
    ],
-   "chg24": 0.06,
+   "chg24": 0.03,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -8126,7 +8126,7 @@
    "cot_change_3m": -257607,
    "cot_asof_3m": "2026-08-25",
    "cot_z_3m": -0.64,
-   "macro_score": -66,
+   "macro_score": -67,
    "note": "US real 10y 2.88%, +0.28 in 20d"
   },
   {
@@ -8624,7 +8624,7 @@
     65956.38176,
     65843.70006
    ],
-   "chg24": -13.85,
+   "chg24": -13.89,
    "trend_score": -100,
    "tf": {
     "4h": {
