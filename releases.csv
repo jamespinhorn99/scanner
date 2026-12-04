@@ -96,3 +96,8 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-03,USD,Final Services PMI,53.8,54.7,1,
 2026-12-03,USD,ISM Services PMI,55.8,54.6,1,
 2026-12-03,USD,Unemployment Claims,181,192,-1,
+2026-12-04,CAD,Employment Change,23.9,19.2,1,high
+2026-12-04,CAD,Unemployment Rate,6.4,6.7,-1,high
+2026-12-04,USD,Average Hourly Earnings m/m,0.2,0.3,1,high
+2026-12-04,USD,Non-Farm Payrolls,-6.0,92.0,1,high
+2026-12-04,USD,Unemployment Rate,4.0,4.1,-1,high
