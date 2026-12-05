@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T12:37Z",
+ "generated": "2026-12-05T13:49Z",
  "thresholds": [
   40,
   60
@@ -8,21 +8,21 @@
  "cot_neutral": 3.0,
  "strength": {
   "d1": {
-   "EUR": 0.132,
+   "EUR": 0.113,
    "GBP": 0.184,
    "AUD": -0.672,
    "NZD": -0.198,
-   "USD": -0.007,
+   "USD": 0.011,
    "CAD": 0.324,
    "CHF": 0.084,
    "JPY": 0.153
   },
   "d5": {
-   "EUR": -0.148,
+   "EUR": -0.005,
    "GBP": 0.013,
    "AUD": -0.13,
    "NZD": -0.746,
-   "USD": 0.993,
+   "USD": 0.851,
    "CAD": 1.101,
    "CHF": -1.244,
    "JPY": 0.161
@@ -162,7 +162,8 @@
    "asof": "2026-10-01",
    "rate_series": "IR3TIB01CHM156N",
    "cpi_series": "bis:WS_LONG_CPI/M.CH.771",
-   "old": false
+   "old": true,
+   "cached": true
   },
   "NZD": {
    "nom": 2.75,
@@ -8624,7 +8625,7 @@
     64247.22583,
     64040.0212
    ],
-   "chg24": -18.53,
+   "chg24": -18.76,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -8633,11 +8634,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 70
+     "since": 71
     },
     "30m": {
      "state": "bear",
-     "since": 167
+     "since": 169
     }
    },
    "cot_net": 2956,
