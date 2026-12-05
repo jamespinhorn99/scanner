@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:48Z",
+ "generated": "2026-12-05T03:46Z",
  "thresholds": [
   40,
   60
@@ -31,8 +31,8 @@
  "dxy": {
   "state": "bull",
   "since": 105,
-  "gap": 0.355,
-  "price": 104.945
+  "gap": 0.352,
+  "price": 104.898
  },
  "economy": {
   "USD": {
@@ -8624,7 +8624,7 @@
     64841.09924,
     64647.82692
    ],
-   "chg24": -15.66,
+   "chg24": -14.9,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -8633,11 +8633,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 60
+     "since": 61
     },
     "30m": {
      "state": "bear",
-     "since": 147
+     "since": 149
     }
    },
    "cot_net": 2956,
