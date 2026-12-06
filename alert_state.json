@@ -1,6 +1,6 @@
 {
  "EURUSD": {
-  "level": -2,
+  "level": 0,
   "alerted": "2026-12-06T18:05:33"
  },
  "GBPUSD": {
@@ -20,8 +20,8 @@
   "alerted": null
  },
  "USDCAD": {
-  "level": 0,
-  "alerted": null
+  "level": -2,
+  "alerted": "2026-12-06T19:06:36"
  },
  "USDCHF": {
   "level": 2,
