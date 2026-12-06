@@ -27,6 +27,30 @@
   "level": 2,
   "alerted": null
  },
+ "EURJPY": {
+  "level": 0,
+  "alerted": null
+ },
+ "GBPJPY": {
+  "level": 0,
+  "alerted": null
+ },
+ "AUDJPY": {
+  "level": 0,
+  "alerted": null
+ },
+ "NZDJPY": {
+  "level": -2,
+  "alerted": "2026-12-06T20:20:24"
+ },
+ "CADJPY": {
+  "level": 2,
+  "alerted": "2026-12-06T20:20:24"
+ },
+ "CHFJPY": {
+  "level": -2,
+  "alerted": "2026-12-06T20:20:24"
+ },
  "XAUUSD": {
   "level": 0,
   "alerted": null
