@@ -1,0 +1,23 @@
+name: COT extremes backtest
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python cot_extremes_backtest.py
+      - run: |
+          git config user.name "scanner-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add cot_extremes_results.txt
+          git commit -m "COT extremes backtest results" || exit 0
+          git pull --rebase
+          git push
