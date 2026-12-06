@@ -1,0 +1,40 @@
+COT extremes backtest, 2019-04-23 to 2026-11-24, 23 instruments, 7319 weekly observations
+
+=== ALL ===
+1) Which COT version made the better signals? (a signal = COT score at or beyond +/-0.25)
+A trim at extremes (today)         n=4721  1w: avg -0.11%  hit 49% | 2w: avg -0.10%  hit 48% | 4w: avg -0.24%  hit 47%
+B boost when trend agrees          n=4746  1w: avg -0.11%  hit 49% | 2w: avg -0.10%  hit 48% | 4w: avg -0.24%  hit 47%
+C no extremes rule                 n=4768  1w: avg -0.11%  hit 49% | 2w: avg -0.10%  hit 48% | 4w: avg -0.23%  hit 47%
+
+2) Crowded positioning in the COT score's direction vs normal COT signals (returns taken in that direction)
+crowded, trend agrees              n=1303  1w: avg -0.01%  hit 49% | 2w: avg +0.01%  hit 48% | 4w: avg -0.08%  hit 47%
+crowded, trend against             n=461   1w: avg -0.50%  hit 44% | 2w: avg -0.81%  hit 42% | 4w: avg -1.52%  hit 41%
+not crowded, trend agrees          n=2049  1w: avg +0.04%  hit 51% | 2w: avg +0.08%  hit 50% | 4w: avg +0.15%  hit 50%
+not crowded, trend against         n=965   1w: avg -0.39%  hit 48% | 2w: avg -0.26%  hit 47% | 4w: avg -0.60%  hit 44%
+
+=== FOREX ===
+1) Which COT version made the better signals? (a signal = COT score at or beyond +/-0.25)
+A trim at extremes (today)         n=3062  1w: avg -0.07%  hit 48% | 2w: avg -0.12%  hit 46% | 4w: avg -0.19%  hit 45%
+B boost when trend agrees          n=3074  1w: avg -0.07%  hit 48% | 2w: avg -0.12%  hit 46% | 4w: avg -0.19%  hit 45%
+C no extremes rule                 n=3085  1w: avg -0.07%  hit 48% | 2w: avg -0.12%  hit 46% | 4w: avg -0.18%  hit 45%
+
+2) Crowded positioning in the COT score's direction vs normal COT signals (returns taken in that direction)
+crowded, trend agrees              n=909   1w: avg -0.08%  hit 48% | 2w: avg -0.10%  hit 47% | 4w: avg -0.19%  hit 45%
+crowded, trend against             n=244   1w: avg -0.17%  hit 44% | 2w: avg -0.36%  hit 38% | 4w: avg -0.64%  hit 36%
+not crowded, trend agrees          n=1343  1w: avg -0.05%  hit 49% | 2w: avg -0.07%  hit 48% | 4w: avg -0.03%  hit 49%
+not crowded, trend against         n=596   1w: avg -0.06%  hit 46% | 2w: avg -0.14%  hit 46% | 4w: avg -0.31%  hit 41%
+
+=== OTHER (metals, futures, crypto) ===
+1) Which COT version made the better signals? (a signal = COT score at or beyond +/-0.25)
+A trim at extremes (today)         n=1659  1w: avg -0.18%  hit 52% | 2w: avg -0.05%  hit 51% | 4w: avg -0.32%  hit 51%
+B boost when trend agrees          n=1672  1w: avg -0.20%  hit 51% | 2w: avg -0.08%  hit 51% | 4w: avg -0.34%  hit 51%
+C no extremes rule                 n=1683  1w: avg -0.19%  hit 52% | 2w: avg -0.06%  hit 51% | 4w: avg -0.32%  hit 51%
+
+2) Crowded positioning in the COT score's direction vs normal COT signals (returns taken in that direction)
+crowded, trend agrees              n=394   1w: avg +0.15%  hit 52% | 2w: avg +0.25%  hit 51% | 4w: avg +0.18%  hit 52%
+crowded, trend against             n=217   1w: avg -0.87%  hit 44% | 2w: avg -1.33%  hit 46% | 4w: avg -2.52%  hit 48%
+not crowded, trend agrees          n=706   1w: avg +0.20%  hit 54% | 2w: avg +0.37%  hit 54% | 4w: avg +0.48%  hit 53%
+not crowded, trend against         n=369   1w: avg -0.93%  hit 51% | 2w: avg -0.45%  hit 47% | 4w: avg -1.08%  hit 49%
+
+How to read it: avg is the average % move in the direction the COT score pointed, and hit is how often that was a gain.
+If 'crowded' beats 'not crowded', extremes deserve more weight; if it is worse, keep trimming (or trim more).
