@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:22Z",
+ "generated": "2026-12-06T13:32Z",
  "thresholds": [
   40,
   60
@@ -8624,8 +8624,8 @@
     63028.42305,
     62848.45685
    ],
-   "chg24": 9.95,
-   "trend_score": -100,
+   "chg24": 10.53,
+   "trend_score": -60,
    "tf": {
     "4h": {
      "state": "bear",
@@ -8633,11 +8633,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 94
+     "since": 95
     },
     "30m": {
-     "state": "bear",
-     "since": 214
+     "state": "bull",
+     "since": 2
     }
    },
    "cot_net": 2956,
