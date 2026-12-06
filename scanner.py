@@ -568,7 +568,7 @@ def log_scan(rows, surp):
 # ---------- phone alerts (ntfy): the same overall score and Long / Short / Strong labels as the dashboard ----------
 ALERT_STATE = "alert_state.json"   # remembers each instrument's last label so you are only alerted when it changes
 ALERT_COOLDOWN_H = 4               # at most one alert per instrument in this many hours (stops buzzing when a score hovers near a line)
-W_TREND, W_MACRO, W_STRENGTH, W_COT = 40, 30, 15, 15           # must match the dashboard (index.html)
+W_TREND, W_MACRO, W_STRENGTH, W_COT = 40, 25, 10, 20           # must match the dashboard (index.html)
 MACRO_W_LOW = {"BTC": 15}                                       # Bitcoin's macro counts for less
 COT_W_LOW, COT_LOW = 7.5, {"XAUUSD", "ES", "NQ", "YM", "RTY"}   # gold and stock indices: COT counts for less
 STRONG_AT, NORMAL_AT = 80, 55                                   # score needed for "Strong" and for plain "Long" / "Short"
