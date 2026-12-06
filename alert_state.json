@@ -12,12 +12,12 @@
   "alerted": null
  },
  "NZDUSD": {
-  "level": -2,
-  "alerted": null
+  "level": -3,
+  "alerted": "2026-12-06T20:27:10"
  },
  "USDJPY": {
-  "level": 0,
-  "alerted": null
+  "level": 2,
+  "alerted": "2026-12-06T20:27:10"
  },
  "USDCAD": {
   "level": 0,
