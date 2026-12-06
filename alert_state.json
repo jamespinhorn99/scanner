@@ -1,0 +1,66 @@
+{
+ "EURUSD": {
+  "level": 0,
+  "alerted": null
+ },
+ "GBPUSD": {
+  "level": 0,
+  "alerted": null
+ },
+ "AUDUSD": {
+  "level": 0,
+  "alerted": null
+ },
+ "NZDUSD": {
+  "level": -2,
+  "alerted": null
+ },
+ "USDJPY": {
+  "level": 0,
+  "alerted": null
+ },
+ "USDCAD": {
+  "level": -2,
+  "alerted": null
+ },
+ "USDCHF": {
+  "level": 2,
+  "alerted": null
+ },
+ "XAUUSD": {
+  "level": 0,
+  "alerted": null
+ },
+ "XAGUSD": {
+  "level": 0,
+  "alerted": null
+ },
+ "HG": {
+  "level": 0,
+  "alerted": null
+ },
+ "ES": {
+  "level": 0,
+  "alerted": null
+ },
+ "NQ": {
+  "level": 0,
+  "alerted": null
+ },
+ "YM": {
+  "level": 0,
+  "alerted": null
+ },
+ "RTY": {
+  "level": 0,
+  "alerted": null
+ },
+ "ZN": {
+  "level": 0,
+  "alerted": null
+ },
+ "BTC": {
+  "level": 0,
+  "alerted": null
+ }
+}
