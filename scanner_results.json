@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:32Z",
+ "generated": "2026-12-06T14:25Z",
  "thresholds": [
   40,
   60
@@ -1747,7 +1747,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 88
+     "since": 87
     }
    },
    "cot_net": -167381,
@@ -2279,7 +2279,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 117
+     "since": 116
     }
    },
    "cot_net": -58758,
@@ -3343,7 +3343,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 18
+     "since": 17
     }
    },
    "cot_net": 65095,
@@ -8624,7 +8624,7 @@
     63028.42305,
     62848.45685
    ],
-   "chg24": 10.53,
+   "chg24": 7.15,
    "trend_score": -60,
    "tf": {
     "4h": {
@@ -8633,11 +8633,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 95
+     "since": 96
     },
     "30m": {
      "state": "bull",
-     "since": 2
+     "since": 3
     }
    },
    "cot_net": 2956,
