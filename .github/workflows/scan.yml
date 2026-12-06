@@ -16,10 +16,12 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python update_releases.py
       - run: python scanner.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - run: |
           git config user.name "scanner-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add scanner_results.json scan_log.csv releases.csv releases_pending.csv
+          git add scanner_results.json scan_log.csv releases.csv releases_pending.csv alert_state.json
           git commit -m "Update scan" || exit 0
           git pull --rebase
           git push
