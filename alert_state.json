@@ -8,11 +8,11 @@
   "alerted": null
  },
  "AUDUSD": {
-  "level": -2,
+  "level": 0,
   "alerted": "2026-12-07T05:14:53"
  },
  "NZDUSD": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-06T20:27:10"
  },
  "USDJPY": {
