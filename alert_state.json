@@ -8,8 +8,8 @@
   "alerted": null
  },
  "AUDUSD": {
-  "level": 0,
-  "alerted": null
+  "level": -2,
+  "alerted": "2026-12-07T05:14:53"
  },
  "NZDUSD": {
   "level": -3,
@@ -40,12 +40,12 @@
   "alerted": null
  },
  "NZDJPY": {
-  "level": -2,
+  "level": 0,
   "alerted": "2026-12-06T20:20:24"
  },
  "CADJPY": {
-  "level": 2,
-  "alerted": "2026-12-06T20:20:24"
+  "level": 3,
+  "alerted": "2026-12-07T05:14:53"
  },
  "CHFJPY": {
   "level": -2,
