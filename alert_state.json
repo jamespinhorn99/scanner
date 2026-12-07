@@ -12,7 +12,7 @@
   "alerted": "2026-12-07T05:14:53"
  },
  "NZDUSD": {
-  "level": -2,
+  "level": 0,
   "alerted": "2026-12-06T20:27:10"
  },
  "USDJPY": {
@@ -24,7 +24,7 @@
   "alerted": "2026-12-06T19:06:36"
  },
  "USDCHF": {
-  "level": 2,
+  "level": 0,
   "alerted": null
  },
  "EURJPY": {
