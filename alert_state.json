@@ -8,7 +8,7 @@
   "alerted": null
  },
  "AUDUSD": {
-  "level": -2,
+  "level": 0,
   "alerted": "2026-12-08T12:51:22"
  },
  "NZDUSD": {
@@ -24,8 +24,8 @@
   "alerted": "2026-12-06T19:06:36"
  },
  "USDCHF": {
-  "level": 2,
-  "alerted": "2026-12-08T12:51:22"
+  "level": 3,
+  "alerted": "2026-12-08T20:29:57"
  },
  "EURJPY": {
   "level": 0,
@@ -44,8 +44,8 @@
   "alerted": "2026-12-06T20:20:24"
  },
  "CADJPY": {
-  "level": 0,
-  "alerted": "2026-12-07T05:14:53"
+  "level": 2,
+  "alerted": "2026-12-08T20:29:57"
  },
  "CHFJPY": {
   "level": -2,
@@ -72,7 +72,7 @@
   "alerted": "2026-12-07T16:46:28"
  },
  "YM": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-08T08:23:33"
  },
  "RTY": {
