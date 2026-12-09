@@ -32,8 +32,8 @@
   "alerted": null
  },
  "GBPJPY": {
-  "level": 0,
-  "alerted": null
+  "level": 2,
+  "alerted": "2026-12-09T09:47:02"
  },
  "AUDJPY": {
   "level": 0,
