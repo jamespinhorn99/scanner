@@ -48,7 +48,7 @@
   "alerted": "2026-12-08T20:29:57"
  },
  "CHFJPY": {
-  "level": -2,
+  "level": 0,
   "alerted": "2026-12-08T12:51:22"
  },
  "XAUUSD": {
@@ -60,7 +60,7 @@
   "alerted": null
  },
  "HG": {
-  "level": -2,
+  "level": 0,
   "alerted": "2026-12-08T14:10:32"
  },
  "ES": {
