@@ -40,8 +40,8 @@
   "alerted": null
  },
  "NZDJPY": {
-  "level": 0,
-  "alerted": "2026-12-06T20:20:24"
+  "level": 2,
+  "alerted": "2026-12-09T16:35:45"
  },
  "CADJPY": {
   "level": 2,
@@ -64,11 +64,11 @@
   "alerted": "2026-12-08T14:10:32"
  },
  "ES": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-07T16:46:28"
  },
  "NQ": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-09T01:53:38"
  },
  "YM": {
@@ -76,7 +76,7 @@
   "alerted": "2026-12-09T06:03:49"
  },
  "RTY": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-08T16:28:10"
  },
  "ZN": {
