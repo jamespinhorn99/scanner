@@ -1,6 +1,5 @@
 date,currency,indicator,actual,forecast,direction,impact
 2026-12-04,USD,Non-Farm Employment Change,,92.0,1,
-2026-12-08,NZD,Official Cash Rate,3.0,3.0,1,high
 2026-12-09,CAD,Overnight Rate,,2.75,1,high
 2026-12-09,USD,Federal Funds Rate,,4.25,1,high
 2026-12-10,CHF,SNB Policy Rate,,0.0,1,high
