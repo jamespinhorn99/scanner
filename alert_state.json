@@ -20,12 +20,12 @@
   "alerted": "2026-12-10T09:12:36"
  },
  "USDCAD": {
-  "level": 0,
-  "alerted": "2026-12-06T19:06:36"
+  "level": 2,
+  "alerted": "2026-12-10T12:05:52"
  },
  "USDCHF": {
-  "level": 0,
-  "alerted": "2026-12-08T20:29:57"
+  "level": 3,
+  "alerted": "2026-12-10T12:05:52"
  },
  "EURJPY": {
   "level": 0,
@@ -48,8 +48,8 @@
   "alerted": "2026-12-08T20:29:57"
  },
  "CHFJPY": {
-  "level": 0,
-  "alerted": "2026-12-08T12:51:22"
+  "level": -2,
+  "alerted": "2026-12-10T12:05:52"
  },
  "XAUUSD": {
   "level": 0,
