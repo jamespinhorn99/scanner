@@ -1,0 +1,31 @@
+name: EMA backtest
+
+on:
+  workflow_dispatch:   # lets you press "Run workflow" by hand, including from your phone
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install packages
+        run: pip install pandas numpy yfinance
+
+      - name: Run backtest
+        run: python ema_backtest.py
+
+      - name: Show the summary on the run page
+        run: cat ema_backtest_summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save the full results
+        uses: actions/upload-artifact@v4
+        with:
+          name: ema-backtest-results
+          path: |
+            ema_backtest_results.csv
+            ema_backtest_summary.md
