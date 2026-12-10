@@ -1,7 +1,7 @@
 {
  "EURUSD": {
-  "level": 0,
-  "alerted": "2026-12-08T12:51:22"
+  "level": -2,
+  "alerted": "2026-12-10T15:34:44"
  },
  "GBPUSD": {
   "level": 0,
@@ -12,8 +12,8 @@
   "alerted": "2026-12-08T12:51:22"
  },
  "NZDUSD": {
-  "level": 0,
-  "alerted": "2026-12-07T16:46:28"
+  "level": -2,
+  "alerted": "2026-12-10T15:34:44"
  },
  "USDJPY": {
   "level": 2,
