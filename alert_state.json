@@ -28,19 +28,19 @@
   "alerted": "2026-12-08T20:29:57"
  },
  "EURJPY": {
-  "level": 0,
-  "alerted": "2026-12-09T15:02:44"
+  "level": 2,
+  "alerted": "2026-12-10T04:30:26"
  },
  "GBPJPY": {
-  "level": 2,
-  "alerted": "2026-12-09T22:37:15"
+  "level": 3,
+  "alerted": "2026-12-10T04:30:26"
  },
  "AUDJPY": {
   "level": 0,
   "alerted": null
  },
  "NZDJPY": {
-  "level": 2,
+  "level": 0,
   "alerted": "2026-12-09T16:35:45"
  },
  "CADJPY": {
@@ -64,16 +64,16 @@
   "alerted": "2026-12-08T14:10:32"
  },
  "ES": {
-  "level": -2,
-  "alerted": "2026-12-09T20:15:07"
+  "level": -3,
+  "alerted": "2026-12-10T04:30:26"
  },
  "NQ": {
   "level": 0,
   "alerted": "2026-12-09T01:53:38"
  },
  "YM": {
-  "level": 0,
-  "alerted": "2026-12-09T06:03:49"
+  "level": -3,
+  "alerted": "2026-12-10T04:30:26"
  },
  "RTY": {
   "level": -2,
