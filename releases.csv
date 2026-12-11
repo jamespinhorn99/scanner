@@ -109,3 +109,5 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-10,USD,Core CPI m/m,0.2,0.2,1,high
 2026-12-10,USD,Core CPI y/y,2.9,2.9,1,high
 2026-12-10,USD,CPI m/m,-0.1,-0.1,1,high
+2026-12-10,USD,CPI y/y,3.7,3.7,1,high
+2026-12-11,GBP,GDP m/m,0.0,0.1,1,high
