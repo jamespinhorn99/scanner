@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T13:21Z",
+ "generated": "2026-12-11T15:05Z",
  "thresholds": [
   40,
   60
@@ -670,8 +670,8 @@
     1.09992,
     1.09975
    ],
-   "chg24": -0.22,
-   "trend_score": -60,
+   "chg24": 0.08,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -679,11 +679,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 22
+     "since": 24
     },
     "30m": {
-     "state": "bull",
-     "since": 1
+     "state": "bear",
+     "since": 0
     }
    },
    "cot_net": -95094,
@@ -1204,7 +1204,7 @@
     1.31404,
     1.31386
    ],
-   "chg24": -0.38,
+   "chg24": -0.06,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -1213,11 +1213,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 22
+     "since": 24
     },
     "30m": {
      "state": "bear",
-     "since": 51
+     "since": 55
     }
    },
    "cot_net": -36015,
@@ -1738,7 +1738,7 @@
     0.67297,
     0.67278
    ],
-   "chg24": -0.64,
+   "chg24": -0.27,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -1747,11 +1747,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 23
+     "since": 25
     },
     "30m": {
      "state": "bear",
-     "since": 58
+     "since": 62
     }
    },
    "cot_net": -167381,
@@ -2272,7 +2272,7 @@
     0.54995,
     0.54985
    ],
-   "chg24": -0.26,
+   "chg24": 0.08,
    "trend_score": -60,
    "tf": {
     "4h": {
@@ -2281,11 +2281,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 22
+     "since": 24
     },
     "30m": {
      "state": "bull",
-     "since": 2
+     "since": 6
     }
    },
    "cot_net": -58758,
@@ -2806,7 +2806,7 @@
     159.56132,
     159.5779
    ],
-   "chg24": -0.01,
+   "chg24": -0.3,
    "trend_score": 60,
    "tf": {
     "4h": {
@@ -2815,11 +2815,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 67
+     "since": 69
     },
     "30m": {
      "state": "bear",
-     "since": 7
+     "since": 11
     }
    },
    "cot_net": -90615,
@@ -3340,8 +3340,8 @@
     1.42229,
     1.42242
    ],
-   "chg24": 0.24,
-   "trend_score": 60,
+   "chg24": -0.17,
+   "trend_score": 100,
    "tf": {
     "4h": {
      "state": "bull",
@@ -3349,10 +3349,10 @@
     },
     "1h": {
      "state": "bull",
-     "since": 83
+     "since": 85
     },
     "30m": {
-     "state": "bear",
+     "state": "bull",
      "since": 0
     }
    },
@@ -3874,7 +3874,7 @@
     0.83997,
     0.84015
    ],
-   "chg24": 0.0,
+   "chg24": -0.3,
    "trend_score": 60,
    "tf": {
     "4h": {
@@ -3883,11 +3883,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 27
+     "since": 29
     },
     "30m": {
      "state": "bear",
-     "since": 5
+     "since": 9
     }
    },
    "cot_net": 8252,
@@ -4408,7 +4408,7 @@
     175.43612,
     175.42678
    ],
-   "chg24": -0.23,
+   "chg24": -0.22,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -4417,11 +4417,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 19
+     "since": 21
     },
     "30m": {
      "state": "bear",
-     "since": 56
+     "since": 60
     }
    },
    "cot_net": -95094,
@@ -4942,7 +4942,7 @@
     209.64319,
     209.63575
    ],
-   "chg24": -0.38,
+   "chg24": -0.35,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -4951,11 +4951,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 18
+     "since": 20
     },
     "30m": {
      "state": "bear",
-     "since": 47
+     "since": 51
     }
    },
    "cot_net": -36015,
@@ -5476,7 +5476,7 @@
     107.32141,
     107.30186
    ],
-   "chg24": -0.62,
+   "chg24": -0.58,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -5485,11 +5485,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 20
+     "since": 22
     },
     "30m": {
      "state": "bear",
-     "since": 58
+     "since": 62
     }
    },
    "cot_net": -167381,
@@ -6011,7 +6011,7 @@
     87.70115
    ],
    "chg24": -0.22,
-   "trend_score": -60,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -6019,10 +6019,10 @@
     },
     "1h": {
      "state": "bear",
-     "since": 20
+     "since": 22
     },
     "30m": {
-     "state": "bull",
+     "state": "bear",
      "since": 0
     }
    },
@@ -6544,7 +6544,7 @@
     112.18676,
     112.18811
    ],
-   "chg24": -0.26,
+   "chg24": -0.16,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -6553,11 +6553,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 37
+     "since": 39
     },
     "30m": {
      "state": "bear",
-     "since": 84
+     "since": 88
     }
    },
    "cot_net": -65095,
@@ -7078,7 +7078,7 @@
     189.96883,
     189.94656
    ],
-   "chg24": -0.02,
+   "chg24": -0.03,
    "trend_score": -60,
    "tf": {
     "4h": {
@@ -7087,11 +7087,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 24
+     "since": 26
     },
     "30m": {
      "state": "bull",
-     "since": 4
+     "since": 8
     }
    },
    "cot_net": -8252,
@@ -7612,7 +7612,7 @@
     3840.93178,
     3840.13047
    ],
-   "chg24": -1.69,
+   "chg24": -1.88,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -7621,11 +7621,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 20
+     "since": 22
     },
     "30m": {
      "state": "bear",
-     "since": 55
+     "since": 59
     }
    },
    "cot_net": 151238,
@@ -7645,8 +7645,8 @@
    "cot_z_3m": -1.45,
    "macro_score": -56,
    "note": "US real 10y 2.81%, +0.15 in 20d",
-   "strength_gap": 0,
-   "strength_rank": "2 of 3",
+   "strength_gap": 4,
+   "strength_rank": "1 of 3",
    "strength_group": "Metals"
   },
   {
@@ -8144,7 +8144,7 @@
     47.94391,
     47.90964
    ],
-   "chg24": -3.48,
+   "chg24": -4.53,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -8153,11 +8153,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 21
+     "since": 23
     },
     "30m": {
      "state": "bear",
-     "since": 56
+     "since": 60
     }
    },
    "cot_net": 14527,
@@ -8676,7 +8676,7 @@
     5.89314,
     5.88981
    ],
-   "chg24": -1.48,
+   "chg24": -2.52,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -8685,11 +8685,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 20
+     "since": 22
     },
     "30m": {
      "state": "bear",
-     "since": 44
+     "since": 48
     }
    },
    "cot_net": 8199,
@@ -8707,8 +8707,8 @@
    "cot_change_3m": -72670,
    "cot_asof_3m": "2026-09-01",
    "cot_z_3m": -2.52,
-   "strength_gap": 4,
-   "strength_rank": "1 of 3",
+   "strength_gap": 0,
+   "strength_rank": "2 of 3",
    "strength_group": "Metals"
   },
   {
@@ -9206,7 +9206,7 @@
     7404.5509,
     7401.31905
    ],
-   "chg24": -1.96,
+   "chg24": -2.53,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -9215,11 +9215,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 123
+     "since": 125
     },
     "30m": {
      "state": "bear",
-     "since": 66
+     "since": 70
     }
    },
    "cot_net": -41410,
@@ -9240,7 +9240,7 @@
    "macro_score": -27,
    "note": "US real 10y 2.81%, +0.15 in 20d. US growth data +0.06, inflation data -0.06",
    "strength_gap": 0,
-   "strength_rank": "2 of 4",
+   "strength_rank": "3 of 4",
    "strength_group": "Indices"
   },
   {
@@ -9738,7 +9738,7 @@
     27525.95078,
     27512.57316
    ],
-   "chg24": -1.79,
+   "chg24": -3.04,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -9747,11 +9747,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 30
+     "since": 32
     },
     "30m": {
      "state": "bear",
-     "since": 40
+     "since": 44
     }
    },
    "cot_net": 15761,
@@ -9771,8 +9771,8 @@
    "cot_z_3m": -0.46,
    "macro_score": -27,
    "note": "US real 10y 2.81%, +0.15 in 20d. US growth data +0.06, inflation data -0.06",
-   "strength_gap": 4,
-   "strength_rank": "1 of 4",
+   "strength_gap": -4,
+   "strength_rank": "4 of 4",
    "strength_group": "Indices"
   },
   {
@@ -10270,7 +10270,7 @@
     51090.35068,
     51072.6059
    ],
-   "chg24": -2.04,
+   "chg24": -1.91,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -10279,11 +10279,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 33
+     "since": 35
     },
     "30m": {
      "state": "bear",
-     "since": 66
+     "since": 70
     }
    },
    "cot_net": 4097,
@@ -10303,8 +10303,8 @@
    "cot_z_3m": -1.13,
    "macro_score": -27,
    "note": "US real 10y 2.81%, +0.15 in 20d. US growth data +0.06, inflation data -0.06",
-   "strength_gap": 0,
-   "strength_rank": "3 of 4",
+   "strength_gap": 4,
+   "strength_rank": "1 of 4",
    "strength_group": "Indices"
   },
   {
@@ -10802,7 +10802,7 @@
     2758.94296,
     2757.96741
    ],
-   "chg24": -2.1,
+   "chg24": -2.28,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -10811,11 +10811,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 101
+     "since": 103
     },
     "30m": {
      "state": "bear",
-     "since": 55
+     "since": 59
     }
    },
    "cot_net": -17681,
@@ -10835,8 +10835,8 @@
    "cot_z_3m": 1.43,
    "macro_score": -33,
    "note": "US real 10y 2.81%, +0.15 in 20d. US growth data +0.06, inflation data -0.06",
-   "strength_gap": -4,
-   "strength_rank": "4 of 4",
+   "strength_gap": 0,
+   "strength_rank": "2 of 4",
    "strength_group": "Indices"
   },
   {
@@ -11334,7 +11334,7 @@
     106.109,
     106.11398
    ],
-   "chg24": 0.37,
+   "chg24": 0.65,
    "trend_score": 100,
    "tf": {
     "4h": {
@@ -11343,11 +11343,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 111
+     "since": 113
     },
     "30m": {
      "state": "bull",
-     "since": 111
+     "since": 115
     }
    },
    "cot_net": -880046,
@@ -11863,7 +11863,7 @@
     59042.33423,
     58921.69669
    ],
-   "chg24": -2.81,
+   "chg24": -2.98,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -11872,11 +11872,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 20
+     "since": 22
     },
     "30m": {
      "state": "bear",
-     "since": 58
+     "since": 62
     }
    },
    "cot_net": 2956,
@@ -11895,7 +11895,7 @@
    "cot_asof_3m": "2026-09-01",
    "cot_z_3m": 2.42,
    "macro_score": -52,
-   "note": "real 10y +0.15 in 20d; dollar +2.6% in 20d; Fed balance sheet +0.0% in 13w; M2 +5.9% y/y; VIX 26.2"
+   "note": "real 10y +0.15 in 20d; dollar +2.6% in 20d; Fed balance sheet +0.0% in 13w; M2 +5.9% y/y; VIX 25.6"
   },
   {
    "symbol": "DXY",
@@ -12392,8 +12392,8 @@
     103.6229,
     103.63827
    ],
-   "chg24": 0.17,
-   "trend_score": 60,
+   "chg24": 0.06,
+   "trend_score": 100,
    "tf": {
     "4h": {
      "state": "bull",
@@ -12401,10 +12401,10 @@
     },
     "1h": {
      "state": "bull",
-     "since": 24
+     "since": 26
     },
     "30m": {
-     "state": "bear",
+     "state": "bull",
      "since": 0
     }
    },
