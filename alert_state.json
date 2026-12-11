@@ -56,12 +56,12 @@
   "alerted": null
  },
  "XAGUSD": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-11T05:03:47"
  },
  "HG": {
-  "level": -2,
-  "alerted": "2026-12-11T15:05:27"
+  "level": -3,
+  "alerted": "2026-12-11T19:29:09"
  },
  "ES": {
   "level": -2,
@@ -72,11 +72,11 @@
   "alerted": "2026-12-11T15:05:27"
  },
  "YM": {
-  "level": -2,
-  "alerted": "2026-12-10T08:36:52"
+  "level": -3,
+  "alerted": "2026-12-11T19:29:09"
  },
  "RTY": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-11T16:40:50"
  },
  "ZN": {
