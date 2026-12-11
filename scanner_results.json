@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:29Z",
+ "generated": "2026-12-11T20:48Z",
  "thresholds": [
   40,
   60
@@ -8,31 +8,31 @@
  "cot_neutral": 3.0,
  "strength": {
   "d1": {
-   "EUR": -0.102,
-   "GBP": -0.196,
-   "AUD": -0.271,
-   "NZD": 0.126,
-   "USD": -0.129,
-   "CAD": 0.09,
-   "CHF": 0.298,
-   "JPY": 0.183
+   "EUR": -0.032,
+   "GBP": -0.217,
+   "AUD": 0.077,
+   "NZD": 0.348,
+   "USD": -0.234,
+   "CAD": -0.007,
+   "CHF": 0.107,
+   "JPY": -0.043
   },
   "d5": {
-   "EUR": 0.111,
-   "GBP": 0.065,
-   "AUD": -0.498,
-   "NZD": 0.653,
-   "USD": 0.722,
-   "CAD": -0.57,
-   "CHF": -0.546,
-   "JPY": 0.062
+   "EUR": 0.189,
+   "GBP": -0.005,
+   "AUD": -0.351,
+   "NZD": 0.707,
+   "USD": 0.69,
+   "CAD": -0.648,
+   "CHF": -0.759,
+   "JPY": 0.177
   }
  },
  "dxy": {
   "state": "bull",
-  "since": 134,
-  "gap": 0.258,
-  "price": 105.454
+  "since": 135,
+  "gap": 0.269,
+  "price": 105.506
  },
  "economy": {
   "USD": {
@@ -179,11 +179,10 @@
    "symbol": "EURUSD",
    "market": "Forex",
    "state": "bear",
-   "since": 136,
-   "gap": -0.245,
-   "price": 1.07875,
+   "since": 137,
+   "gap": -0.258,
+   "price": 1.07863,
    "chart": [
-    1.10278,
     1.10278,
     1.10205,
     1.10193,
@@ -302,10 +301,10 @@
     1.07724,
     1.0812,
     1.0826,
-    1.07875
+    1.07875,
+    1.07863
    ],
    "ema20": [
-    1.10921,
     1.10859,
     1.10797,
     1.1074,
@@ -424,10 +423,10 @@
     1.0837,
     1.08346,
     1.08338,
-    1.08294
+    1.08294,
+    1.08253
    ],
    "ema50": [
-    1.11387,
     1.11343,
     1.11299,
     1.11255,
@@ -546,10 +545,10 @@
     1.08621,
     1.08602,
     1.08588,
-    1.0856
+    1.0856,
+    1.08533
    ],
    "ema200": [
-    1.12259,
     1.12239,
     1.12219,
     1.12199,
@@ -668,56 +667,56 @@
     1.10011,
     1.09992,
     1.09975,
-    1.09954
+    1.09954,
+    1.09933
    ],
-   "chg24": 0.16,
+   "chg24": 0.26,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 136
+     "since": 137
     },
     "1h": {
      "state": "bear",
-     "since": 28
+     "since": 29
     },
     "30m": {
      "state": "bear",
-     "since": 8
+     "since": 11
     }
    },
-   "cot_net": -95094,
-   "cot_change": 27810,
-   "cot_pct": 21,
-   "cot_share": -17.1,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -10.4,
-   "cot_usd_share": 23.7,
-   "cot_sharechg_1w": 1.8,
-   "cot_z_1w": 0.43,
-   "cot_sharechg_1m": 6.4,
-   "cot_change_1m": 62697,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.76,
-   "cot_sharechg_3m": 1.4,
-   "cot_change_3m": -70169,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": 0.09,
+   "cot_net": -82516,
+   "cot_change": 12578,
+   "cot_pct": 24,
+   "cot_share": -15.6,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -9.0,
+   "cot_usd_share": 22.1,
+   "cot_sharechg_1w": 1.5,
+   "cot_z_1w": 0.37,
+   "cot_sharechg_1m": 5.8,
+   "cot_change_1m": 53880,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 0.7,
+   "cot_sharechg_3m": 1.9,
+   "cot_change_3m": -39900,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": 0.12,
    "macro_score": -57,
    "rate_diff": -1.35,
    "real_diff": -1.35,
    "econ_diff": -20,
-   "strength_gap": 1
+   "strength_gap": 3
   },
   {
    "symbol": "GBPUSD",
    "market": "Forex",
    "state": "bear",
-   "since": 136,
-   "gap": -0.224,
-   "price": 1.29251,
+   "since": 137,
+   "gap": -0.241,
+   "price": 1.29152,
    "chart": [
-    1.32109,
     1.3209,
     1.32072,
     1.32031,
@@ -836,10 +835,10 @@
     1.29031,
     1.29452,
     1.29569,
-    1.29251
+    1.29251,
+    1.29152
    ],
    "ema20": [
-    1.32753,
     1.3269,
     1.32631,
     1.32574,
@@ -958,10 +957,10 @@
     1.29849,
     1.29811,
     1.29788,
-    1.29737
+    1.29737,
+    1.29681
    ],
    "ema50": [
-    1.33302,
     1.33255,
     1.33209,
     1.33162,
@@ -1080,10 +1079,10 @@
     1.30106,
     1.30081,
     1.30061,
-    1.30029
+    1.30029,
+    1.29995
    ],
    "ema200": [
-    1.33494,
     1.3348,
     1.33466,
     1.33452,
@@ -1202,56 +1201,56 @@
     1.31423,
     1.31404,
     1.31385,
-    1.31364
+    1.31364,
+    1.31342
    ],
-   "chg24": 0.0,
+   "chg24": 0.09,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 136
+     "since": 137
     },
     "1h": {
      "state": "bear",
-     "since": 28
+     "since": 29
     },
     "30m": {
      "state": "bear",
-     "since": 63
+     "since": 66
     }
    },
-   "cot_net": -36015,
-   "cot_change": 598,
-   "cot_pct": 22,
-   "cot_share": -18.3,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -12.8,
-   "cot_usd_share": 23.7,
-   "cot_sharechg_1w": 1.0,
-   "cot_z_1w": 0.22,
-   "cot_sharechg_1m": 8.4,
-   "cot_change_1m": 23806,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.9,
-   "cot_sharechg_3m": 6.6,
-   "cot_change_3m": 13560,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": 0.43,
+   "cot_net": -10735,
+   "cot_change": 25280,
+   "cot_pct": 28,
+   "cot_share": -12.7,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -3.3,
+   "cot_usd_share": 22.1,
+   "cot_sharechg_1w": 5.5,
+   "cot_z_1w": 1.23,
+   "cot_sharechg_1m": 10.5,
+   "cot_change_1m": 32481,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 1.13,
+   "cot_sharechg_3m": 11.7,
+   "cot_change_3m": 48101,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": 0.76,
    "macro_score": -4,
    "rate_diff": 0.0,
    "real_diff": 0.05,
    "econ_diff": -6,
-   "strength_gap": -1
+   "strength_gap": 1
   },
   {
    "symbol": "AUDUSD",
    "market": "Forex",
    "state": "bear",
-   "since": 171,
-   "gap": -0.477,
-   "price": 0.65249,
+   "since": 172,
+   "gap": -0.482,
+   "price": 0.65266,
    "chart": [
-    0.67774,
     0.67742,
     0.67677,
     0.67586,
@@ -1370,10 +1369,10 @@
     0.64922,
     0.65159,
     0.65385,
-    0.65249
+    0.65249,
+    0.65266
    ],
    "ema20": [
-    0.68307,
     0.68253,
     0.68198,
     0.6814,
@@ -1492,10 +1491,10 @@
     0.6563,
     0.65585,
     0.65566,
-    0.65536
+    0.65536,
+    0.6551
    ],
    "ema50": [
-    0.68851,
     0.68808,
     0.68764,
     0.68717,
@@ -1614,10 +1613,10 @@
     0.65925,
     0.65895,
     0.65875,
-    0.6585
+    0.6585,
+    0.65827
    ],
    "ema200": [
-    0.69709,
     0.69689,
     0.69669,
     0.69648,
@@ -1736,56 +1735,56 @@
     0.67318,
     0.67297,
     0.67278,
-    0.67257
+    0.67257,
+    0.67238
    ],
-   "chg24": 0.27,
+   "chg24": 0.34,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 171
+     "since": 172
     },
     "1h": {
      "state": "bear",
-     "since": 29
+     "since": 30
     },
     "30m": {
      "state": "bear",
-     "since": 70
+     "since": 73
     }
    },
-   "cot_net": -167381,
-   "cot_change": 17447,
-   "cot_pct": 17,
-   "cot_share": -28.9,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -34.0,
-   "cot_usd_share": 23.7,
-   "cot_sharechg_1w": 2.2,
-   "cot_z_1w": 0.47,
-   "cot_sharechg_1m": 5.3,
-   "cot_change_1m": -37924,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.48,
-   "cot_sharechg_3m": -6.8,
-   "cot_change_3m": -127975,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -0.34,
+   "cot_net": -95822,
+   "cot_change": 71559,
+   "cot_pct": 39,
+   "cot_share": -20.3,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -18.6,
+   "cot_usd_share": 22.1,
+   "cot_sharechg_1w": 8.5,
+   "cot_z_1w": 1.81,
+   "cot_sharechg_1m": 14.6,
+   "cot_change_1m": 55931,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 1.34,
+   "cot_sharechg_3m": -1.3,
+   "cot_change_3m": -60952,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.06,
    "macro_score": 9,
    "rate_diff": 0.85,
    "real_diff": 0.63,
    "econ_diff": -16,
-   "strength_gap": -2
+   "strength_gap": 5
   },
   {
    "symbol": "NZDUSD",
    "market": "Forex",
    "state": "bear",
-   "since": 192,
-   "gap": -0.295,
+   "since": 193,
+   "gap": -0.293,
    "price": 0.53844,
    "chart": [
-    0.55258,
     0.55252,
     0.55215,
     0.552,
@@ -1904,10 +1903,10 @@
     0.53502,
     0.53824,
     0.5394,
+    0.53844,
     0.53844
    ],
    "ema20": [
-    0.55602,
     0.55569,
     0.55535,
     0.55503,
@@ -2026,10 +2025,10 @@
     0.53963,
     0.53949,
     0.53949,
-    0.53939
+    0.53939,
+    0.5393
    ],
    "ema50": [
-    0.55858,
     0.55835,
     0.5581,
     0.55786,
@@ -2148,10 +2147,10 @@
     0.54127,
     0.54115,
     0.54109,
-    0.54098
+    0.54098,
+    0.54088
    ],
    "ema200": [
-    0.56399,
     0.56388,
     0.56376,
     0.56364,
@@ -2270,56 +2269,56 @@
     0.55007,
     0.54995,
     0.54984,
-    0.54973
+    0.54973,
+    0.54962
    ],
-   "chg24": 0.48,
+   "chg24": 0.56,
    "trend_score": -60,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 192
+     "since": 193
     },
     "1h": {
      "state": "bear",
-     "since": 28
+     "since": 29
     },
     "30m": {
      "state": "bull",
-     "since": 14
+     "since": 17
     }
    },
-   "cot_net": -58758,
-   "cot_change": 4456,
-   "cot_pct": 28,
-   "cot_share": -29.3,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -34.8,
-   "cot_usd_share": 23.7,
-   "cot_sharechg_1w": 1.5,
-   "cot_z_1w": 0.27,
-   "cot_sharechg_1m": 7.8,
-   "cot_change_1m": 1257,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.59,
-   "cot_sharechg_3m": -8.5,
-   "cot_change_3m": -50737,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -0.42,
+   "cot_net": -52069,
+   "cot_change": 6689,
+   "cot_pct": 33,
+   "cot_share": -24.1,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -26.1,
+   "cot_usd_share": 22.1,
+   "cot_sharechg_1w": 5.1,
+   "cot_z_1w": 0.94,
+   "cot_sharechg_1m": 10.3,
+   "cot_change_1m": 3297,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 0.79,
+   "cot_sharechg_3m": -11.4,
+   "cot_change_3m": -58301,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.56,
    "macro_score": -58,
    "rate_diff": -1.0,
    "real_diff": -1.01,
    "econ_diff": -35,
-   "strength_gap": 3
+   "strength_gap": 7
   },
   {
    "symbol": "USDJPY",
    "market": "Forex",
    "state": "bull",
-   "since": 76,
-   "gap": 0.246,
-   "price": 161.27901,
+   "since": 77,
+   "gap": 0.243,
+   "price": 161.395,
    "chart": [
-    159.76801,
     159.686,
     159.644,
     159.51801,
@@ -2438,10 +2437,10 @@
     161.608,
     161.22501,
     161.228,
-    161.27901
+    161.27901,
+    161.395
    ],
    "ema20": [
-    159.48145,
     159.50093,
     159.51456,
     159.51488,
@@ -2560,10 +2559,10 @@
     161.15305,
     161.15991,
     161.16639,
-    161.17712
+    161.17712,
+    161.19787
    ],
    "ema50": [
-    158.8844,
     158.91584,
     158.94439,
     158.96689,
@@ -2682,10 +2681,10 @@
     160.72337,
     160.74304,
     160.76206,
-    160.78233
+    160.78233,
+    160.80636
    ],
    "ema200": [
-    158.1618,
     158.17696,
     158.19156,
     158.20476,
@@ -2804,56 +2803,56 @@
     159.54435,
     159.56107,
     159.57766,
-    159.59459
+    159.59459,
+    159.6125
    ],
-   "chg24": -0.18,
+   "chg24": -0.21,
    "trend_score": 60,
    "tf": {
     "4h": {
      "state": "bull",
-     "since": 76
+     "since": 77
     },
     "1h": {
      "state": "bull",
-     "since": 73
+     "since": 74
     },
     "30m": {
      "state": "bear",
-     "since": 19
+     "since": 22
     }
    },
-   "cot_net": -90615,
-   "cot_change": 49103,
-   "cot_pct": 44,
-   "cot_share": 2.0,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": 19.8,
-   "cot_usd_share": 23.7,
-   "cot_sharechg_1w": 4.4,
-   "cot_z_1w": 0.81,
-   "cot_sharechg_1m": 1.0,
-   "cot_change_1m": 11706,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.08,
-   "cot_sharechg_3m": -26.2,
-   "cot_change_3m": -182842,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -1.2,
+   "cot_net": -40557,
+   "cot_change": 50058,
+   "cot_pct": 50,
+   "cot_share": 6.6,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": 8.8,
+   "cot_usd_share": 22.1,
+   "cot_sharechg_1w": 4.7,
+   "cot_z_1w": 0.87,
+   "cot_sharechg_1m": 9.0,
+   "cot_change_1m": 82556,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 0.76,
+   "cot_sharechg_3m": -7.5,
+   "cot_change_3m": -29761,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.34,
    "macro_score": 48,
    "rate_diff": 2.75,
    "real_diff": 1.15,
    "econ_diff": 1,
-   "strength_gap": -4
+   "strength_gap": -2
   },
   {
    "symbol": "USDCAD",
    "market": "Forex",
    "state": "bull",
-   "since": 11,
-   "gap": 0.249,
-   "price": 1.43709,
+   "since": 12,
+   "gap": 0.258,
+   "price": 1.43784,
    "chart": [
-    1.42667,
     1.4267,
     1.42754,
     1.42789,
@@ -2972,10 +2971,10 @@
     1.44095,
     1.43719,
     1.43537,
-    1.43709
+    1.43709,
+    1.43784
    ],
    "ema20": [
-    1.42269,
     1.42308,
     1.4235,
     1.42392,
@@ -3094,10 +3093,10 @@
     1.43163,
     1.43216,
     1.43247,
-    1.43291
+    1.43291,
+    1.43338
    ],
    "ema50": [
-    1.41544,
     1.41588,
     1.41634,
     1.41679,
@@ -3216,10 +3215,10 @@
     1.42843,
     1.42878,
     1.42904,
-    1.42935
+    1.42935,
+    1.42968
    ],
    "ema200": [
-    1.40924,
     1.40942,
     1.4096,
     1.40978,
@@ -3338,56 +3337,56 @@
     1.42214,
     1.42229,
     1.42242,
-    1.42257
+    1.42257,
+    1.42272
    ],
-   "chg24": -0.19,
+   "chg24": -0.24,
    "trend_score": 100,
    "tf": {
     "4h": {
      "state": "bull",
-     "since": 11
+     "since": 12
     },
     "1h": {
      "state": "bull",
-     "since": 89
+     "since": 90
     },
     "30m": {
      "state": "bull",
-     "since": 8
+     "since": 11
     }
    },
-   "cot_net": 65095,
-   "cot_change": 30124,
-   "cot_pct": 60,
-   "cot_share": 21.1,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -18.4,
-   "cot_usd_share": 23.7,
-   "cot_sharechg_1w": 4.4,
-   "cot_z_1w": 0.88,
-   "cot_sharechg_1m": 0.6,
-   "cot_change_1m": 23320,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.05,
-   "cot_sharechg_3m": -12.1,
-   "cot_change_3m": -43048,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -0.65,
+   "cot_net": 105031,
+   "cot_change": 39936,
+   "cot_pct": 71,
+   "cot_share": 25.6,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -29.1,
+   "cot_usd_share": 22.1,
+   "cot_sharechg_1w": 4.6,
+   "cot_z_1w": 0.94,
+   "cot_sharechg_1m": 7.4,
+   "cot_change_1m": 72439,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 0.69,
+   "cot_sharechg_3m": -0.1,
+   "cot_change_3m": 34532,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.01,
    "macro_score": 17,
    "rate_diff": 1.25,
    "real_diff": 0.64,
    "econ_diff": -14,
-   "strength_gap": -2
+   "strength_gap": -4
   },
   {
    "symbol": "USDCHF",
    "market": "Forex",
    "state": "bull",
-   "since": 54,
-   "gap": 0.582,
-   "price": 0.8608,
+   "since": 55,
+   "gap": 0.589,
+   "price": 0.86274,
    "chart": [
-    0.83943,
     0.8382,
     0.83928,
     0.83905,
@@ -3506,10 +3505,10 @@
     0.86496,
     0.8604,
     0.85872,
-    0.8608
+    0.8608,
+    0.86274
    ],
    "ema20": [
-    0.83241,
     0.83296,
     0.83356,
     0.83409,
@@ -3628,10 +3627,10 @@
     0.85747,
     0.85775,
     0.85784,
-    0.85812
+    0.85812,
+    0.85856
    ],
    "ema50": [
-    0.82735,
     0.82777,
     0.82822,
     0.82865,
@@ -3750,10 +3749,10 @@
     0.85229,
     0.8526,
     0.85284,
-    0.85316
+    0.85316,
+    0.85353
    ],
    "ema200": [
-    0.82474,
     0.82487,
     0.82501,
     0.82515,
@@ -3872,56 +3871,56 @@
     0.83976,
     0.83996,
     0.84015,
-    0.84036
+    0.84036,
+    0.84058
    ],
-   "chg24": -0.28,
+   "chg24": -0.43,
    "trend_score": 100,
    "tf": {
     "4h": {
      "state": "bull",
-     "since": 54
+     "since": 55
     },
     "1h": {
      "state": "bull",
-     "since": 33
+     "since": 34
     },
     "30m": {
      "state": "bull",
-     "since": 3
+     "since": 6
     }
    },
-   "cot_net": 8252,
-   "cot_change": 4217,
-   "cot_pct": 30,
-   "cot_share": 14.8,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -5.9,
-   "cot_usd_share": 23.7,
-   "cot_sharechg_1w": 1.2,
-   "cot_z_1w": 0.29,
-   "cot_sharechg_1m": -5.8,
-   "cot_change_1m": -8337,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": -0.7,
-   "cot_sharechg_3m": -10.5,
-   "cot_change_3m": -14624,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -0.68,
+   "cot_net": 20487,
+   "cot_change": 12235,
+   "cot_pct": 47,
+   "cot_share": 18.3,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -14.5,
+   "cot_usd_share": 22.1,
+   "cot_sharechg_1w": 3.5,
+   "cot_z_1w": 0.89,
+   "cot_sharechg_1m": 1.3,
+   "cot_change_1m": 11334,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 0.16,
+   "cot_sharechg_3m": -6.7,
+   "cot_change_3m": -9498,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.43,
    "macro_score": 58,
    "rate_diff": 4.0,
    "real_diff": 1.76,
    "econ_diff": 2,
-   "strength_gap": -5
+   "strength_gap": -6
   },
   {
    "symbol": "EURJPY",
    "market": "Forex",
    "state": "bear",
-   "since": 0,
-   "gap": -0.0,
-   "price": 173.948,
+   "since": 1,
+   "gap": -0.015,
+   "price": 174.033,
    "chart": [
-    176.121,
     175.98599,
     175.894,
     175.73801,
@@ -4040,10 +4039,10 @@
     174.02901,
     174.278,
     174.498,
-    173.948
+    173.948,
+    174.033
    ],
    "ema20": [
-    176.84198,
     176.76046,
     176.67794,
     176.58842,
@@ -4162,10 +4161,10 @@
     174.5841,
     174.55495,
     174.54953,
-    174.49224
+    174.49224,
+    174.4485
    ],
    "ema50": [
-    176.91993,
     176.8833,
     176.84451,
     176.80112,
@@ -4284,10 +4283,10 @@
     174.52494,
     174.51525,
     174.51458,
-    174.49236
+    174.49236,
+    174.47434
    ],
    "ema200": [
-    177.49403,
     177.47903,
     177.46326,
     177.44609,
@@ -4406,56 +4405,56 @@
     175.44778,
     175.43614,
     175.4268,
-    175.41209
+    175.41209,
+    175.39837
    ],
-   "chg24": -0.02,
+   "chg24": 0.06,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 0
+     "since": 1
     },
     "1h": {
      "state": "bear",
-     "since": 25
+     "since": 26
     },
     "30m": {
      "state": "bear",
-     "since": 68
+     "since": 71
     }
    },
-   "cot_net": -95094,
-   "cot_change": 27810,
-   "cot_pct": 14,
-   "cot_share": -15.1,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -10.4,
-   "cot_jpy_share": 19.8,
-   "cot_sharechg_1w": 6.2,
-   "cot_z_1w": 1.91,
-   "cot_sharechg_1m": 7.4,
-   "cot_change_1m": 62697,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.99,
-   "cot_sharechg_3m": -24.8,
-   "cot_change_3m": -70169,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -1.74,
+   "cot_net": -82516,
+   "cot_change": 12578,
+   "cot_pct": 26,
+   "cot_share": -8.9,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -9.0,
+   "cot_jpy_share": 8.8,
+   "cot_sharechg_1w": 6.1,
+   "cot_z_1w": 1.85,
+   "cot_sharechg_1m": 14.9,
+   "cot_change_1m": 53880,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 1.97,
+   "cot_sharechg_3m": -5.6,
+   "cot_change_3m": -39900,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.39,
    "macro_score": 3,
    "rate_diff": 1.4,
    "real_diff": -0.2,
    "econ_diff": -19,
-   "strength_gap": -3
+   "strength_gap": 1
   },
   {
    "symbol": "GBPJPY",
    "market": "Forex",
    "state": "bull",
-   "since": 14,
-   "gap": 0.021,
-   "price": 208.465,
+   "since": 15,
+   "gap": 0.003,
+   "price": 208.446,
    "chart": [
-    211.058,
     210.96899,
     210.847,
     210.61301,
@@ -4574,10 +4573,10 @@
     208.511,
     208.69501,
     208.896,
-    208.465
+    208.465,
+    208.446
    ],
    "ema20": [
-    211.70029,
     211.63064,
     211.55601,
     211.4662,
@@ -4696,10 +4695,10 @@
     209.23749,
     209.18583,
     209.15822,
-    209.0922
+    209.0922,
+    209.03066
    ],
    "ema50": [
-    211.7793,
     211.74753,
     211.71221,
     211.66911,
@@ -4818,10 +4817,10 @@
     209.09488,
     209.0792,
     209.07201,
-    209.04821
+    209.04821,
+    209.02459
    ],
    "ema200": [
-    211.12398,
     211.12243,
     211.11969,
     211.11465,
@@ -4940,56 +4939,56 @@
     209.65216,
     209.64263,
     209.6352,
-    209.62356
+    209.62356,
+    209.61184
    ],
-   "chg24": -0.18,
+   "chg24": -0.1,
    "trend_score": 0,
    "tf": {
     "4h": {
      "state": "bull",
-     "since": 14
+     "since": 15
     },
     "1h": {
      "state": "bear",
-     "since": 24
+     "since": 25
     },
     "30m": {
      "state": "bear",
-     "since": 59
+     "since": 62
     }
    },
-   "cot_net": -36015,
-   "cot_change": 598,
-   "cot_pct": 19,
-   "cot_share": -16.3,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -12.8,
-   "cot_jpy_share": 19.8,
-   "cot_sharechg_1w": 5.5,
-   "cot_z_1w": 1.28,
-   "cot_sharechg_1m": 9.4,
-   "cot_change_1m": 23806,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.92,
-   "cot_sharechg_3m": -19.7,
-   "cot_change_3m": 13560,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -1.39,
+   "cot_net": -10735,
+   "cot_change": 25280,
+   "cot_pct": 43,
+   "cot_share": -6.1,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -3.3,
+   "cot_jpy_share": 8.8,
+   "cot_sharechg_1w": 10.2,
+   "cot_z_1w": 2.33,
+   "cot_sharechg_1m": 19.6,
+   "cot_change_1m": 32481,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 1.9,
+   "cot_sharechg_3m": 4.2,
+   "cot_change_3m": 48101,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": 0.3,
    "macro_score": 44,
    "rate_diff": 2.75,
    "real_diff": 1.2,
    "econ_diff": -5,
-   "strength_gap": -5
+   "strength_gap": -1
   },
   {
    "symbol": "AUDJPY",
    "market": "Forex",
    "state": "bear",
-   "since": 30,
-   "gap": -0.232,
-   "price": 105.198,
+   "since": 31,
+   "gap": -0.239,
+   "price": 105.297,
    "chart": [
-    108.254,
     108.135,
     108.006,
     107.777,
@@ -5108,10 +5107,10 @@
     104.885,
     105.025,
     105.356,
-    105.198
+    105.198,
+    105.297
    ],
    "ema20": [
-    108.8944,
     108.82208,
     108.74436,
     108.65223,
@@ -5230,10 +5229,10 @@
     105.72489,
     105.65823,
     105.62945,
-    105.58836
+    105.58836,
+    105.56061
    ],
    "ema50": [
-    109.3484,
     109.30082,
     109.25004,
     109.19227,
@@ -5352,10 +5351,10 @@
     105.91565,
     105.88073,
     105.86015,
-    105.83418
+    105.83418,
+    105.81312
    ],
    "ema200": [
-    110.20557,
     110.18497,
     110.16329,
     110.13954,
@@ -5474,56 +5473,56 @@
     107.34453,
     107.32145,
     107.30189,
-    107.28096
+    107.28096,
+    107.26122
    ],
-   "chg24": 0.07,
+   "chg24": 0.14,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 30
+     "since": 31
     },
     "1h": {
      "state": "bear",
-     "since": 26
+     "since": 27
     },
     "30m": {
      "state": "bear",
-     "since": 70
+     "since": 73
     }
    },
-   "cot_net": -167381,
-   "cot_change": 17447,
-   "cot_pct": 26,
-   "cot_share": -26.9,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -34.0,
-   "cot_jpy_share": 19.8,
-   "cot_sharechg_1w": 6.6,
-   "cot_z_1w": 1.33,
-   "cot_sharechg_1m": 6.3,
-   "cot_change_1m": -37924,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.53,
-   "cot_sharechg_3m": -33.0,
-   "cot_change_3m": -127975,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -1.49,
+   "cot_net": -95822,
+   "cot_change": 71559,
+   "cot_pct": 43,
+   "cot_share": -13.7,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -18.6,
+   "cot_jpy_share": 8.8,
+   "cot_sharechg_1w": 13.2,
+   "cot_z_1w": 2.6,
+   "cot_sharechg_1m": 23.6,
+   "cot_change_1m": 55931,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 1.97,
+   "cot_sharechg_3m": -8.8,
+   "cot_change_3m": -60952,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.4,
    "macro_score": 45,
    "rate_diff": 3.6,
    "real_diff": 1.78,
    "econ_diff": -15,
-   "strength_gap": -6
+   "strength_gap": 3
   },
   {
    "symbol": "NZDJPY",
    "market": "Forex",
    "state": "bear",
-   "since": 4,
+   "since": 5,
    "gap": -0.049,
-   "price": 86.812,
+   "price": 86.876,
    "chart": [
-    88.246,
     88.198,
     88.125,
     88.025,
@@ -5642,10 +5641,10 @@
     86.433,
     86.773,
     86.92,
-    86.812
+    86.812,
+    86.876
    ],
    "ema20": [
-    88.64252,
     88.60019,
     88.55493,
     88.50446,
@@ -5764,10 +5763,10 @@
     86.9305,
     86.9155,
     86.91593,
-    86.90603
+    86.90603,
+    86.90317
    ],
    "ema50": [
-    88.71665,
     88.69631,
     88.67391,
     88.64846,
@@ -5886,10 +5885,10 @@
     86.96264,
     86.9552,
     86.95382,
-    86.94826
+    86.94826,
+    86.94542
    ],
    "ema200": [
-    89.16827,
     89.15862,
     89.14833,
     89.13716,
@@ -6008,56 +6007,56 @@
     87.71816,
     87.70875,
     87.7009,
-    87.69206
+    87.69206,
+    87.68394
    ],
-   "chg24": 0.27,
+   "chg24": 0.38,
    "trend_score": -60,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 4
+     "since": 5
     },
     "1h": {
      "state": "bear",
-     "since": 26
+     "since": 27
     },
     "30m": {
      "state": "bull",
-     "since": 7
+     "since": 10
     }
    },
-   "cot_net": -58758,
-   "cot_change": 4456,
-   "cot_pct": 25,
-   "cot_share": -27.3,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -34.8,
-   "cot_jpy_share": 19.8,
-   "cot_sharechg_1w": 6.0,
-   "cot_z_1w": 1.16,
-   "cot_sharechg_1m": 8.8,
-   "cot_change_1m": 1257,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.66,
-   "cot_sharechg_3m": -34.7,
-   "cot_change_3m": -50737,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -1.66,
+   "cot_net": -52069,
+   "cot_change": 6689,
+   "cot_pct": 43,
+   "cot_share": -17.5,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -26.1,
+   "cot_jpy_share": 8.8,
+   "cot_sharechg_1w": 9.8,
+   "cot_z_1w": 1.88,
+   "cot_sharechg_1m": 19.4,
+   "cot_change_1m": 3297,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 1.44,
+   "cot_sharechg_3m": -18.9,
+   "cot_change_3m": -58301,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.9,
    "macro_score": 1,
    "rate_diff": 1.75,
    "real_diff": 0.13,
    "econ_diff": -34,
-   "strength_gap": -1
+   "strength_gap": 5
   },
   {
    "symbol": "CADJPY",
    "market": "Forex",
    "state": "bear",
-   "since": 0,
-   "gap": -0.003,
-   "price": 112.226,
+   "since": 1,
+   "gap": -0.014,
+   "price": 112.247,
    "chart": [
-    111.985,
     111.883,
     111.83,
     111.715,
@@ -6176,10 +6175,10 @@
     112.151,
     112.181,
     112.322,
-    112.226
+    112.226,
+    112.247
    ],
    "ema20": [
-    112.09579,
     112.07552,
     112.05214,
     112.02003,
@@ -6298,10 +6297,10 @@
     112.56644,
     112.52973,
     112.50995,
-    112.48291
+    112.48291,
+    112.46044
    ],
    "ema50": [
-    112.25007,
     112.23567,
     112.21976,
     112.19997,
@@ -6420,10 +6419,10 @@
     112.51682,
     112.50365,
     112.49653,
-    112.48592
+    112.48592,
+    112.47655
    ],
    "ema200": [
-    112.23347,
     112.22999,
     112.22601,
     112.22092,
@@ -6542,56 +6541,56 @@
     112.18675,
     112.18669,
     112.18804,
-    112.18842
+    112.18842,
+    112.189
    ],
    "chg24": 0.02,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 0
+     "since": 1
     },
     "1h": {
      "state": "bear",
-     "since": 43
+     "since": 44
     },
     "30m": {
      "state": "bear",
-     "since": 96
+     "since": 99
     }
    },
-   "cot_net": -65095,
-   "cot_change": -30124,
-   "cot_pct": 48,
-   "cot_share": -19.1,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -18.4,
-   "cot_jpy_share": 19.8,
-   "cot_sharechg_1w": -0.0,
-   "cot_z_1w": -0.0,
-   "cot_sharechg_1m": 0.3,
-   "cot_change_1m": -23320,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.04,
-   "cot_sharechg_3m": -14.1,
-   "cot_change_3m": 43048,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -0.85,
+   "cot_net": -105031,
+   "cot_change": -39936,
+   "cot_pct": 50,
+   "cot_share": -19.0,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -29.1,
+   "cot_jpy_share": 8.8,
+   "cot_sharechg_1w": 0.1,
+   "cot_z_1w": 0.03,
+   "cot_sharechg_1m": 1.6,
+   "cot_change_1m": -72439,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 0.19,
+   "cot_sharechg_3m": -7.4,
+   "cot_change_3m": -34532,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.44,
    "macro_score": 42,
    "rate_diff": 1.5,
    "real_diff": 0.51,
    "econ_diff": 15,
-   "strength_gap": -2
+   "strength_gap": 2
   },
   {
    "symbol": "CHFJPY",
    "market": "Forex",
    "state": "bear",
-   "since": 51,
-   "gap": -0.338,
-   "price": 187.351,
+   "since": 52,
+   "gap": -0.347,
+   "price": 187.06599,
    "chart": [
-    190.31599,
     190.328,
     190.205,
     190.089,
@@ -6710,10 +6709,10 @@
     186.814,
     187.36301,
     187.731,
-    187.351
+    187.351,
+    187.06599
    ],
    "ema20": [
-    191.57761,
     191.4586,
     191.33921,
     191.22014,
@@ -6832,10 +6831,10 @@
     187.92548,
     187.87191,
     187.85849,
-    187.81016
+    187.81016,
+    187.73928
    ],
    "ema50": [
-    192.02962,
     191.96289,
     191.89396,
     191.82317,
@@ -6954,10 +6953,10 @@
     188.56979,
     188.52246,
     188.49143,
-    188.4467
+    188.4467,
+    188.39256
    ],
    "ema200": [
-    191.76743,
     191.75311,
     191.73771,
     191.7213,
@@ -7076,56 +7075,56 @@
     189.99527,
     189.96908,
     189.94681,
-    189.92098
+    189.92098,
+    189.89258
    ],
-   "chg24": 0.11,
+   "chg24": 0.21,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 51
+     "since": 52
     },
     "1h": {
      "state": "bear",
-     "since": 30
+     "since": 31
     },
     "30m": {
      "state": "bear",
-     "since": 6
+     "since": 9
     }
    },
-   "cot_net": -8252,
-   "cot_change": -4217,
-   "cot_pct": 60,
-   "cot_share": -12.9,
-   "cot_asof": "2026-12-01",
-   "cot_foreign_share": -5.9,
-   "cot_jpy_share": 19.8,
-   "cot_sharechg_1w": 3.2,
-   "cot_z_1w": 0.88,
-   "cot_sharechg_1m": 6.8,
-   "cot_change_1m": 8337,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.92,
-   "cot_sharechg_3m": -15.7,
-   "cot_change_3m": 14624,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -1.16,
+   "cot_net": -20487,
+   "cot_change": -12235,
+   "cot_pct": 61,
+   "cot_share": -11.7,
+   "cot_asof": "2026-12-08",
+   "cot_foreign_share": -14.5,
+   "cot_jpy_share": 8.8,
+   "cot_sharechg_1w": 1.2,
+   "cot_z_1w": 0.33,
+   "cot_sharechg_1m": 7.8,
+   "cot_change_1m": -11334,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 1.06,
+   "cot_sharechg_3m": -0.8,
+   "cot_change_3m": 9498,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.06,
    "macro_score": -29,
    "rate_diff": -1.25,
    "real_diff": -0.61,
    "econ_diff": -1,
-   "strength_gap": 1
+   "strength_gap": 4
   },
   {
    "symbol": "XAUUSD",
    "market": "Metals",
    "state": "bull",
-   "since": 37,
-   "gap": 0.21,
-   "price": 3715.69995,
+   "since": 38,
+   "gap": 0.183,
+   "price": 3743.69995,
    "chart": [
-    3924.5,
     3902.0,
     3897.19995,
     3876.8999,
@@ -7244,10 +7243,10 @@
     3666.8999,
     3721.19995,
     3760.3999,
-    3715.69995
+    3715.69995,
+    3743.69995
    ],
    "ema20": [
-    3987.04357,
     3978.94418,
     3971.15902,
     3962.18196,
@@ -7366,10 +7365,10 @@
     3764.91459,
     3760.75129,
     3760.71782,
-    3756.43041
+    3756.43041,
+    3755.21798
    ],
    "ema50": [
-    4022.55586,
     4017.82818,
     4013.09766,
     4007.75657,
@@ -7488,10 +7487,10 @@
     3750.61396,
     3749.46047,
     3749.88947,
-    3748.5487
+    3748.5487,
+    3748.35855
    ],
    "ema200": [
-    4107.4684,
     4105.42394,
     4103.35206,
     4101.0988,
@@ -7610,39 +7609,40 @@
     3842.20749,
     3841.00344,
     3840.20141,
-    3838.96259
+    3838.96259,
+    3838.01471
    ],
-   "chg24": 0.58,
-   "trend_score": 0,
+   "chg24": 0.76,
+   "trend_score": 40,
    "tf": {
     "4h": {
      "state": "bull",
-     "since": 37
+     "since": 38
     },
     "1h": {
      "state": "bear",
-     "since": 26
+     "since": 27
     },
     "30m": {
-     "state": "bear",
-     "since": 67
+     "state": "bull",
+     "since": 2
     }
    },
-   "cot_net": 151238,
-   "cot_change": -6111,
-   "cot_pct": 3,
-   "cot_share": 43.2,
-   "cot_asof": "2026-12-01",
-   "cot_sharechg_1w": 1.1,
-   "cot_z_1w": 0.43,
-   "cot_sharechg_1m": -1.7,
-   "cot_change_1m": -28310,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": -0.3,
-   "cot_sharechg_3m": -11.7,
-   "cot_change_3m": -76886,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -1.45,
+   "cot_net": 160260,
+   "cot_change": 9022,
+   "cot_pct": 10,
+   "cot_share": 45.5,
+   "cot_asof": "2026-12-08",
+   "cot_sharechg_1w": 2.2,
+   "cot_z_1w": 0.85,
+   "cot_sharechg_1m": -1.5,
+   "cot_change_1m": -29847,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": -0.27,
+   "cot_sharechg_3m": -10.9,
+   "cot_change_3m": -71700,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -1.34,
    "macro_score": -56,
    "note": "US real 10y 2.81%, +0.15 in 20d",
    "strength_gap": 4,
@@ -7653,11 +7653,10 @@
    "symbol": "XAGUSD",
    "market": "Metals",
    "state": "bear",
-   "since": 3,
-   "gap": -0.483,
-   "price": 42.97,
+   "since": 4,
+   "gap": -0.566,
+   "price": 43.755,
    "chart": [
-    50.405,
     50.005,
     49.97,
     48.995,
@@ -7776,10 +7775,10 @@
     42.68,
     43.495,
     44.525,
-    42.97
+    42.97,
+    43.755
    ],
    "ema20": [
-    51.34914,
     51.22113,
     51.10197,
     50.90131,
@@ -7898,10 +7897,10 @@
     44.89299,
     44.75985,
     44.73748,
-    44.56915
+    44.56915,
+    44.49161
    ],
    "ema50": [
-    51.82381,
     51.75249,
     51.68258,
     51.57719,
@@ -8020,10 +8019,10 @@
     44.92926,
     44.87302,
     44.85937,
-    44.78528
+    44.78528,
+    44.74487
    ],
    "ema200": [
-    55.48083,
     55.42634,
     55.37205,
     55.3086,
@@ -8142,39 +8141,40 @@
     47.99017,
     47.94544,
     47.91141,
-    47.86224
+    47.86224,
+    47.82137
    ],
-   "chg24": -0.46,
+   "chg24": 0.13,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 3
+     "since": 4
     },
     "1h": {
      "state": "bear",
-     "since": 27
+     "since": 28
     },
     "30m": {
      "state": "bear",
-     "since": 68
+     "since": 71
     }
    },
-   "cot_net": 14527,
-   "cot_change": -1312,
-   "cot_pct": 2,
-   "cot_share": 13.5,
-   "cot_asof": "2026-12-01",
-   "cot_sharechg_1w": -0.1,
-   "cot_z_1w": -0.04,
-   "cot_sharechg_1m": -4.9,
-   "cot_change_1m": -6724,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": -0.9,
-   "cot_sharechg_3m": -12.1,
-   "cot_change_3m": -12212,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -1.6,
+   "cot_net": 12627,
+   "cot_change": -1900,
+   "cot_pct": 1,
+   "cot_share": 11.0,
+   "cot_asof": "2026-12-08",
+   "cot_sharechg_1w": -2.5,
+   "cot_z_1w": -0.94,
+   "cot_sharechg_1m": -5.7,
+   "cot_change_1m": -6737,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": -1.04,
+   "cot_sharechg_3m": -14.2,
+   "cot_change_3m": -13422,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -1.86,
    "macro_score": -56,
    "note": "US real 10y 2.81%, +0.15 in 20d",
    "strength_gap": 0,
@@ -8185,11 +8185,10 @@
    "symbol": "HG",
    "market": "Metals",
    "state": "bear",
-   "since": 178,
-   "gap": -0.577,
-   "price": 5.442,
+   "since": 179,
+   "gap": -0.634,
+   "price": 5.482,
    "chart": [
-    6.2095,
     6.1365,
     6.1615,
     6.107,
@@ -8308,10 +8307,10 @@
     5.479,
     5.5075,
     5.5585,
-    5.442
+    5.442,
+    5.482
    ],
    "ema20": [
-    6.25372,
     6.24256,
     6.23484,
     6.22266,
@@ -8430,10 +8429,10 @@
     5.58323,
     5.57602,
     5.57435,
-    5.56175
+    5.56175,
+    5.55415
    ],
    "ema50": [
-    6.31948,
     6.31231,
     6.30639,
     6.29857,
@@ -8552,10 +8551,10 @@
     5.60576,
     5.60191,
     5.60021,
-    5.594
+    5.594,
+    5.58961
    ],
    "ema200": [
-    6.4811,
     6.47767,
     6.47452,
     6.47086,
@@ -8674,39 +8673,40 @@
     5.89703,
     5.89315,
     5.88982,
-    5.88537
+    5.88537,
+    5.88135
    ],
-   "chg24": -0.95,
+   "chg24": -0.72,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 178
+     "since": 179
     },
     "1h": {
      "state": "bear",
-     "since": 26
+     "since": 27
     },
     "30m": {
      "state": "bear",
-     "since": 56
+     "since": 59
     }
    },
-   "cot_net": 8199,
-   "cot_change": -1408,
-   "cot_pct": 12,
-   "cot_share": 2.9,
-   "cot_asof": "2026-12-01",
-   "cot_sharechg_1w": -0.4,
-   "cot_z_1w": -0.14,
-   "cot_sharechg_1m": -8.7,
-   "cot_change_1m": -29511,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": -1.43,
-   "cot_sharechg_3m": -25.8,
-   "cot_change_3m": -72670,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -2.52,
+   "cot_net": 11751,
+   "cot_change": 3552,
+   "cot_pct": 15,
+   "cot_share": 4.1,
+   "cot_asof": "2026-12-08",
+   "cot_sharechg_1w": 1.2,
+   "cot_z_1w": 0.42,
+   "cot_sharechg_1m": -5.1,
+   "cot_change_1m": -17153,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": -0.84,
+   "cot_sharechg_3m": -27.0,
+   "cot_change_3m": -80725,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -2.57,
    "strength_gap": -4,
    "strength_rank": "3 of 3",
    "strength_group": "Metals"
@@ -8715,11 +8715,10 @@
    "symbol": "ES",
    "market": "Futures",
    "state": "bear",
-   "since": 24,
-   "gap": -1.015,
-   "price": 7093.75,
+   "since": 25,
+   "gap": -1.031,
+   "price": 7087.5,
    "chart": [
-    7621.5,
     7613.0,
     7635.5,
     7547.5,
@@ -8838,10 +8837,10 @@
     7033.25,
     7008.75,
     7080.0,
-    7093.75
+    7093.75,
+    7087.5
    ],
    "ema20": [
-    7596.94034,
     7598.46983,
     7601.99651,
     7596.80637,
@@ -8960,10 +8959,10 @@
     7191.13285,
     7173.76305,
     7164.83324,
-    7158.06341
+    7158.06341,
+    7151.34308
    ],
    "ema50": [
-    7589.73961,
     7590.65178,
     7592.41053,
     7590.64933,
@@ -9082,10 +9081,10 @@
     7253.07592,
     7243.49451,
     7237.08296,
-    7231.46206
+    7231.46206,
+    7225.81649
    ],
    "ema200": [
-    7669.38501,
     7668.82397,
     7668.49238,
     7667.28848,
@@ -9204,39 +9203,40 @@
     7408.51692,
     7404.53914,
     7401.30989,
-    7398.2496
+    7398.2496,
+    7395.15756
    ],
-   "chg24": 0.37,
+   "chg24": 0.43,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 24
+     "since": 25
     },
     "1h": {
      "state": "bear",
-     "since": 129
+     "since": 130
     },
     "30m": {
      "state": "bear",
-     "since": 78
+     "since": 81
     }
    },
-   "cot_net": -41410,
-   "cot_change": 10836,
-   "cot_pct": 74,
-   "cot_share": -2.0,
-   "cot_asof": "2026-12-01",
-   "cot_sharechg_1w": 0.4,
-   "cot_z_1w": 0.21,
-   "cot_sharechg_1m": 4.5,
-   "cot_change_1m": 88004,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 1.34,
-   "cot_sharechg_3m": 1.7,
-   "cot_change_3m": 34531,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": 0.4,
+   "cot_net": -68495,
+   "cot_change": -27085,
+   "cot_pct": 62,
+   "cot_share": -3.2,
+   "cot_asof": "2026-12-08",
+   "cot_sharechg_1w": -1.2,
+   "cot_z_1w": -0.66,
+   "cot_sharechg_1m": 3.7,
+   "cot_change_1m": 70139,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 1.1,
+   "cot_sharechg_3m": 0.5,
+   "cot_change_3m": 7541,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": 0.12,
    "macro_score": -27,
    "note": "US real 10y 2.81%, +0.15 in 20d. US growth data +0.06, inflation data -0.06",
    "strength_gap": 0,
@@ -9247,11 +9247,10 @@
    "symbol": "NQ",
    "market": "Futures",
    "state": "bear",
-   "since": 24,
-   "gap": -0.963,
-   "price": 26313.0,
+   "since": 25,
+   "gap": -0.932,
+   "price": 26351.5,
    "chart": [
-    28356.0,
     28336.0,
     28445.5,
     27826.75,
@@ -9370,10 +9369,10 @@
     25860.5,
     25750.0,
     26181.5,
-    26313.0
+    26313.0,
+    26351.5
    ],
    "ema20": [
-    28192.45061,
     28206.12198,
     28228.91989,
     28190.61799,
@@ -9492,10 +9491,10 @@
     26483.32016,
     26413.48015,
     26391.3868,
-    26383.92139
+    26383.92139,
+    26380.83364
    ],
    "ema50": [
-    28179.94439,
     28186.06422,
     28196.23817,
     28181.74844,
@@ -9614,10 +9613,10 @@
     26710.68234,
     26673.00852,
     26653.73368,
-    26640.37158
+    26640.37158,
+    26629.04328
    ],
    "ema200": [
-    29105.41891,
     29097.763,
     29091.27282,
     29078.6905,
@@ -9736,39 +9735,40 @@
     27543.31019,
     27525.4663,
     27512.09351,
-    27500.16223
+    27500.16223,
+    27488.73275
    ],
-   "chg24": 1.12,
+   "chg24": 1.26,
    "trend_score": -60,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 24
+     "since": 25
     },
     "1h": {
      "state": "bear",
-     "since": 36
+     "since": 37
     },
     "30m": {
      "state": "bull",
-     "since": 3
+     "since": 6
     }
    },
-   "cot_net": 15761,
-   "cot_change": 1332,
-   "cot_pct": 44,
-   "cot_share": 5.1,
-   "cot_asof": "2026-12-01",
-   "cot_sharechg_1w": 0.5,
-   "cot_z_1w": 0.15,
-   "cot_sharechg_1m": -9.6,
-   "cot_change_1m": -27112,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": -1.57,
-   "cot_sharechg_3m": -3.6,
-   "cot_change_3m": -10129,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -0.46,
+   "cot_net": 27927,
+   "cot_change": 12166,
+   "cot_pct": 69,
+   "cot_share": 9.5,
+   "cot_asof": "2026-12-08",
+   "cot_sharechg_1w": 4.5,
+   "cot_z_1w": 1.34,
+   "cot_sharechg_1m": -0.6,
+   "cot_change_1m": -1204,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": -0.1,
+   "cot_sharechg_3m": 2.4,
+   "cot_change_3m": 7032,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": 0.31,
    "macro_score": -27,
    "note": "US real 10y 2.81%, +0.15 in 20d. US growth data +0.06, inflation data -0.06",
    "strength_gap": 4,
@@ -9779,11 +9779,10 @@
    "symbol": "YM",
    "market": "Futures",
    "state": "bear",
-   "since": 20,
-   "gap": -0.799,
-   "price": 49386.0,
+   "since": 21,
+   "gap": -0.853,
+   "price": 49188.0,
    "chart": [
-    52485.0,
     52393.0,
     52464.0,
     52291.0,
@@ -9902,10 +9901,10 @@
     49106.0,
     48968.0,
     49307.0,
-    49386.0
+    49386.0,
+    49188.0
    ],
    "ema20": [
-    52447.7679,
     52442.55191,
     52444.59458,
     52429.96653,
@@ -10024,10 +10023,10 @@
     50191.05364,
     50074.57234,
     50001.47021,
-    49942.854
+    49942.854,
+    49870.96315
    ],
    "ema50": [
-    52358.87559,
     52360.2138,
     52364.28385,
     52361.40997,
@@ -10146,10 +10145,10 @@
     50488.10265,
     50428.49078,
     50384.51075,
-    50345.35346
+    50345.35346,
+    50299.96705
    ],
    "ema200": [
-    52326.67181,
     52327.3318,
     52328.69168,
     52328.31664,
@@ -10268,54 +10267,54 @@
     51111.61812,
     51090.28859,
     51072.54442,
-    51055.76289
+    51055.76289,
+    51037.17818
    ],
-   "chg24": -0.19,
+   "chg24": -0.05,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 20
+     "since": 21
     },
     "1h": {
      "state": "bear",
-     "since": 39
+     "since": 40
     },
     "30m": {
      "state": "bear",
-     "since": 78
+     "since": 81
     }
    },
-   "cot_net": 4097,
-   "cot_change": -3459,
-   "cot_pct": 45,
-   "cot_share": 4.7,
-   "cot_asof": "2026-12-01",
-   "cot_sharechg_1w": -4.4,
-   "cot_z_1w": -1.01,
-   "cot_sharechg_1m": -7.2,
-   "cot_change_1m": -6257,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": -0.85,
-   "cot_sharechg_3m": -15.3,
-   "cot_change_3m": -13231,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -1.13,
+   "cot_net": 6063,
+   "cot_change": 1966,
+   "cot_pct": 50,
+   "cot_share": 6.8,
+   "cot_asof": "2026-12-08",
+   "cot_sharechg_1w": 2.2,
+   "cot_z_1w": 0.51,
+   "cot_sharechg_1m": -3.3,
+   "cot_change_1m": -2358,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": -0.4,
+   "cot_sharechg_3m": -11.5,
+   "cot_change_3m": -10263,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.85,
    "macro_score": -27,
    "note": "US real 10y 2.81%, +0.15 in 20d. US growth data +0.06, inflation data -0.06",
-   "strength_gap": -4,
-   "strength_rank": "4 of 4",
+   "strength_gap": 0,
+   "strength_rank": "3 of 4",
    "strength_group": "Indices"
   },
   {
    "symbol": "RTY",
    "market": "Futures",
    "state": "bear",
-   "since": 18,
-   "gap": -0.935,
-   "price": 2663.5,
+   "since": 19,
+   "gap": -0.979,
+   "price": 2654.80005,
    "chart": [
-    2807.5,
     2806.3999,
     2813.30005,
     2779.0,
@@ -10434,10 +10433,10 @@
     2646.0,
     2640.1001,
     2660.8999,
-    2663.5
+    2663.5,
+    2654.80005
    ],
    "ema20": [
-    2829.35284,
     2827.16685,
     2825.8462,
     2821.38466,
@@ -10556,10 +10555,10 @@
     2706.62955,
     2700.29341,
     2696.54164,
-    2693.39482
+    2693.39482,
+    2689.71913
    ],
    "ema50": [
-    2823.33585,
     2822.67169,
     2822.30418,
     2820.60597,
@@ -10678,10 +10677,10 @@
     2726.93399,
     2723.52874,
     2721.07271,
-    2718.81495
+    2718.81495,
+    2716.30457
    ],
    "ema200": [
-    2829.4878,
     2829.25807,
     2829.09928,
     2828.60078,
@@ -10800,54 +10799,54 @@
     2760.11097,
     2758.91684,
     2757.94154,
-    2757.00183
+    2757.00183,
+    2755.98489
    ],
-   "chg24": -0.18,
+   "chg24": -0.21,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 18
+     "since": 19
     },
     "1h": {
      "state": "bear",
-     "since": 107
+     "since": 108
     },
     "30m": {
      "state": "bear",
-     "since": 67
+     "since": 70
     }
    },
-   "cot_net": -17681,
-   "cot_change": -20726,
-   "cot_pct": 56,
-   "cot_share": -3.9,
-   "cot_asof": "2026-12-01",
-   "cot_sharechg_1w": -4.6,
-   "cot_z_1w": -1.71,
-   "cot_sharechg_1m": 1.4,
-   "cot_change_1m": 5973,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.26,
-   "cot_sharechg_3m": 13.0,
-   "cot_change_3m": 53982,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": 1.43,
+   "cot_net": -8171,
+   "cot_change": 9510,
+   "cot_pct": 71,
+   "cot_share": -1.8,
+   "cot_asof": "2026-12-08",
+   "cot_sharechg_1w": 2.1,
+   "cot_z_1w": 0.78,
+   "cot_sharechg_1m": -0.5,
+   "cot_change_1m": -2416,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": -0.09,
+   "cot_sharechg_3m": 17.4,
+   "cot_change_3m": 74664,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": 1.89,
    "macro_score": -33,
    "note": "US real 10y 2.81%, +0.15 in 20d. US growth data +0.06, inflation data -0.06",
-   "strength_gap": 0,
-   "strength_rank": "3 of 4",
+   "strength_gap": -4,
+   "strength_rank": "4 of 4",
    "strength_group": "Indices"
   },
   {
    "symbol": "ZN",
    "market": "Futures",
    "state": "bull",
-   "since": 11,
-   "gap": 0.176,
-   "price": 106.82812,
+   "since": 12,
+   "gap": 0.187,
+   "price": 106.73438,
    "chart": [
-    105.32812,
     105.34375,
     105.3125,
     105.29688,
@@ -10966,10 +10965,10 @@
     106.71875,
     106.75,
     106.60938,
-    106.82812
+    106.82812,
+    106.73438
    ],
    "ema20": [
-    106.05593,
     105.9881,
     105.92376,
     105.86406,
@@ -11088,10 +11087,10 @@
     106.26937,
     106.31514,
     106.34317,
-    106.38935
+    106.38935,
+    106.42221
    ],
    "ema50": [
-    106.37169,
     106.33138,
     106.29142,
     106.25242,
@@ -11210,10 +11209,10 @@
     106.13534,
     106.15944,
     106.17709,
-    106.20262
+    106.20262,
+    106.22347
    ],
    "ema200": [
-    106.13344,
     106.12558,
     106.11749,
     106.10932,
@@ -11332,39 +11331,40 @@
     106.10284,
     106.10928,
     106.11426,
-    106.12136
+    106.12136,
+    106.12746
    ],
-   "chg24": 0.21,
+   "chg24": 0.18,
    "trend_score": 100,
    "tf": {
     "4h": {
      "state": "bull",
-     "since": 11
+     "since": 12
     },
     "1h": {
      "state": "bull",
-     "since": 117
+     "since": 118
     },
     "30m": {
      "state": "bull",
-     "since": 123
+     "since": 126
     }
    },
-   "cot_net": -880046,
-   "cot_change": 216536,
-   "cot_pct": 27,
-   "cot_share": -14.1,
-   "cot_asof": "2026-12-01",
-   "cot_sharechg_1w": 2.6,
-   "cot_z_1w": 1.57,
-   "cot_sharechg_1m": 2.1,
-   "cot_change_1m": 82313,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 0.76,
-   "cot_sharechg_3m": 3.2,
-   "cot_change_3m": 29229,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": 0.66,
+   "cot_net": -826190,
+   "cot_change": 53856,
+   "cot_pct": 46,
+   "cot_share": -13.1,
+   "cot_asof": "2026-12-08",
+   "cot_sharechg_1w": 1.0,
+   "cot_z_1w": 0.61,
+   "cot_sharechg_1m": 3.1,
+   "cot_change_1m": 157726,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": 1.12,
+   "cot_sharechg_3m": 2.9,
+   "cot_change_3m": 8593,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": 0.6,
    "macro_score": -31,
    "note": "US real 10y 2.81%, +0.15 in 20d"
   },
@@ -11372,11 +11372,10 @@
    "symbol": "BTC",
    "market": "Crypto",
    "state": "bear",
-   "since": 216,
-   "gap": -3.301,
-   "price": 46681.19922,
+   "since": 217,
+   "gap": -3.288,
+   "price": 46614.10156,
    "chart": [
-    60231.46094,
     60086.0,
     59225.96875,
     59052.66016,
@@ -11495,10 +11494,10 @@
     46605.25,
     46257.21094,
     46917.30859,
-    46681.19922
+    46681.19922,
+    46614.10156
    ],
    "ema20": [
-    60797.04637,
     60729.32767,
     60586.15063,
     60440.10392,
@@ -11617,10 +11616,10 @@
     47902.30673,
     47745.63094,
     47666.7431,
-    47572.88177
+    47572.88177,
+    47481.56937
    ],
    "ema50": [
-    63874.30012,
     63725.73933,
     63549.27774,
     63372.9398,
@@ -11739,10 +11738,10 @@
     49525.06193,
     49396.91091,
     49299.6716,
-    49196.98641
+    49196.98641,
+    49095.69681
    ],
    "ema200": [
-    72204.18383,
     72083.60488,
     71955.6682,
     71827.28006,
@@ -11861,51 +11860,51 @@
     59170.56825,
     59042.07714,
     58921.43267,
-    58799.63931
+    58799.63931,
+    58678.39017
    ],
-   "chg24": -1.69,
+   "chg24": -1.63,
    "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 216
+     "since": 217
     },
     "1h": {
      "state": "bear",
-     "since": 26
+     "since": 27
     },
     "30m": {
      "state": "bear",
-     "since": 70
+     "since": 73
     }
    },
-   "cot_net": 2956,
-   "cot_change": 437,
-   "cot_pct": 94,
-   "cot_share": 18.0,
-   "cot_asof": "2026-12-01",
-   "cot_sharechg_1w": 2.9,
-   "cot_z_1w": 1.31,
-   "cot_sharechg_1m": 5.3,
-   "cot_change_1m": 726,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": 1.36,
-   "cot_sharechg_3m": 14.4,
-   "cot_change_3m": 2253,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": 2.42,
-   "macro_score": -50,
-   "note": "real 10y +0.15 in 20d; dollar +2.6% in 20d; Fed balance sheet +0.0% in 13w; M2 +5.9% y/y; VIX 23.3"
+   "cot_net": -226,
+   "cot_change": -3182,
+   "cot_pct": 49,
+   "cot_share": -1.2,
+   "cot_asof": "2026-12-08",
+   "cot_sharechg_1w": -19.2,
+   "cot_z_1w": -7.1,
+   "cot_sharechg_1m": -13.5,
+   "cot_change_1m": -2601,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": -3.34,
+   "cot_sharechg_3m": -8.4,
+   "cot_change_3m": -1750,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -1.4,
+   "macro_score": -51,
+   "note": "real 10y +0.15 in 20d; dollar +2.6% in 20d; Fed balance sheet +0.0% in 13w; M2 +5.9% y/y; VIX 23.8"
   },
   {
    "symbol": "DXY",
    "market": "Forex",
    "state": "bull",
-   "since": 134,
-   "gap": 0.258,
-   "price": 105.454,
+   "since": 135,
+   "gap": 0.269,
+   "price": 105.506,
    "chart": [
-    103.134,
     103.165,
     103.218,
     103.37,
@@ -12024,10 +12023,10 @@
     105.662,
     105.29,
     105.168,
-    105.454
+    105.454,
+    105.506
    ],
    "ema20": [
-    102.66965,
     102.71682,
     102.76455,
     102.82222,
@@ -12146,10 +12145,10 @@
     105.04111,
     105.06482,
     105.07464,
-    105.11077
+    105.11077,
+    105.14841
    ],
    "ema50": [
-    102.28506,
     102.31957,
     102.3548,
     102.39461,
@@ -12268,10 +12267,10 @@
     104.78073,
     104.8007,
     104.8151,
-    104.84016
+    104.84016,
+    104.86627
    ],
    "ema200": [
-    101.779,
     101.79279,
     101.80697,
     101.82252,
@@ -12390,43 +12389,44 @@
     103.60599,
     103.62275,
     103.63812,
-    103.65619
+    103.65619,
+    103.6746
    ],
-   "chg24": -0.13,
+   "chg24": -0.26,
    "trend_score": 100,
    "tf": {
     "4h": {
      "state": "bull",
-     "since": 134
+     "since": 135
     },
     "1h": {
      "state": "bull",
-     "since": 30
+     "since": 31
     },
     "30m": {
      "state": "bull",
-     "since": 8
+     "since": 11
     }
    },
-   "cot_net": 12502,
-   "cot_change": -649,
-   "cot_pct": 72,
-   "cot_share": 23.7,
-   "cot_asof": "2026-12-01",
-   "cot_sharechg_1w": -0.7,
-   "cot_z_1w": -0.09,
-   "cot_sharechg_1m": -5.2,
-   "cot_change_1m": -1688,
-   "cot_asof_1m": "2026-11-03",
-   "cot_z_1m": -0.35,
-   "cot_sharechg_3m": -10.3,
-   "cot_change_3m": -4523,
-   "cot_asof_3m": "2026-09-01",
-   "cot_z_3m": -0.36,
+   "cot_net": 11746,
+   "cot_change": -756,
+   "cot_pct": 71,
+   "cot_share": 22.1,
+   "cot_asof": "2026-12-08",
+   "cot_sharechg_1w": -1.6,
+   "cot_z_1w": -0.21,
+   "cot_sharechg_1m": -4.7,
+   "cot_change_1m": -2067,
+   "cot_asof_1m": "2026-11-10",
+   "cot_z_1m": -0.32,
+   "cot_sharechg_3m": -8.3,
+   "cot_change_3m": -5858,
+   "cot_asof_3m": "2026-09-08",
+   "cot_z_3m": -0.29,
    "macro_score": 45,
    "note": "Dollar macro from 96% of the index basket (EUR, JPY, GBP, CAD, CHF)",
-   "strength_gap": 0,
-   "strength_rank": "6 of 8",
+   "strength_gap": -4,
+   "strength_rank": "8 of 8",
    "strength_group": "Currencies"
   }
  ]
