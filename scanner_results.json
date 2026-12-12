@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T00:54Z",
+ "generated": "2026-12-12T02:49Z",
  "thresholds": [
   40,
   60
@@ -11863,7 +11863,7 @@
     58678.64896,
     58561.77893
    ],
-   "chg24": -0.31,
+   "chg24": 1.55,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -11872,11 +11872,11 @@
     },
     "1h": {
      "state": "bear",
-     "since": 31
+     "since": 33
     },
     "30m": {
      "state": "bear",
-     "since": 81
+     "since": 85
     }
    },
    "cot_net": -226,
@@ -11894,7 +11894,7 @@
    "cot_change_3m": -1750,
    "cot_asof_3m": "2026-09-08",
    "cot_z_3m": -1.4,
-   "macro_score": -39,
+   "macro_score": -40,
    "note": "real 10y +0.02 in 20d; dollar +2.6% in 20d; Fed balance sheet +0.0% in 13w; M2 +5.9% y/y; VIX 23.2"
   },
   {
