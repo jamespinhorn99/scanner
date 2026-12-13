@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:32Z",
+ "generated": "2026-12-13T19:52Z",
  "thresholds": [
   40,
   60
@@ -10,20 +10,20 @@
   "d1": {
    "EUR": -0.068,
    "GBP": -0.167,
-   "AUD": 0.199,
+   "AUD": 0.23,
    "NZD": 0.484,
    "USD": -0.299,
-   "CAD": -0.052,
+   "CAD": -0.083,
    "CHF": 0.039,
    "JPY": -0.137
   },
   "d5": {
    "EUR": 0.176,
    "GBP": 0.057,
-   "AUD": -0.423,
+   "AUD": -0.405,
    "NZD": 0.718,
    "USD": 0.636,
-   "CAD": -0.548,
+   "CAD": -0.566,
    "CHF": -0.761,
    "JPY": 0.145
   }
@@ -869,7 +869,7 @@
    "rate_diff": -1.35,
    "real_diff": -1.35,
    "econ_diff": -20,
-   "strength_gap": 3
+   "strength_gap": 4
   },
   {
    "symbol": "GBPUSD",
@@ -4349,7 +4349,7 @@
    "rate_diff": 1.25,
    "real_diff": 0.64,
    "econ_diff": -14,
-   "strength_gap": -4
+   "strength_gap": -3
   },
   {
    "symbol": "USDCHF",
@@ -5741,7 +5741,7 @@
    "rate_diff": 1.4,
    "real_diff": -0.2,
    "econ_diff": -19,
-   "strength_gap": 1
+   "strength_gap": 2
   },
   {
    "symbol": "GBPJPY",
@@ -8525,7 +8525,7 @@
    "rate_diff": 1.5,
    "real_diff": 0.51,
    "econ_diff": 15,
-   "strength_gap": 2
+   "strength_gap": 1
   },
   {
    "symbol": "CHFJPY",
@@ -15265,7 +15265,7 @@
     57636.18878,
     57538.59813
    ],
-   "chg24": 0.84,
+   "chg24": 0.34,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -15274,11 +15274,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 28
+     "since": 29
     },
     "30m": {
      "state": "bull",
-     "since": 1
+     "since": 3
     }
    },
    "cot_net": -226,
