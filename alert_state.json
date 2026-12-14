@@ -1,11 +1,11 @@
 {
  "EURUSD": {
-  "level": -2,
-  "alerted": "2026-12-11T08:30:15"
+  "level": -3,
+  "alerted": "2026-12-14T09:23:02"
  },
  "GBPUSD": {
-  "level": 0,
-  "alerted": "2026-12-11T05:03:47"
+  "level": -2,
+  "alerted": "2026-12-14T09:23:02"
  },
  "AUDUSD": {
   "level": 0,
@@ -16,16 +16,16 @@
   "alerted": "2026-12-14T04:37:07"
  },
  "USDJPY": {
-  "level": 2,
-  "alerted": "2026-12-11T22:52:53"
+  "level": 3,
+  "alerted": "2026-12-14T09:23:02"
  },
  "USDCAD": {
   "level": 0,
   "alerted": "2026-12-10T12:05:52"
  },
  "USDCHF": {
-  "level": 2,
-  "alerted": "2026-12-11T20:48:09"
+  "level": 3,
+  "alerted": "2026-12-14T09:23:02"
  },
  "EURJPY": {
   "level": 0,
@@ -56,11 +56,11 @@
   "alerted": null
  },
  "XAGUSD": {
-  "level": -2,
-  "alerted": "2026-12-14T04:37:07"
+  "level": -3,
+  "alerted": "2026-12-14T09:23:02"
  },
  "HG": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-14T02:53:02"
  },
  "ES": {
@@ -88,7 +88,7 @@
   "alerted": "2026-12-14T06:46:06"
  },
  "DXY": {
-  "level": 2,
-  "alerted": "2026-12-11T15:05:27"
+  "level": 3,
+  "alerted": "2026-12-14T09:23:02"
  }
 }
