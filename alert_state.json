@@ -56,11 +56,11 @@
   "alerted": null
  },
  "XAGUSD": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-14T04:37:07"
  },
  "HG": {
-  "level": -2,
+  "level": -3,
   "alerted": "2026-12-14T02:53:02"
  },
  "ES": {
@@ -84,8 +84,8 @@
   "alerted": "2026-12-08T22:25:58"
  },
  "BTC": {
-  "level": 0,
-  "alerted": "2026-12-11T20:48:09"
+  "level": -3,
+  "alerted": "2026-12-14T06:46:06"
  },
  "DXY": {
   "level": 2,
