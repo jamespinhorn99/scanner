@@ -12,8 +12,8 @@
   "alerted": "2026-12-10T17:11:40"
  },
  "NZDUSD": {
-  "level": 0,
-  "alerted": "2026-12-10T15:34:44"
+  "level": -2,
+  "alerted": "2026-12-14T04:37:07"
  },
  "USDJPY": {
   "level": 2,
@@ -56,11 +56,11 @@
   "alerted": null
  },
  "XAGUSD": {
-  "level": -2,
-  "alerted": "2026-12-11T05:03:47"
+  "level": -3,
+  "alerted": "2026-12-14T04:37:07"
  },
  "HG": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-14T02:53:02"
  },
  "ES": {
@@ -76,7 +76,7 @@
   "alerted": "2026-12-12T05:57:40"
  },
  "RTY": {
-  "level": -2,
+  "level": 0,
   "alerted": "2026-12-14T02:53:02"
  },
  "ZN": {
