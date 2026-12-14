@@ -113,3 +113,6 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-11,GBP,GDP m/m,0.0,0.1,1,high
 2026-12-11,GBP,Manufacturing Production m/m,-0.4,0.0,1,medium
 2026-12-10,USD,Unemployment Claims,193,192,-1,medium
+2026-12-14,CAD,CPI m/m,-0.6,-0.4,1,high
+2026-12-14,CAD,Median CPI y/y,2.0,2.1,1,high
+2026-12-14,CAD,Trimmed CPI y/y,1.7,1.9,1,high
