@@ -56,11 +56,11 @@
   "alerted": null
  },
  "XAGUSD": {
-  "level": -2,
-  "alerted": "2026-12-14T09:23:02"
+  "level": -3,
+  "alerted": "2026-12-14T15:18:19"
  },
  "HG": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-14T13:14:49"
  },
  "ES": {
