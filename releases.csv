@@ -116,3 +116,6 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-14,CAD,CPI m/m,-0.6,-0.4,1,high
 2026-12-14,CAD,Median CPI y/y,2.0,2.1,1,high
 2026-12-14,CAD,Trimmed CPI y/y,1.7,1.9,1,high
+2026-12-15,Average Earnings Index 3m/y,3.3,3.4,1,medium
+2026-12-15,Claimant Count Change,16.5,25.3,1,medium
+2026-12-15,PPI m/m,0.4,0.4,1,medium
