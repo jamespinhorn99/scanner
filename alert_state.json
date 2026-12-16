@@ -16,16 +16,16 @@
   "alerted": "2026-12-16T02:02:17"
  },
  "USDJPY": {
-  "level": 0,
-  "alerted": "2026-12-14T09:23:02"
+  "level": 2,
+  "alerted": "2026-12-16T04:12:37"
  },
  "USDCAD": {
   "level": 2,
   "alerted": "2026-12-14T18:14:30"
  },
  "USDCHF": {
-  "level": 2,
-  "alerted": "2026-12-15T12:53:16"
+  "level": 3,
+  "alerted": "2026-12-16T04:12:37"
  },
  "EURJPY": {
   "level": 0,
