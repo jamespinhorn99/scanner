@@ -52,12 +52,12 @@
   "alerted": "2026-12-14T13:14:49"
  },
  "XAUUSD": {
-  "level": -2,
+  "level": 0,
   "alerted": "2026-12-16T02:43:28"
  },
  "XAGUSD": {
-  "level": 0,
-  "alerted": "2026-12-14T15:18:19"
+  "level": -2,
+  "alerted": "2026-12-16T07:29:08"
  },
  "HG": {
   "level": 0,
