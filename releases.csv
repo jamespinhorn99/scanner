@@ -1,4 +1,4 @@
-date,currency,indicator,actual,forecast,direction,impact
+ date,currency,indicator,actual,forecast,direction,impact
 2026-10-21,NZD,CPI q/q,0.7,0.8,1,high
 2026-10-28,AUD,Trimmed Mean CPI m/m,0.3,0.3,1,high
 2026-10-28,CAD,Interest Rate Decision,2.5,2.5,1,high
@@ -122,3 +122,14 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-15,GBP,Unemployment Rate,4.7,4.6,-1,high
 2026-12-15,USD,Core PPI m/m,0.4,0.2,1,high
 2026-12-15,USD,PPI m/m,-0.1,-0.2,1,high
+2026-12-16,JPY,Flash Manufacturing PMI,54.8,53.5,medium
+2026-12-16,GBP,Core CPI y/y,2.8,2.9,medium
+2026-12-16,EUR,French Flash Manufacturing PMI,48.7,47.9,medium
+2026-12-16,EUR,French Flash Services PMI,45.9,48.1,medium
+2026-12-16,EUR,German Flash Manufacturing PMI,52.1,54.8,medium
+2026-12-16,EUR,German Flash Services PMI,52.3,54.6,medium
+2026-12-16,EUR,Flash Manufacturing PMI,52.1,52.9,medium
+2026-12-16,EUR,Flash Services PMI,50.9,51.6,medium
+2026-12-16,GBP,Flash Manufacturing PMI,51.5,52.9,medium
+2026-12-16,GBP,Flash Services PMI,50.5,53.0,medium
+2026-12-16,EUR,Trade Balance,-20.6,-5.2,medium
