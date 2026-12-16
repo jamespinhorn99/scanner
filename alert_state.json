@@ -12,8 +12,8 @@
   "alerted": "2026-12-16T02:02:17"
  },
  "NZDUSD": {
-  "level": -2,
-  "alerted": "2026-12-16T02:02:17"
+  "level": -3,
+  "alerted": "2026-12-16T18:40:05"
  },
  "USDJPY": {
   "level": 2,
@@ -24,7 +24,7 @@
   "alerted": "2026-12-14T18:14:30"
  },
  "USDCHF": {
-  "level": 3,
+  "level": 2,
   "alerted": "2026-12-16T04:12:37"
  },
  "EURJPY": {
@@ -40,15 +40,15 @@
   "alerted": null
  },
  "NZDJPY": {
-  "level": 0,
-  "alerted": "2026-12-14T18:14:30"
+  "level": -2,
+  "alerted": "2026-12-16T18:40:05"
  },
  "CADJPY": {
   "level": 0,
   "alerted": "2026-12-08T20:29:57"
  },
  "CHFJPY": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-16T08:23:52"
  },
  "XAUUSD": {
