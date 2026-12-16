@@ -8,15 +8,15 @@
   "alerted": "2026-12-14T21:03:03"
  },
  "AUDUSD": {
-  "level": 0,
-  "alerted": "2026-12-14T13:14:49"
+  "level": -2,
+  "alerted": "2026-12-16T02:02:17"
  },
  "NZDUSD": {
-  "level": 0,
-  "alerted": "2026-12-14T16:59:13"
+  "level": -2,
+  "alerted": "2026-12-16T02:02:17"
  },
  "USDJPY": {
-  "level": 2,
+  "level": 0,
   "alerted": "2026-12-14T09:23:02"
  },
  "USDCAD": {
