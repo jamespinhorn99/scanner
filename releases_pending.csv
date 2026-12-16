@@ -3,9 +3,9 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-14,CAD,Common CPI y/y,,2.6,1,medium
 2026-12-16,AUD,Employment Change,,20.5,1,high
 2026-12-16,AUD,Unemployment Rate,,4.9,-1,high
-2026-12-16,GBP,CPI y/y,,3.7,1,high
+2026-12-16,GBP,CPI y/y,3.6,3.7,1,high
 2026-12-16,NZD,GDP q/q,,0.5,1,high
-2026-12-16,USD,Core Retail Sales m/m,,-0.1,1,high
-2026-12-16,USD,Retail Sales m/m,,0.0,1,high
+2026-12-16,USD,Core Retail Sales m/m,0.0,-0.1,1,high
+2026-12-16,USD,Retail Sales m/m,0.0,0.0,1,high
 2026-12-17,EUR,Main Refinancing Rate,,2.9,1,high
 2026-12-17,GBP,Official Bank Rate,,4.25,1,high
