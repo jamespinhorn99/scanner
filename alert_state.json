@@ -24,7 +24,7 @@
   "alerted": "2026-12-14T18:14:30"
  },
  "USDCHF": {
-  "level": 3,
+  "level": 2,
   "alerted": "2026-12-17T05:27:28"
  },
  "EURJPY": {
@@ -48,7 +48,7 @@
   "alerted": "2026-12-08T20:29:57"
  },
  "CHFJPY": {
-  "level": -3,
+  "level": -2,
   "alerted": "2026-12-17T08:03:41"
  },
  "XAUUSD": {
