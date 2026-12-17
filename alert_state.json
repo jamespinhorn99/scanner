@@ -4,7 +4,7 @@
   "alerted": "2026-12-16T12:43:11"
  },
  "GBPUSD": {
-  "level": -2,
+  "level": 0,
   "alerted": "2026-12-16T08:23:52"
  },
  "AUDUSD": {
@@ -24,7 +24,7 @@
   "alerted": "2026-12-14T18:14:30"
  },
  "USDCHF": {
-  "level": 2,
+  "level": 3,
   "alerted": "2026-12-17T05:27:28"
  },
  "EURJPY": {
@@ -48,8 +48,8 @@
   "alerted": "2026-12-08T20:29:57"
  },
  "CHFJPY": {
-  "level": -2,
-  "alerted": "2026-12-16T08:23:52"
+  "level": -3,
+  "alerted": "2026-12-17T08:03:41"
  },
  "XAUUSD": {
   "level": 0,
