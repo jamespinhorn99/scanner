@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T23:01Z",
+ "generated": "2026-12-18T23:27Z",
  "thresholds": [
   40,
   60
@@ -12,9 +12,9 @@
    "GBP": -0.078,
    "AUD": 0.384,
    "NZD": 0.292,
-   "USD": -0.003,
+   "USD": -0.021,
    "CAD": 0.156,
-   "CHF": -0.151,
+   "CHF": -0.133,
    "JPY": -0.156
   },
   "d5": {
@@ -22,9 +22,9 @@
    "GBP": -0.548,
    "AUD": -0.327,
    "NZD": 0.144,
-   "USD": 0.601,
+   "USD": 0.512,
    "CAD": 0.272,
-   "CHF": -0.11,
+   "CHF": -0.022,
    "JPY": 0.408
   }
  },
@@ -679,7 +679,7 @@
     },
     "1h": {
      "state": "bear",
-     "since": 7
+     "since": 8
     },
     "30m": {
      "state": "bear",
@@ -1375,7 +1375,7 @@
     },
     "1h": {
      "state": "bear",
-     "since": 7
+     "since": 8
     },
     "30m": {
      "state": "bear",
@@ -2062,7 +2062,7 @@
     0.66535,
     0.66517
    ],
-   "chg24": 0.21,
+   "chg24": 0.22,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -2071,7 +2071,7 @@
     },
     "1h": {
      "state": "bull",
-     "since": 25
+     "since": 26
     },
     "30m": {
      "state": "bull",
@@ -2767,7 +2767,7 @@
     },
     "1h": {
      "state": "bull",
-     "since": 21
+     "since": 22
     },
     "30m": {
      "state": "bull",
@@ -4150,7 +4150,7 @@
     1.42795,
     1.42809
    ],
-   "chg24": -0.1,
+   "chg24": -0.09,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -4159,7 +4159,7 @@
     },
     "1h": {
      "state": "bear",
-     "since": 21
+     "since": 22
     },
     "30m": {
      "state": "bear",
@@ -5551,7 +5551,7 @@
     },
     "1h": {
      "state": "bear",
-     "since": 68
+     "since": 69
     },
     "30m": {
      "state": "bear",
@@ -6247,7 +6247,7 @@
     },
     "1h": {
      "state": "bear",
-     "since": 146
+     "since": 147
     },
     "30m": {
      "state": "bull",
@@ -6943,7 +6943,7 @@
     },
     "1h": {
      "state": "bull",
-     "since": 19
+     "since": 20
     },
     "30m": {
      "state": "bull",
@@ -9911,8 +9911,6 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -28,
-   "note": "US real 10y 2.86%, -0.02 in 20d",
    "strength_gap": 0,
    "strength_rank": "2 of 3",
    "strength_group": "Metals"
@@ -10605,8 +10603,6 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -28,
-   "note": "US real 10y 2.86%, -0.02 in 20d",
    "strength_gap": -4,
    "strength_rank": "3 of 3",
    "strength_group": "Metals"
@@ -11991,8 +11987,6 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": 2,
-   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 0,
    "strength_rank": "2 of 4",
    "strength_group": "Indices"
@@ -12685,8 +12679,6 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": 2,
-   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 4,
    "strength_rank": "1 of 4",
    "strength_group": "Indices"
@@ -13379,8 +13371,6 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": 2,
-   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 0,
    "strength_rank": "3 of 4",
    "strength_group": "Indices"
@@ -14073,8 +14063,6 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": 3,
-   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": -4,
    "strength_rank": "4 of 4",
    "strength_group": "Indices"
@@ -14766,9 +14754,7 @@
     "2026-12-01",
     "2026-12-08",
     "2026-12-16"
-   ],
-   "macro_score": 2,
-   "note": "US real 10y 2.86%, -0.02 in 20d"
+   ]
   },
   {
    "symbol": "CL",
@@ -15458,8 +15444,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -16,
-   "note": "Oil: inventory surprise +0.40, dollar +2.1% in 20d"
+   "macro_score": 40,
+   "note": "Oil: inventory surprise +0.40"
   },
   {
    "symbol": "BTC",
@@ -15956,7 +15942,7 @@
     54363.64441,
     54277.80587
    ],
-   "chg24": 2.0,
+   "chg24": 1.87,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -16149,8 +16135,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -30,
-   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; VIX 17.4"
+   "macro_score": 18,
+   "note": "M2 +5.9% y/y; VIX 17.4"
   },
   {
    "symbol": "DXY",
