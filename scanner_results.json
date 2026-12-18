@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T23:27Z",
+ "generated": "2026-12-18T23:58Z",
  "thresholds": [
   40,
   60
@@ -12,9 +12,9 @@
    "GBP": -0.078,
    "AUD": 0.384,
    "NZD": 0.292,
-   "USD": -0.021,
+   "USD": -0.003,
    "CAD": 0.156,
-   "CHF": -0.133,
+   "CHF": -0.151,
    "JPY": -0.156
   },
   "d5": {
@@ -22,9 +22,9 @@
    "GBP": -0.548,
    "AUD": -0.327,
    "NZD": 0.144,
-   "USD": 0.512,
+   "USD": 0.601,
    "CAD": 0.272,
-   "CHF": -0.022,
+   "CHF": -0.11,
    "JPY": 0.408
   }
  },
@@ -2075,7 +2075,7 @@
     },
     "30m": {
      "state": "bull",
-     "since": 73
+     "since": 74
     }
    },
    "cot_net": -88451,
@@ -4163,7 +4163,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 70
+     "since": 71
     }
    },
    "cot_net": 126089,
@@ -15444,8 +15444,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": 40,
-   "note": "Oil: inventory surprise +0.40"
+   "macro_score": -16,
+   "note": "Oil: inventory surprise +0.40, dollar +2.1% in 20d"
   },
   {
    "symbol": "BTC",
@@ -15942,7 +15942,7 @@
     54363.64441,
     54277.80587
    ],
-   "chg24": 1.87,
+   "chg24": 2.15,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -15955,7 +15955,7 @@
     },
     "30m": {
      "state": "bull",
-     "since": 10
+     "since": 11
     }
    },
    "cot_net": -1075,
@@ -16135,8 +16135,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": 18,
-   "note": "M2 +5.9% y/y; VIX 17.4"
+   "macro_score": -46,
+   "note": "dollar +2.1% in 20d; VIX 17.4"
   },
   {
    "symbol": "DXY",
