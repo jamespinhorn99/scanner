@@ -145,3 +145,4 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-17,EUR,Main Refinancing Rate,2.9,2.9,1,high
 2026-12-17,GBP,Official Bank Rate,4.0,4.25,1,high
 2026-12-18,JPY,BOJ Policy Rate,1.5,1.5,1,high
+2026-12-18,GBP,Retail Sales m/m,0.3,-0.3,1,medium
