@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T04:18Z",
+ "generated": "2026-12-19T04:57Z",
  "thresholds": [
   40,
   60
@@ -15942,7 +15942,7 @@
     54192.92543,
     54120.29771
    ],
-   "chg24": 5.54,
+   "chg24": 5.17,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -15955,7 +15955,7 @@
     },
     "30m": {
      "state": "bull",
-     "since": 20
+     "since": 21
     }
    },
    "cot_net": -1075,
@@ -16135,8 +16135,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -27,
-   "note": "dollar +2.1% in 20d; Fed balance sheet +0.0% in 13w; M2 +5.9% y/y; VIX 17.4"
+   "macro_score": -33,
+   "note": "dollar +2.1% in 20d; Fed balance sheet +0.0% in 13w; VIX 17.4"
   },
   {
    "symbol": "DXY",
