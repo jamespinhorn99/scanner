@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:20Z",
+ "generated": "2026-12-19T13:02Z",
  "thresholds": [
   40,
   60
@@ -9911,6 +9911,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": -28,
+   "note": "US real 10y 2.86%, -0.02 in 20d",
    "strength_gap": 0,
    "strength_rank": "2 of 3",
    "strength_group": "Metals"
@@ -10603,6 +10605,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": -28,
+   "note": "US real 10y 2.86%, -0.02 in 20d",
    "strength_gap": -4,
    "strength_rank": "3 of 3",
    "strength_group": "Metals"
@@ -11987,6 +11991,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 0,
    "strength_rank": "2 of 4",
    "strength_group": "Indices"
@@ -12679,6 +12685,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 4,
    "strength_rank": "1 of 4",
    "strength_group": "Indices"
@@ -13371,6 +13379,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 0,
    "strength_rank": "3 of 4",
    "strength_group": "Indices"
@@ -14063,6 +14073,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 3,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": -4,
    "strength_rank": "4 of 4",
    "strength_group": "Indices"
@@ -14754,7 +14766,9 @@
     "2026-12-01",
     "2026-12-08",
     "2026-12-16"
-   ]
+   ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d"
   },
   {
    "symbol": "CL",
@@ -15942,7 +15956,7 @@
     54051.08859,
     53982.84424
    ],
-   "chg24": 6.51,
+   "chg24": 7.06,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -15951,11 +15965,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 17
+     "since": 18
     },
     "30m": {
      "state": "bull",
-     "since": 36
+     "since": 38
     }
    },
    "cot_net": -1075,
@@ -16135,8 +16149,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -2,
-   "note": "VIX 17.4"
+   "macro_score": -30,
+   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; VIX 17.4"
   },
   {
    "symbol": "DXY",
