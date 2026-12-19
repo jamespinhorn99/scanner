@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:38Z",
+ "generated": "2026-12-19T18:01Z",
  "thresholds": [
   40,
   60
@@ -9,23 +9,23 @@
  "strength": {
   "d1": {
    "EUR": -0.584,
-   "GBP": -0.076,
+   "GBP": -0.034,
    "AUD": 0.33,
-   "NZD": 0.216,
+   "NZD": 0.221,
    "USD": 0.109,
    "CAD": 0.241,
    "CHF": -0.18,
-   "JPY": -0.055
+   "JPY": -0.102
   },
   "d5": {
    "EUR": -0.523,
-   "GBP": -0.617,
+   "GBP": -0.527,
    "AUD": -0.396,
-   "NZD": 0.134,
+   "NZD": 0.003,
    "USD": 0.721,
    "CAD": 0.401,
    "CHF": -0.116,
-   "JPY": 0.395
+   "JPY": 0.438
   }
  },
  "dxy": {
@@ -1565,7 +1565,7 @@
    "rate_diff": 0.0,
    "real_diff": 0.1,
    "econ_diff": -25,
-   "strength_gap": -2
+   "strength_gap": -1
   },
   {
    "symbol": "AUDUSD",
@@ -3653,7 +3653,7 @@
    "rate_diff": 2.5,
    "real_diff": 0.9,
    "econ_diff": 3,
-   "strength_gap": 1
+   "strength_gap": 2
   },
   {
    "symbol": "USDCAD",
@@ -5741,7 +5741,7 @@
    "rate_diff": 1.15,
    "real_diff": -0.45,
    "econ_diff": -19,
-   "strength_gap": -3
+   "strength_gap": -2
   },
   {
    "symbol": "GBPJPY",
@@ -6437,7 +6437,7 @@
    "rate_diff": 2.5,
    "real_diff": 1.0,
    "econ_diff": -22,
-   "strength_gap": -1
+   "strength_gap": 1
   },
   {
    "symbol": "AUDJPY",
@@ -7133,7 +7133,7 @@
    "rate_diff": 3.35,
    "real_diff": 1.53,
    "econ_diff": 15,
-   "strength_gap": 4
+   "strength_gap": 5
   },
   {
    "symbol": "NZDJPY",
@@ -7829,7 +7829,7 @@
    "rate_diff": 1.5,
    "real_diff": -0.12,
    "econ_diff": -36,
-   "strength_gap": 2
+   "strength_gap": 3
   },
   {
    "symbol": "CADJPY",
@@ -8525,7 +8525,7 @@
    "rate_diff": 1.25,
    "real_diff": 0.26,
    "econ_diff": -12,
-   "strength_gap": 3
+   "strength_gap": 4
   },
   {
    "symbol": "CHFJPY",
@@ -9221,7 +9221,7 @@
    "rate_diff": -1.5,
    "real_diff": -0.86,
    "econ_diff": -2,
-   "strength_gap": -2
+   "strength_gap": -1
   },
   {
    "symbol": "XAUUSD",
