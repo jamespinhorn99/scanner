@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T04:57Z",
+ "generated": "2026-12-19T05:30Z",
  "thresholds": [
   40,
   60
@@ -9911,6 +9911,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": -28,
+   "note": "US real 10y 2.86%, -0.02 in 20d",
    "strength_gap": 0,
    "strength_rank": "2 of 3",
    "strength_group": "Metals"
@@ -10603,6 +10605,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": -28,
+   "note": "US real 10y 2.86%, -0.02 in 20d",
    "strength_gap": -4,
    "strength_rank": "3 of 3",
    "strength_group": "Metals"
@@ -11987,6 +11991,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 0,
    "strength_rank": "2 of 4",
    "strength_group": "Indices"
@@ -12679,6 +12685,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 4,
    "strength_rank": "1 of 4",
    "strength_group": "Indices"
@@ -13371,6 +13379,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 0,
    "strength_rank": "3 of 4",
    "strength_group": "Indices"
@@ -14063,6 +14073,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 3,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": -4,
    "strength_rank": "4 of 4",
    "strength_group": "Indices"
@@ -14754,7 +14766,9 @@
     "2026-12-01",
     "2026-12-08",
     "2026-12-16"
-   ]
+   ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d"
   },
   {
    "symbol": "CL",
@@ -15452,7 +15466,7 @@
    "market": "Crypto",
    "state": "bear",
    "since": 261,
-   "gap": -1.733,
+   "gap": -1.742,
    "price": 46893.83984,
    "chart": [
     59314.89062,
@@ -15573,7 +15587,7 @@
     44473.17188,
     45313.42969,
     45729.39062,
-    45778.67188,
+    45696.64844,
     46893.83984
    ],
    "ema20": [
@@ -15695,8 +15709,8 @@
     45076.56875,
     45099.12694,
     45159.15205,
-    45218.15394,
-    45377.74307
+    45210.34218,
+    45370.67529
    ],
    "ema50": [
     60683.07041,
@@ -15817,8 +15831,8 @@
     46217.318,
     46181.8714,
     46164.12705,
-    46149.01116,
-    46178.22013
+    46145.79456,
+    46175.12967
    ],
    "ema200": [
     67842.48806,
@@ -15939,10 +15953,10 @@
     54454.35584,
     54363.40135,
     54277.49079,
-    54192.92543,
-    54120.29771
+    54192.10928,
+    54119.48968
    ],
-   "chg24": 5.17,
+   "chg24": 4.79,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -15951,11 +15965,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 9
+     "since": 10
     },
     "30m": {
      "state": "bull",
-     "since": 21
+     "since": 22
     }
    },
    "cot_net": -1075,
@@ -16135,8 +16149,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -33,
-   "note": "dollar +2.1% in 20d; Fed balance sheet +0.0% in 13w; VIX 17.4"
+   "macro_score": -30,
+   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; VIX 17.4"
   },
   {
    "symbol": "DXY",
