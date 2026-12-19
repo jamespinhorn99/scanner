@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:29Z",
+ "generated": "2026-12-19T23:57Z",
  "thresholds": [
   40,
   60
@@ -117,11 +117,11 @@
   },
   "EUR": {
    "nom": 2.65,
-   "real": -0.98,
-   "infl": 3.63,
+   "real": -1.05,
+   "infl": 3.7,
    "asof": "2026-10-29",
    "rate_series": "releases.csv",
-   "cpi_series": "CP0000EZ19M086NEST",
+   "cpi_series": "releases.csv",
    "old": false
   },
   "GBP": {
@@ -870,9 +870,9 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -57,
+   "macro_score": -58,
    "rate_diff": -1.35,
-   "real_diff": -1.28,
+   "real_diff": -1.35,
    "econ_diff": -22,
    "strength_gap": -4
   },
@@ -5742,9 +5742,9 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -4,
+   "macro_score": -5,
    "rate_diff": 1.15,
-   "real_diff": -0.39,
+   "real_diff": -0.45,
    "econ_diff": -19,
    "strength_gap": -2
   },
@@ -15961,7 +15961,7 @@
     53915.16809,
     53845.30763
    ],
-   "chg24": 2.97,
+   "chg24": 3.01,
    "trend_score": -20,
    "tf": {
     "4h": {
@@ -15974,7 +15974,7 @@
     },
     "30m": {
      "state": "bull",
-     "since": 58
+     "since": 59
     }
    },
    "cot_net": -1075,
@@ -16154,8 +16154,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -30,
-   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; VIX 17.4"
+   "macro_score": -23,
+   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; Fed balance sheet +0.0% in 13w; VIX 17.4"
   },
   {
    "symbol": "DXY",
@@ -16845,7 +16845,7 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": 49,
+   "macro_score": 50,
    "note": "Dollar macro from 96% of the index basket (EUR, JPY, GBP, CAD, CHF)",
    "strength_gap": 0,
    "strength_rank": "4 of 8",
