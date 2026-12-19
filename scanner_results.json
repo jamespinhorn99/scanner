@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:22Z",
+ "generated": "2026-12-19T17:13Z",
  "thresholds": [
   40,
   60
@@ -2063,7 +2063,7 @@
     0.66498
    ],
    "chg24": 0.22,
-   "trend_score": 0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -2759,7 +2759,7 @@
     0.54566
    ],
    "chg24": 0.12,
-   "trend_score": 0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -3455,7 +3455,7 @@
     160.18892
    ],
    "chg24": 0.17,
-   "trend_score": 40,
+   "trend_score": 50,
    "tf": {
     "4h": {
      "state": "bull",
@@ -4151,7 +4151,7 @@
     1.42823
    ],
    "chg24": -0.09,
-   "trend_score": 0,
+   "trend_score": 20,
    "tf": {
     "4h": {
      "state": "bull",
@@ -4847,7 +4847,7 @@
     0.84799
    ],
    "chg24": 0.26,
-   "trend_score": 40,
+   "trend_score": 50,
    "tf": {
     "4h": {
      "state": "bull",
@@ -6239,7 +6239,7 @@
     208.96807
    ],
    "chg24": 0.07,
-   "trend_score": -60,
+   "trend_score": -70,
    "tf": {
     "4h": {
      "state": "bear",
@@ -6935,7 +6935,7 @@
     106.45904
    ],
    "chg24": 0.43,
-   "trend_score": 0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -7631,7 +7631,7 @@
     87.36363
    ],
    "chg24": 0.38,
-   "trend_score": 0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -8327,7 +8327,7 @@
     112.15888
    ],
    "chg24": 0.33,
-   "trend_score": 0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -9023,7 +9023,7 @@
     188.92789
    ],
    "chg24": 0.08,
-   "trend_score": 0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -9911,6 +9911,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": -28,
+   "note": "US real 10y 2.86%, -0.02 in 20d",
    "strength_gap": 0,
    "strength_rank": "2 of 3",
    "strength_group": "Metals"
@@ -10603,6 +10605,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": -28,
+   "note": "US real 10y 2.86%, -0.02 in 20d",
    "strength_gap": -4,
    "strength_rank": "3 of 3",
    "strength_group": "Metals"
@@ -11103,7 +11107,7 @@
     5.74781
    ],
    "chg24": -0.67,
-   "trend_score": 0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -11987,6 +11991,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 0,
    "strength_rank": "2 of 4",
    "strength_group": "Indices"
@@ -12679,6 +12685,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 4,
    "strength_rank": "1 of 4",
    "strength_group": "Indices"
@@ -13179,7 +13187,7 @@
     50480.26665
    ],
    "chg24": 1.18,
-   "trend_score": 0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -13371,6 +13379,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 0,
    "strength_rank": "3 of 4",
    "strength_group": "Indices"
@@ -13871,7 +13881,7 @@
     2728.62529
    ],
    "chg24": 0.7,
-   "trend_score": 0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -14063,6 +14073,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
+   "macro_score": 3,
+   "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": -4,
    "strength_rank": "4 of 4",
    "strength_group": "Indices"
@@ -14754,7 +14766,9 @@
     "2026-12-01",
     "2026-12-08",
     "2026-12-16"
-   ]
+   ],
+   "macro_score": 2,
+   "note": "US real 10y 2.86%, -0.02 in 20d"
   },
   {
    "symbol": "CL",
@@ -15252,7 +15266,7 @@
     84.15944
    ],
    "chg24": 0.06,
-   "trend_score": 0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -15942,8 +15956,8 @@
     53982.84424,
     53915.49275
    ],
-   "chg24": 3.81,
-   "trend_score": 0,
+   "chg24": 3.39,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -15951,11 +15965,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 21
+     "since": 22
     },
     "30m": {
      "state": "bull",
-     "since": 44
+     "since": 46
     }
    },
    "cot_net": -1075,
@@ -16135,8 +16149,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -46,
-   "note": "dollar +2.1% in 20d; VIX 17.4"
+   "macro_score": -30,
+   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; VIX 17.4"
   },
   {
    "symbol": "DXY",
