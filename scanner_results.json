@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:48Z",
+ "generated": "2026-12-19T11:19Z",
  "thresholds": [
   40,
   60
@@ -15444,8 +15444,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -16,
-   "note": "Oil: inventory surprise +0.40, dollar +2.1% in 20d"
+   "macro_score": 40,
+   "note": "Oil: inventory surprise +0.40"
   },
   {
    "symbol": "BTC",
@@ -15942,7 +15942,7 @@
     54119.84647,
     54051.08859
    ],
-   "chg24": 5.46,
+   "chg24": 6.04,
    "trend_score": 0,
    "tf": {
     "4h": {
@@ -15951,11 +15951,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 15
+     "since": 16
     },
     "30m": {
      "state": "bull",
-     "since": 33
+     "since": 34
     }
    },
    "cot_net": -1075,
@@ -16135,8 +16135,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -46,
-   "note": "dollar +2.1% in 20d; VIX 17.4"
+   "macro_score": -2,
+   "note": "VIX 17.4"
   },
   {
    "symbol": "DXY",
