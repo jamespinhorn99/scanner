@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:30Z",
+ "generated": "2026-12-20T12:45Z",
  "thresholds": [
   40,
   60
@@ -119,11 +119,11 @@
   },
   "EUR": {
    "nom": 2.65,
-   "real": -1.05,
-   "infl": 3.7,
+   "real": -0.98,
+   "infl": 3.63,
    "asof": "2026-10-29",
    "rate_series": "releases.csv",
-   "cpi_series": "releases.csv",
+   "cpi_series": "CP0000EZ19M086NEST",
    "old": false
   },
   "GBP": {
@@ -872,9 +872,9 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -58,
+   "macro_score": -57,
    "rate_diff": -1.35,
-   "real_diff": -1.35,
+   "real_diff": -1.28,
    "econ_diff": -22,
    "strength_gap": -4
   },
@@ -5744,9 +5744,9 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -5,
+   "macro_score": -4,
    "rate_diff": 1.15,
-   "real_diff": -0.45,
+   "real_diff": -0.39,
    "econ_diff": -19,
    "strength_gap": -2
   },
@@ -15465,8 +15465,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -16,
-   "note": "Oil: inventory surprise +0.40, dollar +2.1% in 20d"
+   "macro_score": 40,
+   "note": "Oil: inventory surprise +0.40"
   },
   {
    "symbol": "BTC",
@@ -15963,7 +15963,7 @@
     53633.5283,
     53562.2156
    ],
-   "chg24": -1.33,
+   "chg24": -1.48,
    "trend_score": -50,
    "tf": {
     "4h": {
@@ -15976,7 +15976,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 12
+     "since": 13
     }
    },
    "cot_net": -1075,
@@ -16156,8 +16156,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -30,
-   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; VIX 17.4"
+   "macro_score": 14,
+   "note": "real 10y -0.02 in 20d; M2 +5.9% y/y; VIX 17.4"
   },
   {
    "symbol": "DXY",
@@ -16847,7 +16847,7 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": 50,
+   "macro_score": 49,
    "note": "Dollar macro from 96% of the index basket (EUR, JPY, GBP, CAD, CHF)",
    "strength_gap": 0,
    "strength_rank": "4 of 8",
