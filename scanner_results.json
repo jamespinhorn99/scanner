@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:57Z",
+ "generated": "2026-12-20T00:20Z",
  "thresholds": [
   40,
   60
@@ -13,9 +13,9 @@
    "AUD": 0.33,
    "NZD": 0.262,
    "USD": 0.109,
-   "CAD": 0.241,
+   "CAD": 0.202,
    "CHF": -0.18,
-   "JPY": -0.102
+   "JPY": -0.063
   },
   "d5": {
    "EUR": -0.523,
@@ -23,9 +23,9 @@
    "AUD": -0.396,
    "NZD": 0.092,
    "USD": 0.721,
-   "CAD": 0.401,
+   "CAD": 0.409,
    "CHF": -0.116,
-   "JPY": 0.438
+   "JPY": 0.43
   }
  },
  "dxy": {
@@ -103,7 +103,7 @@
  "tips": {
   "level": 2.86,
   "chg": -0.020000000000000018,
-  "asof": "2026-12-19"
+  "asof": "2026-12-20"
  },
  "rates": {
   "USD": {
@@ -688,7 +688,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 17
+     "since": 18
     }
    },
    "cot_net": -80294,
@@ -1384,7 +1384,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 9
+     "since": 10
     }
    },
    "cot_net": -10105,
@@ -1570,7 +1570,7 @@
    "rate_diff": 0.0,
    "real_diff": 0.1,
    "econ_diff": -25,
-   "strength_gap": -1
+   "strength_gap": -2
   },
   {
    "symbol": "AUDUSD",
@@ -2080,7 +2080,7 @@
     },
     "30m": {
      "state": "bull",
-     "since": 74
+     "since": 75
     }
    },
    "cot_net": -88451,
@@ -2776,7 +2776,7 @@
     },
     "30m": {
      "state": "bull",
-     "since": 57
+     "since": 58
     }
    },
    "cot_net": -45911,
@@ -3658,7 +3658,7 @@
    "rate_diff": 2.5,
    "real_diff": 0.9,
    "econ_diff": 3,
-   "strength_gap": 2
+   "strength_gap": 1
   },
   {
    "symbol": "USDCAD",
@@ -4168,7 +4168,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 71
+     "since": 72
     }
    },
    "cot_net": 126089,
@@ -5560,7 +5560,7 @@
     },
     "30m": {
      "state": "bear",
-     "since": 42
+     "since": 43
     }
    },
    "cot_net": -80294,
@@ -5746,7 +5746,7 @@
    "rate_diff": 1.15,
    "real_diff": -0.45,
    "econ_diff": -19,
-   "strength_gap": -2
+   "strength_gap": -3
   },
   {
    "symbol": "GBPJPY",
@@ -6442,7 +6442,7 @@
    "rate_diff": 2.5,
    "real_diff": 1.0,
    "econ_diff": -22,
-   "strength_gap": 1
+   "strength_gap": -1
   },
   {
    "symbol": "AUDJPY",
@@ -7138,7 +7138,7 @@
    "rate_diff": 3.35,
    "real_diff": 1.53,
    "econ_diff": 15,
-   "strength_gap": 5
+   "strength_gap": 4
   },
   {
    "symbol": "NZDJPY",
@@ -7834,7 +7834,7 @@
    "rate_diff": 1.5,
    "real_diff": -0.12,
    "econ_diff": -36,
-   "strength_gap": 4
+   "strength_gap": 3
   },
   {
    "symbol": "CADJPY",
@@ -8530,7 +8530,7 @@
    "rate_diff": 1.25,
    "real_diff": 0.26,
    "econ_diff": -12,
-   "strength_gap": 3
+   "strength_gap": 2
   },
   {
    "symbol": "CHFJPY",
@@ -9226,7 +9226,7 @@
    "rate_diff": -1.5,
    "real_diff": -0.86,
    "econ_diff": -2,
-   "strength_gap": -1
+   "strength_gap": -2
   },
   {
    "symbol": "XAUUSD",
@@ -15463,18 +15463,17 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -16,
-   "note": "Oil: inventory surprise +0.40, dollar +2.1% in 20d"
+   "macro_score": 40,
+   "note": "Oil: inventory surprise +0.40"
   },
   {
    "symbol": "BTC",
    "market": "Crypto",
    "state": "bear",
-   "since": 265,
-   "gap": -0.796,
-   "price": 46894.19141,
+   "since": 266,
+   "gap": -0.654,
+   "price": 46858.85156,
    "chart": [
-    59938.78906,
     60358.28906,
     59633.30859,
     59294.76953,
@@ -15593,10 +15592,10 @@
     47209.80078,
     47192.53125,
     47216.07031,
-    46894.19141
+    46894.19141,
+    46858.85156
    ],
    "ema20": [
-    59849.52681,
     59897.98036,
     59872.77352,
     59817.72552,
@@ -15715,10 +15714,10 @@
     45545.8301,
     45702.65878,
     45846.79321,
-    45946.54542
+    45946.54542,
+    46033.43172
    ],
    "ema50": [
-    60557.53289,
     60549.7194,
     60513.78172,
     60465.97732,
@@ -15837,10 +15836,10 @@
     46215.70501,
     46254.01192,
     46291.7397,
-    46315.36525
+    46315.36525,
+    46336.67844
    ],
    "ema200": [
-    67528.01293,
     67456.6724,
     67378.82798,
     67298.38959,
@@ -15959,22 +15958,23 @@
     54050.73656,
     53982.49571,
     53915.16809,
-    53845.30763
+    53845.30763,
+    53775.79065
    ],
-   "chg24": 3.01,
+   "chg24": 1.37,
    "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
-     "since": 265
+     "since": 266
     },
     "1h": {
      "state": "bull",
-     "since": 28
+     "since": 26
     },
     "30m": {
      "state": "bull",
-     "since": 59
+     "since": 53
     }
    },
    "cot_net": -1075,
@@ -16154,8 +16154,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -23,
-   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; Fed balance sheet +0.0% in 13w; VIX 17.4"
+   "macro_score": 2,
+   "note": "real 10y -0.02 in 20d; VIX 17.4"
   },
   {
    "symbol": "DXY",
