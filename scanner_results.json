@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:18Z",
+ "generated": "2026-12-20T19:55Z",
  "thresholds": [
   40,
   60
@@ -10,8 +10,8 @@
   "d1": {
    "EUR": -0.584,
    "GBP": -0.076,
-   "AUD": 0.33,
-   "NZD": 0.262,
+   "AUD": 0.322,
+   "NZD": 0.27,
    "USD": 0.109,
    "CAD": 0.241,
    "CHF": -0.18,
@@ -20,8 +20,8 @@
   "d5": {
    "EUR": -0.523,
    "GBP": -0.617,
-   "AUD": -0.396,
-   "NZD": 0.092,
+   "AUD": -0.335,
+   "NZD": 0.031,
    "USD": 0.721,
    "CAD": 0.401,
    "CHF": -0.116,
@@ -16379,8 +16379,8 @@
     53562.46575,
     53490.66727
    ],
-   "chg24": -0.17,
-   "trend_score": -50,
+   "chg24": 0.0,
+   "trend_score": -20,
    "tf": {
     "4h": {
      "state": "bear",
@@ -16391,8 +16391,8 @@
      "since": 48
     },
     "30m": {
-     "state": "bear",
-     "since": 26
+     "state": "bull",
+     "since": 0
     }
    },
    "cot_net": -1075,
@@ -16572,8 +16572,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -23,
-   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; Fed balance sheet +0.0% in 13w; VIX 17.4"
+   "macro_score": -30,
+   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; VIX 17.4"
   },
   {
    "symbol": "DXY",
