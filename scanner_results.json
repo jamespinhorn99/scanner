@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T14:35Z",
+ "generated": "2026-12-20T15:23Z",
  "thresholds": [
   40,
   60
@@ -13,9 +13,9 @@
    "AUD": 0.33,
    "NZD": 0.262,
    "USD": 0.109,
-   "CAD": 0.202,
+   "CAD": 0.241,
    "CHF": -0.18,
-   "JPY": -0.063
+   "JPY": -0.102
   },
   "d5": {
    "EUR": -0.523,
@@ -23,9 +23,9 @@
    "AUD": -0.396,
    "NZD": 0.092,
    "USD": 0.721,
-   "CAD": 0.409,
+   "CAD": 0.401,
    "CHF": -0.116,
-   "JPY": 0.43
+   "JPY": 0.438
   }
  },
  "dxy": {
@@ -1572,7 +1572,7 @@
    "rate_diff": 0.0,
    "real_diff": 0.1,
    "econ_diff": -25,
-   "strength_gap": -2
+   "strength_gap": -1
   },
   {
    "symbol": "AUDUSD",
@@ -3660,7 +3660,7 @@
    "rate_diff": 2.5,
    "real_diff": 0.9,
    "econ_diff": 3,
-   "strength_gap": 1
+   "strength_gap": 2
   },
   {
    "symbol": "USDCAD",
@@ -5748,7 +5748,7 @@
    "rate_diff": 1.15,
    "real_diff": -0.45,
    "econ_diff": -19,
-   "strength_gap": -3
+   "strength_gap": -2
   },
   {
    "symbol": "GBPJPY",
@@ -6444,7 +6444,7 @@
    "rate_diff": 2.5,
    "real_diff": 1.0,
    "econ_diff": -22,
-   "strength_gap": -1
+   "strength_gap": 1
   },
   {
    "symbol": "AUDJPY",
@@ -7140,7 +7140,7 @@
    "rate_diff": 3.35,
    "real_diff": 1.53,
    "econ_diff": 15,
-   "strength_gap": 4
+   "strength_gap": 5
   },
   {
    "symbol": "NZDJPY",
@@ -7836,7 +7836,7 @@
    "rate_diff": 1.5,
    "real_diff": -0.12,
    "econ_diff": -36,
-   "strength_gap": 3
+   "strength_gap": 4
   },
   {
    "symbol": "CADJPY",
@@ -8532,7 +8532,7 @@
    "rate_diff": 1.25,
    "real_diff": 0.26,
    "econ_diff": -12,
-   "strength_gap": 2
+   "strength_gap": 3
   },
   {
    "symbol": "CHFJPY",
@@ -9228,7 +9228,7 @@
    "rate_diff": -1.5,
    "real_diff": -0.86,
    "econ_diff": -2,
-   "strength_gap": -2
+   "strength_gap": -1
   },
   {
    "symbol": "XAUUSD",
@@ -15465,8 +15465,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -16,
-   "note": "Oil: inventory surprise +0.40, dollar +2.1% in 20d"
+   "macro_score": 40,
+   "note": "Oil: inventory surprise +0.40"
   },
   {
    "symbol": "BTC",
@@ -15963,7 +15963,7 @@
     53633.5283,
     53562.2156
    ],
-   "chg24": -1.97,
+   "chg24": -1.96,
    "trend_score": -50,
    "tf": {
     "4h": {
@@ -15972,11 +15972,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 43
+     "since": 44
     },
     "30m": {
      "state": "bear",
-     "since": 17
+     "since": 18
     }
    },
    "cot_net": -1075,
@@ -16156,8 +16156,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "macro_score": -30,
-   "note": "real 10y -0.02 in 20d; dollar +2.1% in 20d; VIX 17.4"
+   "macro_score": 2,
+   "note": "real 10y -0.02 in 20d; VIX 17.4"
   },
   {
    "symbol": "DXY",
