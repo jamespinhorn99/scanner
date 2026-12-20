@@ -1,6 +1,26 @@
 date,currency,indicator,actual,forecast,direction,impact
 2026-12-14,CAD,Common CPI y/y,,2.6,1,medium
+2026-12-20,AUD,Private Sector Credit m/m,,0.4,1,low
+2026-12-21,EUR,Consumer Confidence,,-17.0,1,low
+2026-12-21,GBP,CBI Realized Sales,,8.0,1,low
+2026-12-22,CAD,NHPI m/m,,-0.1,1,low
+2026-12-22,GBP,Current Account,,-20.1,1,low
+2026-12-22,GBP,Final GDP q/q,,0.7,1,low
+2026-12-22,GBP,Public Sector Net Borrowing,,10.9,1,low
+2026-12-22,GBP,Revised Business Investment q/q,,0.4,1,low
+2026-12-22,USD,CB Consumer Confidence,,101.6,1,medium
+2026-12-22,USD,Richmond Manufacturing Index,,4.0,1,low
 2026-12-23,CAD,GDP m/m,,0.2,1,high
+2026-12-23,JPY,SPPI y/y,,4.0,1,low
 2026-12-23,USD,Core PCE Price Index m/m,,0.2,1,high
 2026-12-23,USD,Final GDP q/q,,4.3,1,high
+2026-12-23,USD,Final GDP Price Index q/q,,1.9,1,medium
+2026-12-23,USD,Core Durable Goods Orders m/m,,0.4,1,low
+2026-12-23,USD,Durable Goods Orders m/m,,-0.5,1,low
+2026-12-23,USD,Personal Income m/m,,0.3,1,low
+2026-12-23,USD,Personal Spending m/m,,0.3,1,low
+2026-12-23,USD,New Home Sales,,655.0,1,low
 2026-12-24,JPY,Tokyo Core CPI y/y,,3.2,1,medium
+2026-12-24,JPY,Unemployment Rate,,2.4,-1,low
+2026-12-24,USD,Unemployment Claims,,190.0,-1,low
+2026-12-25,JPY,Housing Starts y/y,,0.5,1,low
