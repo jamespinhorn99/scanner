@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:49Z",
+ "generated": "2026-12-20T23:24Z",
  "thresholds": [
   40,
   60
@@ -10175,7 +10175,7 @@
     3801.15575,
     3799.92932
    ],
-   "chg24": -0.98,
+   "chg24": 0.23,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -10370,8 +10370,8 @@
    ],
    "macro_score": -28,
    "note": "US real 10y 2.86%, -0.02 in 20d",
-   "strength_gap": 0,
-   "strength_rank": "2 of 3",
+   "strength_gap": -4,
+   "strength_rank": "3 of 3",
    "strength_group": "Metals"
   },
   {
@@ -10869,7 +10869,7 @@
     46.51079,
     46.47724
    ],
-   "chg24": -1.08,
+   "chg24": 0.94,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -11064,8 +11064,8 @@
    ],
    "macro_score": -28,
    "note": "US real 10y 2.86%, -0.02 in 20d",
-   "strength_gap": -4,
-   "strength_rank": "3 of 3",
+   "strength_gap": 4,
+   "strength_rank": "1 of 3",
    "strength_group": "Metals"
   },
   {
@@ -11563,7 +11563,7 @@
     5.75082,
     5.74783
    ],
-   "chg24": -0.67,
+   "chg24": 0.62,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -11756,8 +11756,8 @@
     "2026-12-08",
     "2026-12-16"
    ],
-   "strength_gap": 4,
-   "strength_rank": "1 of 3",
+   "strength_gap": 0,
+   "strength_rank": "2 of 3",
    "strength_group": "Metals"
   },
   {
@@ -12255,7 +12255,7 @@
     7322.26514,
     7322.76002
    ],
-   "chg24": 1.72,
+   "chg24": 0.13,
    "trend_score": 100,
    "tf": {
     "4h": {
@@ -12451,7 +12451,7 @@
    "macro_score": 2,
    "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
    "strength_gap": 0,
-   "strength_rank": "2 of 4",
+   "strength_rank": "3 of 4",
    "strength_group": "Indices"
   },
   {
@@ -12949,7 +12949,7 @@
     27298.52775,
     27306.68419
    ],
-   "chg24": 2.08,
+   "chg24": 0.22,
    "trend_score": 100,
    "tf": {
     "4h": {
@@ -13643,7 +13643,7 @@
     50484.99783,
     50480.20183
    ],
-   "chg24": 1.18,
+   "chg24": 0.1,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -13838,8 +13838,8 @@
    ],
    "macro_score": 2,
    "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
-   "strength_gap": 0,
-   "strength_rank": "3 of 4",
+   "strength_gap": -4,
+   "strength_rank": "4 of 4",
    "strength_group": "Indices"
   },
   {
@@ -14337,7 +14337,7 @@
     2728.82002,
     2728.60688
    ],
-   "chg24": 0.7,
+   "chg24": 0.19,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -14532,8 +14532,8 @@
    ],
    "macro_score": 3,
    "note": "US real 10y 2.86%, -0.02 in 20d. US growth data -0.00, inflation data +0.10",
-   "strength_gap": -4,
-   "strength_rank": "4 of 4",
+   "strength_gap": 0,
+   "strength_rank": "2 of 4",
    "strength_group": "Indices"
   },
   {
@@ -15031,7 +15031,7 @@
     106.26306,
     106.26246
    ],
-   "chg24": 0.09,
+   "chg24": -0.03,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -15722,7 +15722,7 @@
     84.19506,
     84.16019
    ],
-   "chg24": 0.06,
+   "chg24": 0.4,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -16413,7 +16413,7 @@
     53490.43881,
     53424.27046
    ],
-   "chg24": -2.59,
+   "chg24": -1.49,
    "trend_score": -100,
    "tf": {
     "4h": {
@@ -16422,11 +16422,11 @@
     },
     "1h": {
      "state": "bull",
-     "since": 51
+     "since": 52
     },
     "30m": {
      "state": "bear",
-     "since": 1
+     "since": 2
     }
    },
    "cot_net": -1075,
@@ -17104,7 +17104,7 @@
     104.31339,
     104.33456
    ],
-   "chg24": 0.0,
+   "chg24": -0.04,
    "trend_score": 100,
    "tf": {
     "4h": {
@@ -17113,7 +17113,7 @@
     },
     "1h": {
      "state": "bull",
-     "since": 5
+     "since": 6
     },
     "30m": {
      "state": "bull",
