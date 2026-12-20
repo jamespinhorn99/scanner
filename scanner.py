@@ -38,7 +38,7 @@ CLOSED_CANDLES_ONLY = True   # True: ignore the 4H candle still forming, so ever
 COT_NEUTRAL = 3.0   # net position under this % of open interest counts as neutral (a starting guess, worth testing)
 LONG_PCT, SHORT_PCT = 60, 40   # COT percentile thresholds for a bullish / bearish bias
 # Trend score = the 20/50 EMA state on three timeframes, blended. Each timeframe gives +1 (20 above 50) or -1 (20 below 50).
-TF_WEIGHTS = {"4h": 0.8, "1h": 0.15, "30m": 0.05}   # share of the trend score from each timeframe (should add up to 1)
+TF_WEIGHTS = {"4h": 1, "1h": 0.00, "30m": 0.00}   # share of the trend score from each timeframe (should add up to 1)
 FRESH_BARS = {"4h": 3, "1h": 4, "30m": 6}         # a cross this many closed candles old, or newer, counts as fresh
 FRESH_BONUS = 0   # a fresh cross scores 1.0, an older one scores 1 minus this (0.8). Set 0 to switch the bonus off
 
