@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:35Z",
+ "generated": "2026-12-20T21:49Z",
  "thresholds": [
   40,
   60
@@ -10,22 +10,22 @@
   "d1": {
    "EUR": -0.584,
    "GBP": -0.076,
-   "AUD": 0.33,
+   "AUD": 0.298,
    "NZD": 0.262,
-   "USD": 0.109,
+   "USD": 0.141,
    "CAD": 0.241,
-   "CHF": -0.18,
-   "JPY": -0.102
+   "CHF": -0.167,
+   "JPY": -0.115
   },
   "d5": {
    "EUR": -0.523,
    "GBP": -0.617,
-   "AUD": -0.396,
+   "AUD": -0.257,
    "NZD": 0.092,
-   "USD": 0.721,
+   "USD": 0.582,
    "CAD": 0.401,
-   "CHF": -0.116,
-   "JPY": 0.438
+   "CHF": -0.048,
+   "JPY": 0.37
   }
  },
  "dxy": {
@@ -2520,7 +2520,7 @@
     0.66499
    ],
    "chg24": 0.22,
-   "trend_score": -20,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -3216,7 +3216,7 @@
     0.54566
    ],
    "chg24": 0.12,
-   "trend_score": -20,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -3912,7 +3912,7 @@
     160.18875
    ],
    "chg24": 0.17,
-   "trend_score": 50,
+   "trend_score": 100,
    "tf": {
     "4h": {
      "state": "bull",
@@ -4608,7 +4608,7 @@
     1.42823
    ],
    "chg24": -0.09,
-   "trend_score": 20,
+   "trend_score": 100,
    "tf": {
     "4h": {
      "state": "bull",
@@ -5304,7 +5304,7 @@
     0.84799
    ],
    "chg24": 0.26,
-   "trend_score": 50,
+   "trend_score": 100,
    "tf": {
     "4h": {
      "state": "bull",
@@ -6696,7 +6696,7 @@
     208.96767
    ],
    "chg24": 0.07,
-   "trend_score": -70,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -7392,7 +7392,7 @@
     106.45907
    ],
    "chg24": 0.43,
-   "trend_score": -20,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -8088,7 +8088,7 @@
     87.36344
    ],
    "chg24": 0.38,
-   "trend_score": -20,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -8784,7 +8784,7 @@
     112.15883
    ],
    "chg24": 0.33,
-   "trend_score": -20,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -9480,7 +9480,7 @@
     188.92803
    ],
    "chg24": 0.08,
-   "trend_score": -20,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -11564,7 +11564,7 @@
     5.74783
    ],
    "chg24": -0.67,
-   "trend_score": -20,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -13644,7 +13644,7 @@
     50480.20183
    ],
    "chg24": 1.18,
-   "trend_score": -20,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -14338,7 +14338,7 @@
     2728.60688
    ],
    "chg24": 0.7,
-   "trend_score": -20,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -15723,7 +15723,7 @@
     84.16019
    ],
    "chg24": 0.06,
-   "trend_score": -20,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
@@ -16413,8 +16413,8 @@
     53490.43881,
     53424.27046
    ],
-   "chg24": -1.15,
-   "trend_score": -20,
+   "chg24": -1.74,
+   "trend_score": -100,
    "tf": {
     "4h": {
      "state": "bear",
