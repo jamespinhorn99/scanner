@@ -18,6 +18,7 @@ jobs:
       - run: python scanner.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       - run: |
           git config user.name "scanner-bot"
           git config user.email "bot@users.noreply.github.com"
