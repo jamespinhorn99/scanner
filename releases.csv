@@ -155,3 +155,14 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-22,GBP,Revised Business Investment q/q,2.4,0.4,1,low
 2026-12-22,USD,CB Consumer Confidence,92.2,101.6,1,medium
 2026-12-22,USD,Richmond Manufacturing Index,4.0,4.0,1,low
+2026-12-23,CAD,GDP m/m,0.2,0.2,1,high
+2026-12-23,USD,Core PCE Price Index m/m,0.2,0.2,1,high
+2026-12-23,USD,Final GDP q/q,4.3,4.3,1,high
+2026-12-23,USD,Final GDP Price Index q/q,2.1,1.9,1,medium
+2026-12-23,USD,Core Durable Goods Orders m/m,-0.2,0.4,1,low
+2026-12-23,USD,Durable Goods Orders m/m,-1.6,-0.5,1,low
+2026-12-23,USD,Personal Income m/m,0.3,0.3,1,low
+2026-12-23,USD,Personal Spending m/m,0.4,0.3,1,low
+2026-12-23,USD,New Home Sales,562.0,655.0,1,low
+2026-12-23,OIL,Crude Oil Inventories,0.8,-0.9,-1,low
+2026-12-23,USD,Unemployment Claims,181.0,190.0,-1,low
