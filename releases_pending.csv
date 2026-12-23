@@ -13,6 +13,7 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-23,USD,New Home Sales,,655.0,1,low
 2026-12-23,USD,Crude Oil Inventories,,-0.9,1,low
 2026-12-23,USD,Natural Gas Storage,,-100.0,1,low
+2026-12-23,USD,Unemployment Claims,,190.0,-1,low
 2026-12-24,JPY,Tokyo Core CPI y/y,,3.2,1,medium
 2026-12-24,JPY,Unemployment Rate,,2.4,-1,low
 2026-12-24,USD,Unemployment Claims,,190.0,-1,low
