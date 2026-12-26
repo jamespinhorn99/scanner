@@ -1,6 +1,94 @@
 {
   "weeks": [
     {
+      "week_start": "2026-12-21",
+      "week_end": "2026-12-25",
+      "headline": "Santa rally starts despite hot inflation and 5% yields",
+      "summary": "US stocks rose in a short holiday week and the Dow closed above 50,000 for the first time. Core PCE inflation came in hot at 3.4%, the 10-year yield closed above 5% every day, and markets put the chance of a January Fed hike at about 85%. Even so, the dollar eased slightly. The US and China extended their trade truce to July 2027, but a new AI chip export bill is a fresh source of tension.",
+      "shifts": [
+        {
+          "asset": "US dollar index (DXY)",
+          "move": "about -0.2% to around 106.1",
+          "direction": "down",
+          "why": "A small pullback after eight straight weekly gains. It is still close to the 21-month high of 106.65 set on 16 December.",
+          "confidence": "high"
+        },
+        {
+          "asset": "GBP/USD",
+          "move": "little changed at about 1.279",
+          "direction": "up",
+          "why": "Sterling steadied in thin holiday trade after the previous week's fall. Sources differ slightly on the exact change.",
+          "confidence": "low"
+        },
+        {
+          "asset": "EUR/USD",
+          "move": "little changed at about 1.069",
+          "direction": "down",
+          "why": "The euro retested its recent low near 1.0665 on Wednesday, then steadied. The downtrend is still in place.",
+          "confidence": "medium"
+        },
+        {
+          "asset": "USD/JPY",
+          "move": "about +0.1% to around 161.9",
+          "direction": "up",
+          "why": "The yen stayed weak despite the recent Bank of Japan hike, with concern about government borrowing.",
+          "confidence": "medium"
+        },
+        {
+          "asset": "Gold",
+          "move": "slightly lower at about $3,636",
+          "direction": "down",
+          "why": "Third weekly fall in a row. It hit a one-month low near $3,567 on Tuesday as high yields hurt, then recovered.",
+          "confidence": "medium"
+        },
+        {
+          "asset": "Nasdaq-100",
+          "move": "+0.6% to 28,003",
+          "direction": "up",
+          "why": "Lagged the S&P 500 (+1.8%) as chip stocks were hit by the export bill. The Dow gained about 2.0%.",
+          "confidence": "high"
+        },
+        {
+          "asset": "US 10-year yield",
+          "move": "about +5 bps to 5.03%",
+          "direction": "up",
+          "why": "Core PCE beat forecasts, GDP was confirmed at 4.3% and jobless claims fell to 181,000, keeping a January hike priced.",
+          "confidence": "high"
+        },
+        {
+          "asset": "Bitcoin",
+          "move": "rose to around $48,400",
+          "direction": "up",
+          "why": "Rebounded with risk assets, though it remains down nearly 50% this year. Sources differ on the size of the weekly move.",
+          "confidence": "low"
+        }
+      ],
+      "week_ahead": [
+        "Wednesday 30 December: minutes of the Fed's December meeting.",
+        "Friday 1 January: US markets closed. Year-end trading is thin, so moves can be sharper than usual.",
+        "Watch for the US chip export bill being signed and China's response.",
+        "Further out: US payrolls 8 January, CPI 13 January, Fed meeting 26-27 January."
+      ],
+      "sources": [
+        {
+          "title": "Dow Crosses 50,000 (Investing.com)",
+          "url": "https://www.investing.com/analysis/dow-crosses-50000-as-wall-street-shrugs-off-inflation-and-fed-rate-fears-200694257"
+        },
+        {
+          "title": "Japanese Yen (Trading Economics)",
+          "url": "https://tradingeconomics.com/japan/currency"
+        },
+        {
+          "title": "British Pound (Trading Economics)",
+          "url": "https://tradingeconomics.com/united-kingdom/currency"
+        },
+        {
+          "title": "Global Macro Week in Review: Dec. 21-25",
+          "url": "https://analysisofficial.substack.com/p/global-macro-week-in-review-dec-2125"
+        }
+      ]
+    },
+    {
       "week_start": "2026-12-14",
       "week_end": "2026-12-18",
       "headline": "Stocks rally, but yields and the dollar climb too",
@@ -70,12 +158,30 @@
         "The next Fed meeting is 26-27 January."
       ],
       "sources": [
-        { "title": "Weekly Market Review: Dec 18, 2026 (The Glass Desk)", "url": "https://theglassdesk.substack.com/p/weekly-market-review-dec-18-2026" },
-        { "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries (Stocktwits)", "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u" },
-        { "title": "US dollar sweeps the majors: the week in currencies (Sharetrader)", "url": "https://sharetrader.com.au/news/2026-12-20-us-dollar-sweeps-the-majors-despite-ecb-and-boj-rate-rises-the-week-in-currencies" },
-        { "title": "Weekly Forex Recap: Dec. 14 to 18, 2026 (Finwire)", "url": "https://finwire.io/news/forex-news/weekly-forex-recap-dec-14-to-18-2026" },
-        { "title": "Stock Market Today: December 18, 2026 (TheStreet)", "url": "https://pro.thestreet.com/stock-market-today/2026-12-18" },
-        { "title": "Week Ahead: PCE, a BoJ Hike Taking Effect (Capital Street FX)", "url": "https://www.capitalstreetfx.com/market-analysis/daily-forex-report-19-dec-2026/" }
+        {
+          "title": "Weekly Market Review: Dec 18, 2026 (The Glass Desk)",
+          "url": "https://theglassdesk.substack.com/p/weekly-market-review-dec-18-2026"
+        },
+        {
+          "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries (Stocktwits)",
+          "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u"
+        },
+        {
+          "title": "US dollar sweeps the majors: the week in currencies (Sharetrader)",
+          "url": "https://sharetrader.com.au/news/2026-12-20-us-dollar-sweeps-the-majors-despite-ecb-and-boj-rate-rises-the-week-in-currencies"
+        },
+        {
+          "title": "Weekly Forex Recap: Dec. 14 to 18, 2026 (Finwire)",
+          "url": "https://finwire.io/news/forex-news/weekly-forex-recap-dec-14-to-18-2026"
+        },
+        {
+          "title": "Stock Market Today: December 18, 2026 (TheStreet)",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+        },
+        {
+          "title": "Week Ahead: PCE, a BoJ Hike Taking Effect (Capital Street FX)",
+          "url": "https://www.capitalstreetfx.com/market-analysis/daily-forex-report-19-dec-2026/"
+        }
       ]
     }
   ]
