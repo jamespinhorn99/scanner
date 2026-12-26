@@ -1,0 +1,82 @@
+{
+  "weeks": [
+    {
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-18",
+      "headline": "Stocks rally, but yields and the dollar climb too",
+      "summary": "US stocks bounced hard this week, led by chip shares, but Treasury yields pushed up to 4.98% and the dollar index rose for an eighth week in a row. That combination hurt gold and left the pound and euro weak. Three central banks decided inside 24 hours: the ECB and Bank of Japan raised rates by 0.25 points as expected, while the Bank of England surprised by holding. The dollar still beat all seven other major currencies. Markets now price a high chance of another Fed hike in January.",
+      "shifts": [
+        {
+          "asset": "US dollar index (DXY)",
+          "move": "+0.8% to about 106.4",
+          "direction": "up",
+          "why": "Eighth straight weekly gain, the longest run since 2023. Rising US yields and a firm Fed outlook kept demand for the dollar strong, even as the ECB and Bank of Japan raised rates. The index touched 106.65 on Wednesday, its highest since March 2025.",
+          "confidence": "high"
+        },
+        {
+          "asset": "GBP/USD",
+          "move": "-1.0% to about 1.279",
+          "direction": "down",
+          "why": "Worst of the majors. The Bank of England held at 4.00% on a 5-4 vote when a hike was expected, which hit sterling. It fell to a low near 1.271, the weakest since April 2025.",
+          "confidence": "high"
+        },
+        {
+          "asset": "EUR/USD",
+          "move": "-0.9% to about 1.069",
+          "direction": "down",
+          "why": "The ECB hiked to 2.75% as forecast, so the move was already priced in. The euro stayed under pressure from weak business surveys and the strong dollar, and hit a 21-month low on Wednesday.",
+          "confidence": "medium"
+        },
+        {
+          "asset": "USD/JPY",
+          "move": "+0.2% to about 161.7",
+          "direction": "up",
+          "why": "The Bank of Japan raised rates to 1.50% (7-2 vote), the highest since 1995. The yen gave back early gains after Governor Ueda would not commit to a pace of further hikes. Pair topped out near 162.3.",
+          "confidence": "medium"
+        },
+        {
+          "asset": "Gold",
+          "move": "about -2% to around $3,670",
+          "direction": "down",
+          "why": "Second weekly loss in a row. A stronger dollar and higher yields hurt gold, which pays no interest. Several reports also point to better risk appetite as stocks rallied.",
+          "confidence": "medium"
+        },
+        {
+          "asset": "Nasdaq-100",
+          "move": "+5.8%",
+          "direction": "up",
+          "why": "Chip stocks led the rebound after a Senate hearing brought no new chip export curbs and Washington signaled openness to some AI chip sales to China. The S&P 500 gained 3.3% and the Russell 2000 gained 1.6%. The S&P had closed below 7,000 on Monday before recovering.",
+          "confidence": "medium"
+        },
+        {
+          "asset": "US 10-year yield",
+          "move": "+10 bps to 4.98%",
+          "direction": "up",
+          "why": "Yields rose along with stocks. Core wholesale inflation (PPI) accelerated in November, and a New York Fed official said AI-driven inflation likely needs higher rates. About an 85% chance of a January Fed hike was reported.",
+          "confidence": "medium"
+        },
+        {
+          "asset": "Bitcoin",
+          "move": "stayed around $44,000-45,000",
+          "direction": "down",
+          "why": "Bitcoin did not join the stock rally and slipped on Friday as the dollar firmed. Reports differ on the exact weekly change, so treat the price as approximate.",
+          "confidence": "low"
+        }
+      ],
+      "week_ahead": [
+        "Wednesday 23 December: US November PCE inflation (13:30 GMT), the main data test for the January Fed hike pricing.",
+        "The Bank of Japan hike takes effect Monday, and the ECB hike takes effect 23 December.",
+        "Holiday trading will be thin, so moves can be sharper than usual.",
+        "The next Fed meeting is 26-27 January."
+      ],
+      "sources": [
+        { "title": "Weekly Market Review: Dec 18, 2026 (The Glass Desk)", "url": "https://theglassdesk.substack.com/p/weekly-market-review-dec-18-2026" },
+        { "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries (Stocktwits)", "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u" },
+        { "title": "US dollar sweeps the majors: the week in currencies (Sharetrader)", "url": "https://sharetrader.com.au/news/2026-12-20-us-dollar-sweeps-the-majors-despite-ecb-and-boj-rate-rises-the-week-in-currencies" },
+        { "title": "Weekly Forex Recap: Dec. 14 to 18, 2026 (Finwire)", "url": "https://finwire.io/news/forex-news/weekly-forex-recap-dec-14-to-18-2026" },
+        { "title": "Stock Market Today: December 18, 2026 (TheStreet)", "url": "https://pro.thestreet.com/stock-market-today/2026-12-18" },
+        { "title": "Week Ahead: PCE, a BoJ Hike Taking Effect (Capital Street FX)", "url": "https://www.capitalstreetfx.com/market-analysis/daily-forex-report-19-dec-2026/" }
+      ]
+    }
+  ]
+}
