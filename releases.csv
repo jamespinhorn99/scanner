@@ -174,3 +174,13 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-15,CHF,PPI m/m,0.4,0.4,1,low
 2026-12-15,EUR,Industrial Production m/m,0.2,-0.3,1,low
 2026-12-18,CAD,Core Retail Sales m/m,-0.4,-1.1,1,low
+2026-12-23,JPY,SPPI y/y,3.7,4.0,1,low
+2026-12-23,USD,Final GDP q/q,4.3,4.3,1,high
+2026-12-24,JPY,Tokyo Core CPI y/y,3.1,3.2,1,medium
+2026-12-24,JPY,Unemployment Rate,2.5,2.4,-1,low
+2026-12-24,USD,Unemployment Claims,181.0,190.0,-1,low
+2026-12-25,JPY,Housing Starts y/y,4.9,0.5,1,low
+2026-12-27,JPY,Prelim Industrial Production m/m,0.2,1.3,1,low
+2026-12-27,JPY,Retail Sales y/y,2.2,2.7,1,low
+2026-12-28,USD,Goods Trade Balance,-162.7,-145.7,1,low
+2026-12-28,USD,Prelim Wholesale Inventories m/m,0.2,0.5,1,low
