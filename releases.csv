@@ -193,3 +193,4 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-30,GBP,Nationwide HPI m/m,-0.4,-0.1,1,low
 2026-12-30,USD,Chicago PMI,53.9,56.1,1,low
 2026-12-31,USD,Unemployment Claims,188.0,189.0,-1,low
+2026-12-30,OIL,Crude Oil Inventories,5.0,0.5,-1,low
