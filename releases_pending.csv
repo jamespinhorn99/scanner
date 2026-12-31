@@ -3,13 +3,13 @@ date,currency,indicator,actual,forecast,direction,impact
 2026-12-23,EUR,German Import Prices m/m,,-0.4,1,low
 2026-12-23,USD,Natural Gas Storage,,-100.0,1,low
 2026-12-23,USD,Crude Oil Inventories,,-0.9,1,low
-2026-12-29,USD,S&P/CS Composite-20 HPI y/y,,2.4,1,low
-2026-12-30,CHF,KOF Economic Barometer,,105.6,1,low
+2026-12-29,USD,S&P/CS Composite-20 HPI y/y,2.4,2.4,1,low
+2026-12-30,CHF,KOF Economic Barometer,103.9,105.6,1,low
 2026-12-30,EUR,Spanish Flash CPI y/y,,3.7,1,low
-2026-12-30,EUR,M3 Money Supply y/y,,3.5,1,low
-2026-12-30,EUR,Private Loans y/y,,3.1,1,low
-2026-12-30,GBP,Nationwide HPI m/m,,-0.1,1,low
-2026-12-30,USD,Chicago PMI,,56.1,1,low
+2026-12-30,EUR,M3 Money Supply y/y,2.9,3.5,1,low
+2026-12-30,EUR,Private Loans y/y,3.0,3.1,1,low
+2026-12-30,GBP,Nationwide HPI m/m,-0.4,-0.1,1,low
+2026-12-30,USD,Chicago PMI,53.9,56.1,1,low
 2026-12-30,USD,Crude Oil Inventories,,-0.5,1,low
-2026-12-31,USD,Unemployment Claims,,189.0,-1,low
+2026-12-31,USD,Unemployment Claims,188.0,189.0,-1,low
 2026-12-31,USD,Natural Gas Storage,,-92.0,1,low
