@@ -4,8 +4,8 @@
   "alerted": "2026-12-29T01:15:19"
  },
  "GBPUSD": {
-  "level": 0,
-  "alerted": "2026-12-30T10:15:24"
+  "level": -2,
+  "alerted": "2027-01-01T12:59:44"
  },
  "AUDUSD": {
   "level": 0,
@@ -28,28 +28,28 @@
   "alerted": "2026-12-31T18:59:37"
  },
  "EURJPY": {
-  "level": 0,
-  "alerted": "2026-12-30T10:15:24"
+  "level": -2,
+  "alerted": "2027-01-01T12:59:44"
  },
  "GBPJPY": {
   "level": 0,
   "alerted": "2026-12-29T01:15:19"
  },
  "AUDJPY": {
-  "level": 3,
+  "level": 2,
   "alerted": "2026-12-31T18:59:37"
  },
  "NZDJPY": {
-  "level": 0,
-  "alerted": "2026-12-17T16:34:15"
+  "level": -2,
+  "alerted": "2027-01-01T12:59:44"
  },
  "CADJPY": {
   "level": 2,
   "alerted": "2026-12-30T17:44:33"
  },
  "CHFJPY": {
-  "level": -2,
-  "alerted": "2026-12-31T18:59:37"
+  "level": -3,
+  "alerted": "2027-01-01T12:59:44"
  },
  "XAUUSD": {
   "level": -3,
@@ -64,8 +64,8 @@
   "alerted": "2026-12-30T17:44:33"
  },
  "ES": {
-  "level": 0,
-  "alerted": "2026-12-30T17:44:33"
+  "level": 2,
+  "alerted": "2027-01-01T12:59:44"
  },
  "NQ": {
   "level": 0,
@@ -88,8 +88,8 @@
   "alerted": "2026-12-29T16:44:03"
  },
  "BTC": {
-  "level": 0,
-  "alerted": "2026-12-23T23:34:05"
+  "level": 2,
+  "alerted": "2027-01-01T12:59:44"
  },
  "DXY": {
   "level": 3,
